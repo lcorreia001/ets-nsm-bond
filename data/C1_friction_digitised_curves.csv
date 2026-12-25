@@ -1,0 +1,30 @@
+study,figure,specimen,failure_mode,adhesive,Lb_mm,tau_peak_MPa,s_peak_mm,s_end_mm,tau_residual_MPa,tau_reference_MPa,ratio,used,reason_not_used
+DEL02,Fig4a,SW-k2.00-l04,adhesive-concrete,epoxy,30,8.19,0.186,5.98,3.66,8.19,0.447,True,
+DEL04,Fig5a,CR3-k1.33-l04-e,splitting,epoxy,38,11.54,0.304,2.42,1.29,11.54,0.112,True,
+DEL04,Fig5a,CR3-k1.59-l04-e,splitting,epoxy,38,15.77,0.29,5.36,1.91,15.77,0.121,True,
+DEL04,Fig5a,CR3-k2.12-l04-e,splitting,epoxy,38,17.0,0.42,3.67,1.97,17.0,0.116,True,
+DEL04,Fig5b,GR3-k1.36-l04-e,splitting,epoxy,38,9.39,0.118,0.36,8.17,9.39,0.87,False,stops near peak
+DEL04,Fig5b,GR3-k2.18-l04-e,splitting,epoxy,38,12.86,0.223,0.22,,12.86,,False,stops near peak
+DEL04,Fig5c,SW-k1.50-l04-e,splitting,epoxy,30,18.05,0.228,1.19,1.95,18.05,0.108,True,
+DEL04,Fig5c,SW-k2.00-l04-e,splitting,epoxy,30,20.76,0.265,1.2,6.16,20.76,0.297,True,
+DEL04,Fig5c,SW-k2.50-l04-e,mixed,epoxy,30,21.93,0.178,6.0,8.59,21.93,0.392,False,still falling
+DEL04,Fig5d,CR3-k1.59-l04-c,splitting,cementitious,38,9.66,0.171,12.0,1.49,9.66,0.154,True,
+DEL04,Fig5d,CR3-k2.21-l04-c,splitting,cementitious,38,6.41,0.902,12.0,2.47,6.41,0.385,True,
+DEL04,Fig5e,GR3-k1.64-l04-c,splitting,cementitious,38,7.99,0.127,2.98,0.85,7.99,0.106,True,
+DEL04,Fig5e,GR3-k2.27-l04-c,splitting,cementitious,38,8.28,0.389,4.46,1.22,8.28,0.147,True,
+DEL04,Fig5f,SW-k1.50-l04-c,splitting,cementitious,30,6.66,0.241,12.0,2.16,6.66,0.324,True,
+SHA13b,Fig10a,S1818LG2,splitting,epoxy,192,8.1,1.102,3.75,4.17,13.39,0.311,False,stops near peak
+SHA13b,Fig12,S1818SG2,splitting,epoxy,48,13.39,0.419,1.32,2.11,13.39,0.158,False,stops near peak
+SHA13b,Fig6a,P1212SC1,bar-adhesive,epoxy,40,12.42,0.269,0.37,8.07,12.42,0.65,False,stops near peak
+SHA13b,Fig6a,S1212SC1,bar-adhesive,epoxy,40,10.12,0.17,0.32,6.19,10.12,0.612,False,stops near peak
+SHA13b,Fig6c,S1212MC1,mixed,epoxy,88,12.61,0.767,0.77,,,,False,stops near peak
+WANQ19,Fig12a,C10-R20-ER-4-0,splitting,epoxy,40,10.58,0.225,0.22,,10.58,,False,stops near peak
+WANQ19,Fig12a,C10-R20-ER-12-0,splitting,epoxy,120,10.53,0.229,0.29,,10.58,,False,stops near peak
+WANQ19,Fig12a,C10-R20-ER-24-0,splitting,epoxy,240,6.15,0.175,1.52,5.01,10.58,0.474,True,
+WANQ19,Fig12b,C10-R20-CM-4-0,splitting,cementitious,40,4.28,0.148,4.0,0.64,4.28,0.15,True,
+WANQ19,Fig12b,C10-R20-CM-12-0,splitting,cementitious,120,3.83,0.237,2.08,1.93,4.28,0.451,True,
+WANQ19,Fig12b,C10-R20-CM-24-0,splitting,cementitious,240,3.33,0.629,3.32,1.38,4.28,0.322,False,still falling
+SHA13b,Fig6a,S1212LC1,mixed,epoxy,192,7.5,0.584,1.01,1.29,11.27,0.114,False,stops near peak
+SHA13b,Fig7a,S1616LC1U,mixed,epoxy,192,8.04,0.749,1.56,1.42,11.27,0.126,False,stops near peak
+SHA13b,Fig7a,S1616LC1,bar-adhesive,epoxy,192,8.72,0.652,1.4,1.81,11.27,0.161,False,stops near peak
+SHA13b,Fig7a,S1616LC1,mixed,epoxy,192,8.15,0.91,2.0,2.77,11.27,0.246,False,stops near peak

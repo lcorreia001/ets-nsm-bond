@@ -1,0 +1,18 @@
+study,specimen,fibre,d_mm,Ef_GPa,Ef_assumed,hole_mm,adhesive,fc_from_cube,fc_cylinder_MPa,Lb_mm,Fmax_exp_kN,sl_exp_mm,failure_mode
+WAN24,C40_D08_T20_1,GFRP,8.0,46.5,True,16.0,epoxy,True,32.97,40.0,23.41,,pull-out
+WAN24,C40_D08_T20_2,GFRP,8.0,46.5,True,16.0,epoxy,True,32.97,40.0,26.43,,pull-out
+WAN24,C50_D12_T20_1,GFRP,12.0,46.5,True,24.0,epoxy,True,40.43,60.0,29.17,,concrete splitting
+WAN24,C50_D12_T20_2,GFRP,12.0,46.5,True,24.0,epoxy,True,40.43,60.0,35.45,,concrete splitting
+MUT26,P-C35-G-10db-D-AB-a,GFRP,12.0,46.5,True,16.0,epoxy acrylate,False,35.3,120.0,31.74,,concrete splitting
+MUT26,P-C35-G-10db-D-AB-b,GFRP,12.0,46.5,True,16.0,epoxy acrylate,False,35.3,120.0,29.84,,concrete splitting
+MUT26,P-C25-S-5db-D-AB-a,Steel,12.0,200.0,True,16.0,epoxy acrylate,False,25.4,60.0,22.17,,concrete splitting
+MUT26,P-C25-S-5db-D-AB-b,Steel,12.0,200.0,True,16.0,epoxy acrylate,False,25.4,60.0,21.55,,concrete splitting
+MUT26,P-C25-S-10db-W-AC-a,Steel,12.0,200.0,True,16.0,acrylic grout,False,25.4,120.0,24.6,,concrete splitting
+MUT26,P-C25-S-10db-W-AC-b,Steel,12.0,200.0,True,16.0,acrylic grout,False,25.4,120.0,22.54,,concrete splitting
+DAL13,AS_D8_L50_T5-1,Steel,8.0,200.8,False,18.0,epoxy,False,28.4,28.0,9.43,2.23,bar-adhesive
+DAL13,AS_D12_L50_T2-1,Steel,12.0,200.5,False,16.0,epoxy,False,28.4,53.0,19.28,2.6,debonding + concrete cone
+DAL13,AS_D12_L50_T2-2,Steel,12.0,200.5,False,16.0,epoxy,False,28.4,50.0,30.86,2.51,debonding + concrete cone
+DAL13,AS_D12_L50_T4-1,Steel,12.0,200.5,False,20.0,epoxy,False,28.4,53.0,26.07,0.6,debonding + concrete cone
+DAL13,AS_D12_L50_T4-2,Steel,12.0,200.5,False,20.0,epoxy,False,28.4,56.0,25.62,0.62,debonding + concrete cone
+DAL13,AS_D12_L50_T6-1,Steel,12.0,200.5,False,24.0,epoxy,False,28.4,56.0,28.59,1.09,debonding + concrete cone
+DAL13,AS_D12_L50_T6-2,Steel,12.0,200.5,False,24.0,epoxy,False,28.4,60.0,30.02,1.28,debonding + concrete cone

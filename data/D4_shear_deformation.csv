@@ -1,0 +1,2053 @@
+d_mm,Lh_mm,Li_mm,theta_deg,Fmax_kN,failure_mode,Fmax_no_shear_kN,failure_mode_no_shear,ratio,depth_below_50mm
+8,50,50,0,36.531,Debonding,36.531,Debonding,1.0,True
+8,50,50,5,36.488,Debonding,36.489,Debonding,1.0,True
+8,50,50,10,36.364,Debonding,36.366,Debonding,0.9999,True
+8,50,50,15,36.152,Debonding,36.159,Debonding,0.9998,True
+8,50,50,20,35.862,Debonding,35.873,Debonding,0.9997,True
+8,50,50,25,35.486,Debonding,35.504,Debonding then rupture,0.9995,True
+8,50,50,30,35.03,Debonding then rupture,35.055,Debonding then rupture,0.9993,True
+8,50,50,35,34.494,Debonding then rupture,34.527,Debonding then rupture,0.999,True
+8,50,50,40,33.877,Debonding then rupture,33.92,Debonding then rupture,0.9987,True
+8,50,50,45,33.185,Debonding then rupture,33.239,Debonding then rupture,0.9984,True
+8,50,50,50,32.415,Debonding then rupture,32.482,Debonding then rupture,0.9979,True
+8,50,50,55,31.572,Debonding then rupture,31.654,Debonding then rupture,0.9974,True
+8,50,50,60,30.659,Debonding then rupture,30.758,Debonding then rupture,0.9968,True
+8,50,50,65,29.677,Debonding then rupture,29.795,Debonding then rupture,0.996,True
+8,50,50,70,28.631,Debonding then rupture,28.772,Debonding then rupture,0.9951,True
+8,50,50,75,27.53,Debonding then rupture,27.696,Debonding then rupture,0.994,True
+8,50,50,80,26.376,Debonding then rupture,26.568,Debonding then rupture,0.9928,True
+8,50,50,85,25.186,Debonding then rupture,25.408,Debonding then rupture,0.9913,True
+8,50,50,90,23.962,Debonding then rupture,24.222,Debonding then rupture,0.9893,False
+8,50,100,0,49.438,Debonding,49.438,Debonding,1.0,True
+8,50,100,5,49.371,Debonding,49.373,Debonding,1.0,True
+8,50,100,10,49.174,Debonding,49.182,Debonding,0.9998,True
+8,50,100,15,48.844,Debonding,48.863,Debonding,0.9996,True
+8,50,100,20,48.385,Debonding,48.417,Debonding,0.9993,True
+8,50,100,25,47.793,Debonding,47.845,Debonding then rupture,0.9989,True
+8,50,100,30,47.073,Debonding then rupture,47.147,Debonding then rupture,0.9984,False
+8,50,100,35,46.224,Debonding then rupture,46.326,Debonding then rupture,0.9978,False
+8,50,100,40,45.247,Debonding then rupture,45.381,Debonding then rupture,0.997,False
+8,50,100,45,44.144,Debonding then rupture,44.314,Debonding then rupture,0.9962,False
+8,50,100,50,42.918,Debonding then rupture,43.129,Debonding then rupture,0.9951,False
+8,50,100,55,41.566,Debonding then rupture,41.809,Debonding then rupture,0.9942,False
+8,50,100,60,39.78,Debonding then rupture,40.237,Debonding then rupture,0.9886,False
+8,50,100,65,37.046,Debonding then rupture,38.002,Rupture,0.9748,False
+8,50,100,70,34.409,Debonding then rupture,35.501,Debonding then rupture,0.9692,False
+8,50,100,75,32.151,Debonding then rupture,32.95,Debonding then rupture,0.9758,False
+8,50,100,80,30.059,Debonding then rupture,30.739,Debonding then rupture,0.9779,False
+8,50,100,85,28.11,Debonding then rupture,28.793,Debonding then rupture,0.9763,False
+8,50,100,90,26.295,Debonding then rupture,26.984,Debonding then rupture,0.9745,False
+8,50,150,0,56.622,Debonding,56.622,Debonding,1.0,True
+8,50,150,5,56.54,Debonding,56.543,Debonding,0.9999,True
+8,50,150,10,56.295,Debonding,56.306,Debonding,0.9998,True
+8,50,150,15,55.887,Debonding,55.912,Debonding,0.9996,True
+8,50,150,20,55.354,Debonding,55.392,Debonding,0.9993,False
+8,50,150,25,54.756,Debonding then rupture,54.804,Debonding then rupture,0.9991,False
+8,50,150,30,54.159,Debonding then rupture,54.21,Debonding then rupture,0.9991,False
+8,50,150,35,53.593,Debonding then rupture,53.651,Debonding then rupture,0.9989,False
+8,50,150,40,53.071,Debonding then rupture,52.07,Rupture,1.0192,False
+8,50,150,45,52.335,Debonding then rupture,49.005,Rupture,1.068,False
+8,50,150,50,48.273,Debonding then rupture,46.346,Rupture,1.0416,False
+8,50,150,55,44.243,Debonding then rupture,43.745,Rupture,1.0114,False
+8,50,150,60,40.68,Debonding then rupture,41.086,Rupture,0.9901,False
+8,50,150,65,37.525,Debonding then rupture,38.357,Rupture,0.9783,False
+8,50,150,70,34.93,Debonding then rupture,35.743,Rupture,0.9773,False
+8,50,150,75,32.564,Debonding then rupture,33.307,Debonding then rupture,0.9777,False
+8,50,150,80,30.382,Debonding then rupture,31.118,Debonding then rupture,0.9763,False
+8,50,150,85,28.373,Debonding then rupture,29.099,Debonding then rupture,0.9751,False
+8,50,150,90,26.503,Debonding then rupture,27.225,Debonding then rupture,0.9735,False
+8,50,200,0,60.594,Debonding,60.594,Debonding,1.0,True
+8,50,200,5,60.572,Debonding,60.573,Debonding,1.0,True
+8,50,200,10,60.509,Debonding,60.514,Debonding,0.9999,True
+8,50,200,15,60.418,Debonding,60.429,Debonding,0.9998,False
+8,50,200,20,60.309,Debonding,60.328,Debonding,0.9997,False
+8,50,200,25,60.174,Debonding then rupture,60.204,Debonding then rupture,0.9995,False
+8,50,200,30,60.028,Debonding then rupture,60.07,Debonding then rupture,0.9993,False
+8,50,200,35,59.898,Debonding then rupture,55.466,Rupture,1.0799,False
+8,50,200,40,59.296,Debonding then rupture,52.001,Rupture,1.1403,False
+8,50,200,45,53.339,Debonding then rupture,49.077,Rupture,1.0868,False
+8,50,200,50,48.497,Debonding then rupture,46.414,Rupture,1.0449,False
+8,50,200,55,44.385,Debonding then rupture,43.836,Rupture,1.0125,False
+8,50,200,60,40.779,Debonding then rupture,41.199,Rupture,0.9898,False
+8,50,200,65,37.642,Debonding then rupture,38.469,Rupture,0.9785,False
+8,50,200,70,35.022,Debonding then rupture,35.808,Debonding then rupture,0.978,False
+8,50,200,75,32.637,Debonding then rupture,33.391,Debonding then rupture,0.9774,False
+8,50,200,80,30.442,Debonding then rupture,31.187,Debonding then rupture,0.9761,False
+8,50,200,85,28.421,Debonding then rupture,29.152,Debonding then rupture,0.9749,False
+8,50,200,90,26.542,Debonding then rupture,27.271,Debonding then rupture,0.9733,False
+8,50,250,0,63.865,Debonding,63.865,Debonding,1.0,True
+8,50,250,5,63.865,Debonding,63.866,Debonding,1.0,True
+8,50,250,10,63.868,Debonding,63.872,Debonding,0.9999,True
+8,50,250,15,63.872,Debonding,63.882,Debonding,0.9998,False
+8,50,250,20,63.879,Debonding,63.896,Debonding then rupture,0.9997,False
+8,50,250,25,63.89,Debonding then rupture,63.917,Debonding then rupture,0.9996,False
+8,50,250,30,63.905,Debonding then rupture,59.684,Rupture,1.0707,False
+8,50,250,35,63.925,Debonding then rupture,55.419,Rupture,1.1535,False
+8,50,250,40,59.458,Debonding then rupture,52.009,Rupture,1.1432,False
+8,50,250,45,53.399,Debonding then rupture,49.091,Rupture,1.0878,False
+8,50,250,50,48.537,Debonding then rupture,46.425,Rupture,1.0455,False
+8,50,250,55,44.409,Debonding then rupture,43.852,Rupture,1.0127,False
+8,50,250,60,40.8,Debonding then rupture,41.22,Rupture,0.9898,False
+8,50,250,65,37.665,Debonding then rupture,38.493,Rupture,0.9785,False
+8,50,250,70,35.04,Debonding then rupture,35.83,Debonding then rupture,0.978,False
+8,50,250,75,32.652,Debonding then rupture,33.408,Debonding then rupture,0.9774,False
+8,50,250,80,30.454,Debonding then rupture,31.2,Debonding then rupture,0.9761,False
+8,50,250,85,28.43,Debonding then rupture,29.163,Debonding then rupture,0.9749,False
+8,50,250,90,26.55,Debonding then rupture,27.28,Debonding then rupture,0.9732,False
+8,50,300,0,66.987,Debonding,66.987,Debonding,1.0,True
+8,50,300,5,66.989,Debonding,66.991,Debonding,1.0,True
+8,50,300,10,66.995,Debonding,67.0,Debonding,0.9999,False
+8,50,300,15,67.005,Debonding,67.017,Debonding,0.9998,False
+8,50,300,20,67.02,Debonding,67.042,Debonding then rupture,0.9997,False
+8,50,300,25,67.042,Debonding then rupture,64.992,Rupture,1.0315,False
+8,50,300,30,67.071,Debonding then rupture,59.645,Rupture,1.1245,False
+8,50,300,35,67.105,Debonding then rupture,55.411,Rupture,1.211,False
+8,50,300,40,59.478,Debonding then rupture,52.011,Rupture,1.1436,False
+8,50,300,45,53.417,Debonding then rupture,49.094,Rupture,1.0881,False
+8,50,300,50,48.545,Debonding then rupture,46.427,Rupture,1.0456,False
+8,50,300,55,44.415,Debonding then rupture,43.855,Rupture,1.0128,False
+8,50,300,60,40.804,Debonding then rupture,41.225,Rupture,0.9898,False
+8,50,300,65,37.669,Debonding then rupture,38.498,Rupture,0.9785,False
+8,50,300,70,35.044,Debonding then rupture,35.834,Debonding then rupture,0.978,False
+8,50,300,75,32.654,Debonding then rupture,33.412,Debonding then rupture,0.9773,False
+8,50,300,80,30.457,Debonding then rupture,31.203,Debonding then rupture,0.9761,False
+8,50,300,85,28.432,Debonding then rupture,29.165,Debonding then rupture,0.9749,False
+8,50,300,90,26.552,Debonding then rupture,27.282,Debonding then rupture,0.9732,False
+8,100,50,0,48.18,Debonding,48.18,Debonding,1.0,True
+8,100,50,5,48.119,Debonding,48.121,Debonding,1.0,True
+8,100,50,10,47.937,Debonding,47.942,Debonding,0.9999,True
+8,100,50,15,47.634,Debonding,47.645,Debonding,0.9998,True
+8,100,50,20,47.214,Debonding,47.232,Debonding,0.9996,True
+8,100,50,25,46.681,Debonding,46.709,Debonding then rupture,0.9994,True
+8,100,50,30,46.039,Debonding,46.081,Debonding then rupture,0.9991,True
+8,100,50,35,45.3,Debonding then rupture,45.357,Debonding then rupture,0.9987,True
+8,100,50,40,44.472,Debonding then rupture,44.546,Debonding then rupture,0.9983,True
+8,100,50,45,43.568,Debonding then rupture,43.664,Debonding then rupture,0.9978,True
+8,100,50,50,42.607,Debonding then rupture,42.728,Debonding then rupture,0.9972,True
+8,100,50,55,41.609,Debonding then rupture,41.756,Debonding then rupture,0.9965,True
+8,100,50,60,40.598,Debonding then rupture,40.775,Debonding then rupture,0.9957,True
+8,100,50,65,39.599,Debonding then rupture,39.808,Debonding then rupture,0.9947,True
+8,100,50,70,38.627,Debonding then rupture,38.867,Debonding then rupture,0.9938,True
+8,100,50,75,37.695,Debonding then rupture,37.966,Debonding then rupture,0.9929,True
+8,100,50,80,36.813,Debonding then rupture,37.115,Debonding then rupture,0.9919,True
+8,100,50,85,35.983,Debonding then rupture,36.321,Debonding then rupture,0.9907,True
+8,100,50,90,35.213,Debonding then rupture,35.579,Debonding then rupture,0.9897,False
+8,100,100,0,55.484,Debonding,55.484,Debonding,1.0,True
+8,100,100,5,55.378,Debonding,55.381,Debonding,0.9999,True
+8,100,100,10,55.06,Debonding,55.071,Debonding,0.9998,True
+8,100,100,15,54.532,Debonding,54.556,Debonding,0.9996,True
+8,100,100,20,53.797,Debonding,53.839,Debonding,0.9992,True
+8,100,100,25,52.857,Debonding,52.923,Debonding then rupture,0.9988,True
+8,100,100,30,51.72,Debonding then rupture,51.814,Debonding then rupture,0.9982,False
+8,100,100,35,50.401,Debonding then rupture,50.526,Debonding then rupture,0.9975,False
+8,100,100,40,48.927,Debonding then rupture,49.083,Debonding then rupture,0.9968,False
+8,100,100,45,47.352,Debonding then rupture,47.532,Debonding then rupture,0.9962,False
+8,100,100,50,45.846,Debonding then rupture,46.034,Debonding then rupture,0.9959,False
+8,100,100,55,44.455,Debonding then rupture,44.656,Debonding then rupture,0.9955,False
+8,100,100,60,42.647,Debonding then rupture,43.106,Debonding then rupture,0.9894,False
+8,100,100,65,41.02,Debonding then rupture,41.294,Debonding then rupture,0.9934,False
+8,100,100,70,39.676,Debonding then rupture,39.972,Debonding then rupture,0.9926,False
+8,100,100,75,38.467,Debonding then rupture,38.787,Debonding then rupture,0.9917,False
+8,100,100,80,37.38,Debonding then rupture,37.722,Debonding then rupture,0.9909,False
+8,100,100,85,36.402,Debonding then rupture,36.77,Debonding then rupture,0.99,False
+8,100,100,90,35.523,Debonding then rupture,35.914,Debonding then rupture,0.9891,False
+8,100,150,0,59.549,Debonding,59.549,Debonding,1.0,True
+8,100,150,5,59.46,Debonding,59.462,Debonding,1.0,True
+8,100,150,10,59.198,Debonding,59.207,Debonding,0.9998,True
+8,100,150,15,58.783,Debonding,58.803,Debonding,0.9997,True
+8,100,150,20,58.251,Debonding,58.284,Debonding,0.9994,False
+8,100,150,25,57.657,Debonding,57.7,Debonding then rupture,0.9993,False
+8,100,150,30,57.066,Debonding then rupture,57.118,Debonding then rupture,0.9991,False
+8,100,150,35,56.506,Debonding then rupture,56.57,Debonding then rupture,0.9989,False
+8,100,150,40,55.99,Debonding then rupture,56.069,Debonding then rupture,0.9986,False
+8,100,150,45,55.246,Debonding then rupture,55.438,Debonding then rupture,0.9965,False
+8,100,150,50,51.012,Debonding then rupture,52.387,Debonding then rupture,0.9738,False
+8,100,150,55,46.99,Debonding then rupture,48.271,Debonding then rupture,0.9735,False
+8,100,150,60,43.441,Debonding then rupture,44.638,Debonding then rupture,0.9732,False
+8,100,150,65,41.324,Debonding then rupture,41.605,Debonding then rupture,0.9932,False
+8,100,150,70,39.879,Debonding then rupture,40.178,Debonding then rupture,0.9926,False
+8,100,150,75,38.604,Debonding then rupture,38.923,Debonding then rupture,0.9918,False
+8,100,150,80,37.47,Debonding then rupture,37.816,Debonding then rupture,0.9909,False
+8,100,150,85,36.462,Debonding then rupture,36.833,Debonding then rupture,0.9899,False
+8,100,150,90,35.565,Debonding then rupture,35.955,Debonding then rupture,0.9892,False
+8,100,200,0,63.489,Debonding,63.489,Debonding,1.0,True
+8,100,200,5,63.467,Debonding,63.468,Debonding,1.0,True
+8,100,200,10,63.406,Debonding,63.411,Debonding,0.9999,True
+8,100,200,15,63.317,Debonding,63.328,Debonding,0.9998,False
+8,100,200,20,63.211,Debonding,63.231,Debonding,0.9997,False
+8,100,200,25,63.08,Debonding,63.112,Debonding then rupture,0.9995,False
+8,100,200,30,62.938,Debonding then rupture,62.984,Debonding then rupture,0.9993,False
+8,100,200,35,62.814,Debonding then rupture,62.874,Debonding then rupture,0.999,False
+8,100,200,40,61.995,Debonding then rupture,62.737,Debonding then rupture,0.9882,False
+8,100,200,45,56.038,Debonding then rupture,57.623,Debonding then rupture,0.9725,False
+8,100,200,50,51.223,Debonding then rupture,52.64,Debonding then rupture,0.9731,False
+8,100,200,55,47.123,Debonding then rupture,48.421,Debonding then rupture,0.9732,False
+8,100,200,60,43.535,Debonding then rupture,44.741,Debonding then rupture,0.973,False
+8,100,200,65,41.386,Debonding then rupture,41.672,Debonding then rupture,0.9931,False
+8,100,200,70,39.92,Debonding then rupture,40.219,Debonding then rupture,0.9926,False
+8,100,200,75,38.631,Debonding then rupture,38.95,Debonding then rupture,0.9918,False
+8,100,200,80,37.488,Debonding then rupture,37.835,Debonding then rupture,0.9908,False
+8,100,200,85,36.474,Debonding then rupture,36.845,Debonding then rupture,0.9899,False
+8,100,200,90,35.573,Debonding then rupture,35.963,Debonding then rupture,0.9892,False
+8,100,250,0,66.76,Debonding,66.76,Debonding,1.0,True
+8,100,250,5,66.761,Debonding,66.762,Debonding,1.0,True
+8,100,250,10,66.765,Debonding,66.769,Debonding,0.9999,True
+8,100,250,15,66.771,Debonding,66.78,Debonding,0.9999,False
+8,100,250,20,66.78,Debonding,66.798,Debonding,0.9997,False
+8,100,250,25,66.794,Debonding,66.823,Debonding then rupture,0.9996,False
+8,100,250,30,66.814,Debonding then rupture,66.856,Debonding then rupture,0.9994,False
+8,100,250,35,66.84,Debonding then rupture,66.9,Debonding then rupture,0.9991,False
+8,100,250,40,62.133,Debonding then rupture,63.956,Debonding then rupture,0.9715,False
+8,100,250,45,56.1,Debonding then rupture,57.695,Debonding then rupture,0.9724,False
+8,100,250,50,51.262,Debonding then rupture,52.68,Debonding then rupture,0.9731,False
+8,100,250,55,47.149,Debonding then rupture,48.449,Debonding then rupture,0.9732,False
+8,100,250,60,43.556,Debonding then rupture,44.762,Debonding then rupture,0.9731,False
+8,100,250,65,41.399,Debonding then rupture,41.685,Debonding then rupture,0.9931,False
+8,100,250,70,39.929,Debonding then rupture,40.228,Debonding then rupture,0.9926,False
+8,100,250,75,38.637,Debonding then rupture,38.956,Debonding then rupture,0.9918,False
+8,100,250,80,37.491,Debonding then rupture,37.838,Debonding then rupture,0.9908,False
+8,100,250,85,36.477,Debonding then rupture,36.848,Debonding then rupture,0.9899,False
+8,100,250,90,35.574,Debonding then rupture,35.965,Debonding then rupture,0.9891,False
+8,100,300,0,69.882,Debonding,69.882,Debonding,1.0,True
+8,100,300,5,69.885,Debonding,69.886,Debonding,1.0,True
+8,100,300,10,69.891,Debonding,69.897,Debonding,0.9999,False
+8,100,300,15,69.903,Debonding,69.915,Debonding,0.9998,False
+8,100,300,20,69.921,Debonding,69.943,Debonding,0.9997,False
+8,100,300,25,69.945,Debonding,69.981,Debonding then rupture,0.9995,False
+8,100,300,30,69.978,Debonding then rupture,70.031,Debonding then rupture,0.9992,False
+8,100,300,35,70.022,Debonding then rupture,70.097,Debonding then rupture,0.9989,False
+8,100,300,40,62.156,Debonding then rupture,63.984,Debonding then rupture,0.9714,False
+8,100,300,45,56.116,Debonding then rupture,57.708,Debonding then rupture,0.9724,False
+8,100,300,50,51.267,Debonding then rupture,52.688,Debonding then rupture,0.973,False
+8,100,300,55,47.153,Debonding then rupture,48.455,Debonding then rupture,0.9731,False
+8,100,300,60,43.561,Debonding then rupture,44.765,Debonding then rupture,0.9731,False
+8,100,300,65,41.402,Debonding then rupture,41.688,Debonding then rupture,0.9931,False
+8,100,300,70,39.931,Debonding then rupture,40.23,Debonding then rupture,0.9926,False
+8,100,300,75,38.638,Debonding then rupture,38.957,Debonding then rupture,0.9918,False
+8,100,300,80,37.492,Debonding then rupture,37.839,Debonding then rupture,0.9908,False
+8,100,300,85,36.477,Debonding then rupture,36.848,Debonding then rupture,0.9899,False
+8,100,300,90,35.575,Debonding then rupture,35.965,Debonding then rupture,0.9892,False
+8,150,50,0,54.615,Debonding,54.615,Debonding,1.0,True
+8,150,50,5,54.564,Debonding,54.566,Debonding,1.0,True
+8,150,50,10,54.415,Debonding,54.422,Debonding,0.9999,True
+8,150,50,15,54.171,Debonding,54.187,Debonding,0.9997,True
+8,150,50,20,53.843,Debonding,53.871,Debonding,0.9995,True
+8,150,50,25,53.442,Debonding,53.484,Debonding then rupture,0.9992,True
+8,150,50,30,52.981,Debonding,53.04,Debonding then rupture,0.9989,True
+8,150,50,35,52.476,Debonding then rupture,52.554,Debonding then rupture,0.9985,True
+8,150,50,40,51.944,Debonding then rupture,52.04,Debonding then rupture,0.9982,True
+8,150,50,45,51.398,Debonding then rupture,51.513,Debonding then rupture,0.9978,True
+8,150,50,50,50.851,Debonding then rupture,50.983,Debonding then rupture,0.9974,True
+8,150,50,55,50.314,Debonding then rupture,50.46,Debonding then rupture,0.9971,True
+8,150,50,60,49.791,Debonding then rupture,49.952,Debonding then rupture,0.9968,True
+8,150,50,65,49.29,Debonding then rupture,49.461,Debonding then rupture,0.9965,True
+8,150,50,70,48.808,Debonding then rupture,48.991,Debonding then rupture,0.9963,True
+8,150,50,75,48.344,Debonding then rupture,48.539,Debonding then rupture,0.996,True
+8,150,50,80,47.897,Debonding then rupture,48.105,Debonding then rupture,0.9957,True
+8,150,50,85,47.471,Debonding then rupture,47.69,Debonding then rupture,0.9954,True
+8,150,50,90,47.06,Debonding then rupture,47.293,Debonding then rupture,0.9951,False
+8,150,100,0,58.436,Debonding,58.436,Debonding,1.0,True
+8,150,100,5,58.327,Debonding,58.33,Debonding,0.9999,True
+8,150,100,10,58.001,Debonding,58.012,Debonding,0.9998,True
+8,150,100,15,57.461,Debonding,57.486,Debonding,0.9996,True
+8,150,100,20,56.713,Debonding,56.756,Debonding,0.9992,True
+8,150,100,25,55.763,Debonding,55.829,Debonding then rupture,0.9988,True
+8,150,100,30,54.725,Debonding then rupture,54.803,Debonding then rupture,0.9986,False
+8,150,100,35,53.958,Debonding then rupture,54.058,Debonding then rupture,0.9982,False
+8,150,100,40,53.18,Debonding then rupture,53.301,Debonding then rupture,0.9977,False
+8,150,100,45,52.412,Debonding then rupture,52.554,Debonding then rupture,0.9973,False
+8,150,100,50,51.675,Debonding then rupture,51.834,Debonding then rupture,0.9969,False
+8,150,100,55,50.976,Debonding then rupture,51.149,Debonding then rupture,0.9966,False
+8,150,100,60,50.321,Debonding then rupture,50.506,Debonding then rupture,0.9963,False
+8,150,100,65,49.712,Debonding then rupture,49.906,Debonding then rupture,0.9961,False
+8,150,100,70,49.147,Debonding then rupture,49.349,Debonding then rupture,0.9959,False
+8,150,100,75,48.617,Debonding then rupture,48.828,Debonding then rupture,0.9957,False
+8,150,100,80,48.117,Debonding then rupture,48.339,Debonding then rupture,0.9954,False
+8,150,100,85,47.647,Debonding then rupture,47.878,Debonding then rupture,0.9952,False
+8,150,100,90,47.2,Debonding then rupture,47.445,Debonding then rupture,0.9948,False
+8,150,150,0,62.444,Debonding,62.444,Debonding,1.0,True
+8,150,150,5,62.355,Debonding,62.357,Debonding,1.0,True
+8,150,150,10,62.093,Debonding,62.102,Debonding,0.9999,True
+8,150,150,15,61.678,Debonding,61.698,Debonding,0.9997,True
+8,150,150,20,61.146,Debonding,61.179,Debonding,0.9995,False
+8,150,150,25,60.552,Debonding,60.596,Debonding then rupture,0.9993,False
+8,150,150,30,59.961,Debonding then rupture,60.013,Debonding then rupture,0.9991,False
+8,150,150,35,59.402,Debonding then rupture,59.465,Debonding then rupture,0.9989,False
+8,150,150,40,58.886,Debonding then rupture,58.965,Debonding then rupture,0.9987,False
+8,150,150,45,58.141,Debonding then rupture,58.333,Debonding then rupture,0.9967,False
+8,150,150,50,53.904,Debonding then rupture,55.278,Debonding then rupture,0.9751,False
+8,150,150,55,51.1,Debonding then rupture,51.277,Debonding then rupture,0.9965,False
+8,150,150,60,50.417,Debonding then rupture,50.604,Debonding then rupture,0.9963,False
+8,150,150,65,49.785,Debonding then rupture,49.982,Debonding then rupture,0.9961,False
+8,150,150,70,49.202,Debonding then rupture,49.406,Debonding then rupture,0.9959,False
+8,150,150,75,48.66,Debonding then rupture,48.871,Debonding then rupture,0.9957,False
+8,150,150,80,48.15,Debonding then rupture,48.371,Debonding then rupture,0.9954,False
+8,150,150,85,47.671,Debonding then rupture,47.901,Debonding then rupture,0.9952,False
+8,150,150,90,47.219,Debonding then rupture,47.462,Debonding then rupture,0.9949,False
+8,150,200,0,66.384,Debonding,66.384,Debonding,1.0,True
+8,150,200,5,66.362,Debonding,66.364,Debonding,1.0,True
+8,150,200,10,66.301,Debonding,66.307,Debonding,0.9999,True
+8,150,200,15,66.212,Debonding,66.224,Debonding,0.9998,False
+8,150,200,20,66.106,Debonding,66.127,Debonding,0.9997,False
+8,150,200,25,65.975,Debonding,66.007,Debonding then rupture,0.9995,False
+8,150,200,30,65.834,Debonding then rupture,65.878,Debonding then rupture,0.9993,False
+8,150,200,35,65.709,Debonding then rupture,65.769,Debonding then rupture,0.9991,False
+8,150,200,40,64.889,Debonding then rupture,65.632,Debonding then rupture,0.9887,False
+8,150,200,45,58.936,Debonding then rupture,60.516,Debonding then rupture,0.9739,False
+8,150,200,50,54.118,Debonding then rupture,55.531,Debonding then rupture,0.9746,False
+8,150,200,55,51.126,Debonding then rupture,51.315,Debonding then rupture,0.9963,False
+8,150,200,60,50.436,Debonding then rupture,50.624,Debonding then rupture,0.9963,False
+8,150,200,65,49.8,Debonding then rupture,49.997,Debonding then rupture,0.9961,False
+8,150,200,70,49.214,Debonding then rupture,49.417,Debonding then rupture,0.9959,False
+8,150,200,75,48.668,Debonding then rupture,48.879,Debonding then rupture,0.9957,False
+8,150,200,80,48.156,Debonding then rupture,48.377,Debonding then rupture,0.9954,False
+8,150,200,85,47.675,Debonding then rupture,47.906,Debonding then rupture,0.9952,False
+8,150,200,90,47.222,Debonding then rupture,47.466,Debonding then rupture,0.9949,False
+8,150,250,0,69.655,Debonding,69.655,Debonding,1.0,True
+8,150,250,5,69.656,Debonding,69.657,Debonding,1.0,True
+8,150,250,10,69.66,Debonding,69.664,Debonding,0.9999,True
+8,150,250,15,69.666,Debonding,69.676,Debonding,0.9999,False
+8,150,250,20,69.676,Debonding,69.693,Debonding,0.9998,False
+8,150,250,25,69.69,Debonding,69.717,Debonding then rupture,0.9996,False
+8,150,250,30,69.709,Debonding then rupture,69.751,Debonding then rupture,0.9994,False
+8,150,250,35,69.735,Debonding then rupture,69.795,Debonding then rupture,0.9991,False
+8,150,250,40,65.032,Debonding then rupture,66.853,Debonding then rupture,0.9728,False
+8,150,250,45,58.997,Debonding then rupture,60.587,Debonding then rupture,0.9738,False
+8,150,250,50,54.156,Debonding then rupture,55.572,Debonding then rupture,0.9745,False
+8,150,250,55,51.131,Debonding then rupture,51.341,Debonding then rupture,0.9959,False
+8,150,250,60,50.44,Debonding then rupture,50.628,Debonding then rupture,0.9963,False
+8,150,250,65,49.803,Debonding then rupture,50.0,Debonding then rupture,0.9961,False
+8,150,250,70,49.216,Debonding then rupture,49.419,Debonding then rupture,0.9959,False
+8,150,250,75,48.67,Debonding then rupture,48.881,Debonding then rupture,0.9957,False
+8,150,250,80,48.158,Debonding then rupture,48.378,Debonding then rupture,0.9955,False
+8,150,250,85,47.676,Debonding then rupture,47.907,Debonding then rupture,0.9952,False
+8,150,250,90,47.223,Debonding then rupture,47.467,Debonding then rupture,0.9949,False
+8,150,300,0,72.778,Debonding,72.778,Debonding,1.0,True
+8,150,300,5,72.78,Debonding,72.782,Debonding,1.0,True
+8,150,300,10,72.787,Debonding,72.792,Debonding,0.9999,False
+8,150,300,15,72.798,Debonding,72.811,Debonding,0.9998,False
+8,150,300,20,72.816,Debonding,72.839,Debonding,0.9997,False
+8,150,300,25,72.84,Debonding,72.876,Debonding then rupture,0.9995,False
+8,150,300,30,72.873,Debonding then rupture,72.927,Debonding then rupture,0.9993,False
+8,150,300,35,72.917,Debonding then rupture,72.992,Debonding then rupture,0.999,False
+8,150,300,40,65.048,Debonding then rupture,66.88,Debonding then rupture,0.9726,False
+8,150,300,45,59.007,Debonding then rupture,60.602,Debonding then rupture,0.9737,False
+8,150,300,50,54.162,Debonding then rupture,55.582,Debonding then rupture,0.9745,False
+8,150,300,55,51.132,Debonding then rupture,51.347,Debonding then rupture,0.9958,False
+8,150,300,60,50.441,Debonding then rupture,50.629,Debonding then rupture,0.9963,False
+8,150,300,65,49.803,Debonding then rupture,50.0,Debonding then rupture,0.9961,False
+8,150,300,70,49.216,Debonding then rupture,49.42,Debonding then rupture,0.9959,False
+8,150,300,75,48.67,Debonding then rupture,48.881,Debonding then rupture,0.9957,False
+8,150,300,80,48.158,Debonding then rupture,48.379,Debonding then rupture,0.9954,False
+8,150,300,85,47.677,Debonding then rupture,47.907,Debonding then rupture,0.9952,False
+8,150,300,90,47.223,Debonding then rupture,47.467,Debonding then rupture,0.9949,False
+8,200,50,0,57.711,Debonding,57.711,Debonding,1.0,True
+8,200,50,5,57.673,Debonding,57.674,Debonding,1.0,True
+8,200,50,10,57.561,Debonding,57.567,Debonding,0.9999,True
+8,200,50,15,57.39,Debonding,57.403,Debonding,0.9998,True
+8,200,50,20,57.178,Debonding,57.198,Debonding,0.9997,True
+8,200,50,25,56.943,Debonding,56.97,Debonding then rupture,0.9995,True
+8,200,50,30,56.699,Debonding,56.732,Debonding then rupture,0.9994,True
+8,200,50,35,56.454,Debonding then rupture,56.493,Debonding then rupture,0.9993,True
+8,200,50,40,56.215,Debonding then rupture,56.26,Debonding then rupture,0.9992,True
+8,200,50,45,55.988,Debonding then rupture,56.036,Debonding then rupture,0.9991,True
+8,200,50,50,55.772,Debonding then rupture,55.824,Debonding then rupture,0.9991,True
+8,200,50,55,55.561,Debonding then rupture,55.62,Debonding then rupture,0.9989,True
+8,200,50,60,55.348,Debonding then rupture,55.414,Debonding then rupture,0.9988,True
+8,200,50,65,55.135,Debonding then rupture,55.208,Debonding then rupture,0.9987,True
+8,200,50,70,54.925,Debonding then rupture,55.005,Debonding then rupture,0.9985,True
+8,200,50,75,54.717,Debonding then rupture,54.805,Debonding then rupture,0.9984,True
+8,200,50,80,54.514,Debonding then rupture,54.609,Debonding then rupture,0.9983,True
+8,200,50,85,54.315,Debonding then rupture,54.418,Debonding then rupture,0.9981,True
+8,200,50,90,54.121,Debonding then rupture,54.231,Debonding then rupture,0.998,False
+8,200,100,0,61.331,Debonding,61.331,Debonding,1.0,True
+8,200,100,5,61.222,Debonding,61.225,Debonding,1.0,True
+8,200,100,10,60.896,Debonding,60.908,Debonding,0.9998,True
+8,200,100,15,60.357,Debonding,60.381,Debonding,0.9996,True
+8,200,100,20,59.608,Debonding,59.651,Debonding,0.9993,True
+8,200,100,25,58.658,Debonding,58.724,Debonding then rupture,0.9989,True
+8,200,100,30,57.646,Debonding,57.718,Debonding then rupture,0.9988,False
+8,200,100,35,57.156,Debonding then rupture,57.221,Debonding then rupture,0.9989,False
+8,200,100,40,56.753,Debonding then rupture,56.819,Debonding then rupture,0.9988,False
+8,200,100,45,56.4,Debonding then rupture,56.467,Debonding then rupture,0.9988,False
+8,200,100,50,56.09,Debonding then rupture,56.158,Debonding then rupture,0.9988,False
+8,200,100,55,55.816,Debonding then rupture,55.884,Debonding then rupture,0.9988,False
+8,200,100,60,55.562,Debonding then rupture,55.636,Debonding then rupture,0.9987,False
+8,200,100,65,55.315,Debonding then rupture,55.395,Debonding then rupture,0.9986,False
+8,200,100,70,55.073,Debonding then rupture,55.161,Debonding then rupture,0.9984,False
+8,200,100,75,54.84,Debonding then rupture,54.933,Debonding then rupture,0.9983,False
+8,200,100,80,54.614,Debonding then rupture,54.715,Debonding then rupture,0.9982,False
+8,200,100,85,54.397,Debonding then rupture,54.505,Debonding then rupture,0.998,False
+8,200,100,90,54.188,Debonding then rupture,54.303,Debonding then rupture,0.9979,False
+8,200,150,0,65.34,Debonding,65.34,Debonding,1.0,True
+8,200,150,5,65.25,Debonding,65.252,Debonding,1.0,True
+8,200,150,10,64.988,Debonding,64.998,Debonding,0.9998,True
+8,200,150,15,64.573,Debonding,64.593,Debonding,0.9997,True
+8,200,150,20,64.042,Debonding,64.074,Debonding,0.9995,False
+8,200,150,25,63.447,Debonding,63.491,Debonding then rupture,0.9993,False
+8,200,150,30,62.856,Debonding then rupture,62.909,Debonding then rupture,0.9992,False
+8,200,150,35,62.296,Debonding then rupture,62.36,Debonding then rupture,0.999,False
+8,200,150,40,61.781,Debonding then rupture,61.86,Debonding then rupture,0.9987,False
+8,200,150,45,61.036,Debonding then rupture,61.229,Debonding then rupture,0.9968,False
+8,200,150,50,56.803,Debonding then rupture,58.175,Debonding then rupture,0.9764,False
+8,200,150,55,55.863,Debonding then rupture,55.933,Debonding then rupture,0.9987,False
+8,200,150,60,55.6,Debonding then rupture,55.674,Debonding then rupture,0.9987,False
+8,200,150,65,55.345,Debonding then rupture,55.425,Debonding then rupture,0.9986,False
+8,200,150,70,55.097,Debonding then rupture,55.184,Debonding then rupture,0.9984,False
+8,200,150,75,54.859,Debonding then rupture,54.952,Debonding then rupture,0.9983,False
+8,200,150,80,54.629,Debonding then rupture,54.73,Debonding then rupture,0.9982,False
+8,200,150,85,54.409,Debonding then rupture,54.516,Debonding then rupture,0.998,False
+8,200,150,90,54.197,Debonding then rupture,54.311,Debonding then rupture,0.9979,False
+8,200,200,0,69.279,Debonding,69.279,Debonding,1.0,True
+8,200,200,5,69.257,Debonding,69.259,Debonding,1.0,True
+8,200,200,10,69.196,Debonding,69.202,Debonding,0.9999,True
+8,200,200,15,69.107,Debonding,69.119,Debonding,0.9998,False
+8,200,200,20,69.002,Debonding,69.022,Debonding,0.9997,False
+8,200,200,25,68.87,Debonding,68.902,Debonding then rupture,0.9995,False
+8,200,200,30,68.729,Debonding then rupture,68.774,Debonding then rupture,0.9993,False
+8,200,200,35,68.604,Debonding then rupture,68.665,Debonding then rupture,0.9991,False
+8,200,200,40,67.784,Debonding then rupture,68.527,Debonding then rupture,0.9892,False
+8,200,200,45,61.833,Debonding then rupture,63.412,Debonding then rupture,0.9751,False
+8,200,200,50,57.016,Debonding then rupture,58.428,Debonding then rupture,0.9758,False
+8,200,200,55,55.872,Debonding then rupture,55.943,Debonding then rupture,0.9987,False
+8,200,200,60,55.607,Debonding then rupture,55.681,Debonding then rupture,0.9987,False
+8,200,200,65,55.351,Debonding then rupture,55.431,Debonding then rupture,0.9986,False
+8,200,200,70,55.102,Debonding then rupture,55.189,Debonding then rupture,0.9984,False
+8,200,200,75,54.863,Debonding then rupture,54.956,Debonding then rupture,0.9983,False
+8,200,200,80,54.632,Debonding then rupture,54.733,Debonding then rupture,0.9982,False
+8,200,200,85,54.411,Debonding then rupture,54.518,Debonding then rupture,0.998,False
+8,200,200,90,54.198,Debonding then rupture,54.313,Debonding then rupture,0.9979,False
+8,200,250,0,72.55,Debonding,72.55,Debonding,1.0,True
+8,200,250,5,72.552,Debonding,72.553,Debonding,1.0,True
+8,200,250,10,72.555,Debonding,72.559,Debonding,0.9999,True
+8,200,250,15,72.561,Debonding,72.57,Debonding,0.9999,False
+8,200,250,20,72.571,Debonding,72.588,Debonding,0.9998,False
+8,200,250,25,72.585,Debonding,72.613,Debonding then rupture,0.9996,False
+8,200,250,30,72.604,Debonding then rupture,72.646,Debonding then rupture,0.9994,False
+8,200,250,35,72.631,Debonding then rupture,72.69,Debonding then rupture,0.9992,False
+8,200,250,40,67.926,Debonding then rupture,69.746,Debonding then rupture,0.9739,False
+8,200,250,45,61.894,Debonding then rupture,63.484,Debonding then rupture,0.975,False
+8,200,250,50,57.051,Debonding then rupture,58.469,Debonding then rupture,0.9757,False
+8,200,250,55,55.874,Debonding then rupture,55.945,Debonding then rupture,0.9987,False
+8,200,250,60,55.609,Debonding then rupture,55.683,Debonding then rupture,0.9987,False
+8,200,250,65,55.352,Debonding then rupture,55.433,Debonding then rupture,0.9985,False
+8,200,250,70,55.103,Debonding then rupture,55.19,Debonding then rupture,0.9984,False
+8,200,250,75,54.863,Debonding then rupture,54.957,Debonding then rupture,0.9983,False
+8,200,250,80,54.633,Debonding then rupture,54.733,Debonding then rupture,0.9982,False
+8,200,250,85,54.411,Debonding then rupture,54.518,Debonding then rupture,0.998,False
+8,200,250,90,54.199,Debonding then rupture,54.313,Debonding then rupture,0.9979,False
+8,200,300,0,75.673,Debonding,75.673,Debonding,1.0,True
+8,200,300,5,75.675,Debonding,75.676,Debonding,1.0,True
+8,200,300,10,75.682,Debonding,75.687,Debonding,0.9999,False
+8,200,300,15,75.693,Debonding,75.706,Debonding,0.9998,False
+8,200,300,20,75.711,Debonding,75.733,Debonding,0.9997,False
+8,200,300,25,75.735,Debonding,75.771,Debonding then rupture,0.9995,False
+8,200,300,30,75.768,Debonding then rupture,75.822,Debonding then rupture,0.9993,False
+8,200,300,35,75.812,Debonding then rupture,75.887,Debonding then rupture,0.999,False
+8,200,300,40,67.938,Debonding then rupture,69.767,Debonding then rupture,0.9738,False
+8,200,300,45,61.9,Debonding then rupture,63.495,Debonding then rupture,0.9749,False
+8,200,300,50,57.06,Debonding then rupture,58.477,Debonding then rupture,0.9758,False
+8,200,300,55,55.875,Debonding then rupture,55.945,Debonding then rupture,0.9987,False
+8,200,300,60,55.609,Debonding then rupture,55.683,Debonding then rupture,0.9987,False
+8,200,300,65,55.352,Debonding then rupture,55.433,Debonding then rupture,0.9985,False
+8,200,300,70,55.103,Debonding then rupture,55.19,Debonding then rupture,0.9984,False
+8,200,300,75,54.864,Debonding then rupture,54.957,Debonding then rupture,0.9983,False
+8,200,300,80,54.633,Debonding then rupture,54.733,Debonding then rupture,0.9982,False
+8,200,300,85,54.411,Debonding then rupture,54.519,Debonding then rupture,0.998,False
+8,200,300,90,54.199,Debonding then rupture,54.313,Debonding then rupture,0.9979,False
+8,250,50,0,60.606,Debonding,60.606,Debonding,1.0,True
+8,250,50,5,60.568,Debonding,60.569,Debonding,1.0,True
+8,250,50,10,60.456,Debonding,60.462,Debonding,0.9999,True
+8,250,50,15,60.285,Debonding,60.298,Debonding,0.9998,True
+8,250,50,20,60.074,Debonding,60.094,Debonding,0.9997,True
+8,250,50,25,59.838,Debonding,59.865,Debonding then rupture,0.9995,True
+8,250,50,30,59.593,Debonding,59.627,Debonding then rupture,0.9994,True
+8,250,50,35,59.349,Debonding then rupture,59.388,Debonding then rupture,0.9993,True
+8,250,50,40,59.111,Debonding then rupture,59.155,Debonding then rupture,0.9993,True
+8,250,50,45,58.883,Debonding then rupture,58.931,Debonding then rupture,0.9992,True
+8,250,50,50,58.668,Debonding then rupture,58.719,Debonding then rupture,0.9991,True
+8,250,50,55,58.466,Debonding then rupture,58.52,Debonding then rupture,0.9991,True
+8,250,50,60,58.277,Debonding then rupture,58.334,Debonding then rupture,0.999,True
+8,250,50,65,58.101,Debonding then rupture,58.16,Debonding then rupture,0.999,True
+8,250,50,70,57.937,Debonding then rupture,57.998,Debonding then rupture,0.9989,True
+8,250,50,75,57.784,Debonding then rupture,57.848,Debonding then rupture,0.9989,True
+8,250,50,80,57.642,Debonding then rupture,57.707,Debonding then rupture,0.9989,True
+8,250,50,85,57.509,Debonding then rupture,57.576,Debonding then rupture,0.9988,True
+8,250,50,90,57.385,Debonding then rupture,57.454,Debonding then rupture,0.9988,False
+8,250,100,0,64.226,Debonding,64.226,Debonding,1.0,True
+8,250,100,5,64.117,Debonding,64.12,Debonding,1.0,True
+8,250,100,10,63.792,Debonding,63.803,Debonding,0.9998,True
+8,250,100,15,63.252,Debonding,63.277,Debonding,0.9996,True
+8,250,100,20,62.503,Debonding,62.547,Debonding,0.9993,True
+8,250,100,25,61.553,Debonding,61.619,Debonding then rupture,0.9989,True
+8,250,100,30,60.541,Debonding,60.613,Debonding then rupture,0.9988,False
+8,250,100,35,60.051,Debonding then rupture,60.116,Debonding then rupture,0.9989,False
+8,250,100,40,59.647,Debonding then rupture,59.714,Debonding then rupture,0.9989,False
+8,250,100,45,59.295,Debonding then rupture,59.362,Debonding then rupture,0.9989,False
+8,250,100,50,58.986,Debonding then rupture,59.053,Debonding then rupture,0.9989,False
+8,250,100,55,58.711,Debonding then rupture,58.779,Debonding then rupture,0.9988,False
+8,250,100,60,58.467,Debonding then rupture,58.535,Debonding then rupture,0.9988,False
+8,250,100,65,58.248,Debonding then rupture,58.317,Debonding then rupture,0.9988,False
+8,250,100,70,58.052,Debonding then rupture,58.121,Debonding then rupture,0.9988,False
+8,250,100,75,57.873,Debonding then rupture,57.944,Debonding then rupture,0.9988,False
+8,250,100,80,57.711,Debonding then rupture,57.782,Debonding then rupture,0.9988,False
+8,250,100,85,57.563,Debonding then rupture,57.635,Debonding then rupture,0.9988,False
+8,250,100,90,57.427,Debonding then rupture,57.501,Debonding then rupture,0.9987,False
+8,250,150,0,68.235,Debonding,68.235,Debonding,1.0,True
+8,250,150,5,68.145,Debonding,68.148,Debonding,1.0,True
+8,250,150,10,67.883,Debonding,67.893,Debonding,0.9999,True
+8,250,150,15,67.469,Debonding,67.489,Debonding,0.9997,True
+8,250,150,20,66.937,Debonding,66.969,Debonding,0.9995,False
+8,250,150,25,66.342,Debonding,66.386,Debonding then rupture,0.9993,False
+8,250,150,30,65.751,Debonding then rupture,65.804,Debonding then rupture,0.9992,False
+8,250,150,35,65.192,Debonding then rupture,65.255,Debonding then rupture,0.999,False
+8,250,150,40,64.676,Debonding then rupture,64.755,Debonding then rupture,0.9988,False
+8,250,150,45,63.931,Debonding then rupture,64.124,Debonding then rupture,0.997,False
+8,250,150,50,59.696,Debonding then rupture,61.071,Debonding then rupture,0.9775,False
+8,250,150,55,58.758,Debonding then rupture,58.828,Debonding then rupture,0.9988,False
+8,250,150,60,58.502,Debonding then rupture,58.571,Debonding then rupture,0.9988,False
+8,250,150,65,58.274,Debonding then rupture,58.344,Debonding then rupture,0.9988,False
+8,250,150,70,58.07,Debonding then rupture,58.141,Debonding then rupture,0.9988,False
+8,250,150,75,57.887,Debonding then rupture,57.958,Debonding then rupture,0.9988,False
+8,250,150,80,57.721,Debonding then rupture,57.793,Debonding then rupture,0.9988,False
+8,250,150,85,57.571,Debonding then rupture,57.643,Debonding then rupture,0.9988,False
+8,250,150,90,57.432,Debonding then rupture,57.506,Debonding then rupture,0.9987,False
+8,250,200,0,72.174,Debonding,72.174,Debonding,1.0,True
+8,250,200,5,72.153,Debonding,72.154,Debonding,1.0,True
+8,250,200,10,72.091,Debonding,72.097,Debonding,0.9999,True
+8,250,200,15,72.003,Debonding,72.014,Debonding,0.9998,False
+8,250,200,20,71.896,Debonding,71.917,Debonding,0.9997,False
+8,250,200,25,71.765,Debonding,71.797,Debonding then rupture,0.9996,False
+8,250,200,30,71.624,Debonding then rupture,71.669,Debonding then rupture,0.9994,False
+8,250,200,35,71.499,Debonding then rupture,71.56,Debonding then rupture,0.9991,False
+8,250,200,40,70.681,Debonding then rupture,71.422,Debonding then rupture,0.9896,False
+8,250,200,45,64.727,Debonding then rupture,66.307,Debonding then rupture,0.9762,False
+8,250,200,50,59.91,Debonding then rupture,61.321,Debonding then rupture,0.977,False
+8,250,200,55,58.768,Debonding then rupture,58.838,Debonding then rupture,0.9988,False
+8,250,200,60,58.509,Debonding then rupture,58.579,Debonding then rupture,0.9988,False
+8,250,200,65,58.279,Debonding then rupture,58.349,Debonding then rupture,0.9988,False
+8,250,200,70,58.074,Debonding then rupture,58.144,Debonding then rupture,0.9988,False
+8,250,200,75,57.89,Debonding then rupture,57.961,Debonding then rupture,0.9988,False
+8,250,200,80,57.724,Debonding then rupture,57.795,Debonding then rupture,0.9988,False
+8,250,200,85,57.572,Debonding then rupture,57.644,Debonding then rupture,0.9988,False
+8,250,200,90,57.433,Debonding then rupture,57.507,Debonding then rupture,0.9987,False
+8,250,250,0,75.445,Debonding,75.445,Debonding,1.0,True
+8,250,250,5,75.447,Debonding,75.448,Debonding,1.0,True
+8,250,250,10,75.45,Debonding,75.454,Debonding,0.9999,True
+8,250,250,15,75.457,Debonding,75.466,Debonding,0.9999,False
+8,250,250,20,75.466,Debonding,75.483,Debonding,0.9998,False
+8,250,250,25,75.48,Debonding,75.508,Debonding then rupture,0.9996,False
+8,250,250,30,75.5,Debonding then rupture,75.541,Debonding then rupture,0.9995,False
+8,250,250,35,75.525,Debonding then rupture,75.585,Debonding then rupture,0.9992,False
+8,250,250,40,70.821,Debonding then rupture,72.643,Debonding then rupture,0.9749,False
+8,250,250,45,64.789,Debonding then rupture,66.379,Debonding then rupture,0.976,False
+8,250,250,50,59.949,Debonding then rupture,61.362,Debonding then rupture,0.977,False
+8,250,250,55,58.77,Debonding then rupture,58.84,Debonding then rupture,0.9988,False
+8,250,250,60,58.51,Debonding then rupture,58.58,Debonding then rupture,0.9988,False
+8,250,250,65,58.28,Debonding then rupture,58.35,Debonding then rupture,0.9988,False
+8,250,250,70,58.075,Debonding then rupture,58.145,Debonding then rupture,0.9988,False
+8,250,250,75,57.891,Debonding then rupture,57.961,Debonding then rupture,0.9988,False
+8,250,250,80,57.724,Debonding then rupture,57.795,Debonding then rupture,0.9988,False
+8,250,250,85,57.572,Debonding then rupture,57.645,Debonding then rupture,0.9987,False
+8,250,250,90,57.434,Debonding then rupture,57.507,Debonding then rupture,0.9987,False
+8,250,300,0,78.568,Debonding,78.568,Debonding,1.0,True
+8,250,300,5,78.57,Debonding,78.572,Debonding,1.0,True
+8,250,300,10,78.577,Debonding,78.582,Debonding,0.9999,False
+8,250,300,15,78.589,Debonding,78.601,Debonding,0.9998,False
+8,250,300,20,78.606,Debonding,78.629,Debonding,0.9997,False
+8,250,300,25,78.63,Debonding,78.666,Debonding then rupture,0.9995,False
+8,250,300,30,78.663,Debonding then rupture,78.717,Debonding then rupture,0.9993,False
+8,250,300,35,78.707,Debonding then rupture,78.783,Debonding then rupture,0.999,False
+8,250,300,40,70.833,Debonding then rupture,72.67,Debonding then rupture,0.9747,False
+8,250,300,45,64.795,Debonding then rupture,66.39,Debonding then rupture,0.976,False
+8,250,300,50,59.956,Debonding then rupture,61.371,Debonding then rupture,0.9769,False
+8,250,300,55,58.77,Debonding then rupture,58.841,Debonding then rupture,0.9988,False
+8,250,300,60,58.51,Debonding then rupture,58.581,Debonding then rupture,0.9988,False
+8,250,300,65,58.281,Debonding then rupture,58.35,Debonding then rupture,0.9988,False
+8,250,300,70,58.075,Debonding then rupture,58.145,Debonding then rupture,0.9988,False
+8,250,300,75,57.891,Debonding then rupture,57.961,Debonding then rupture,0.9988,False
+8,250,300,80,57.724,Debonding then rupture,57.795,Debonding then rupture,0.9988,False
+8,250,300,85,57.572,Debonding then rupture,57.645,Debonding then rupture,0.9987,False
+8,250,300,90,57.434,Debonding then rupture,57.507,Debonding then rupture,0.9987,False
+8,300,50,0,63.501,Debonding,63.501,Debonding,1.0,True
+8,300,50,5,63.463,Debonding,63.464,Debonding,1.0,True
+8,300,50,10,63.351,Debonding,63.358,Debonding,0.9999,True
+8,300,50,15,63.18,Debonding,63.193,Debonding,0.9998,True
+8,300,50,20,62.968,Debonding,62.989,Debonding,0.9997,True
+8,300,50,25,62.734,Debonding,62.76,Debonding,0.9996,True
+8,300,50,30,62.488,Debonding,62.523,Debonding then rupture,0.9994,True
+8,300,50,35,62.244,Debonding then rupture,62.283,Debonding then rupture,0.9994,True
+8,300,50,40,62.006,Debonding then rupture,62.05,Debonding then rupture,0.9993,True
+8,300,50,45,61.778,Debonding then rupture,61.826,Debonding then rupture,0.9992,True
+8,300,50,50,61.563,Debonding then rupture,61.615,Debonding then rupture,0.9992,True
+8,300,50,55,61.361,Debonding then rupture,61.416,Debonding then rupture,0.9991,True
+8,300,50,60,61.172,Debonding then rupture,61.229,Debonding then rupture,0.9991,True
+8,300,50,65,60.996,Debonding then rupture,61.056,Debonding then rupture,0.999,True
+8,300,50,70,60.832,Debonding then rupture,60.893,Debonding then rupture,0.999,True
+8,300,50,75,60.679,Debonding then rupture,60.743,Debonding then rupture,0.9989,True
+8,300,50,80,60.537,Debonding then rupture,60.602,Debonding then rupture,0.9989,True
+8,300,50,85,60.404,Debonding then rupture,60.472,Debonding then rupture,0.9989,True
+8,300,50,90,60.28,Debonding then rupture,60.35,Debonding then rupture,0.9988,False
+8,300,100,0,67.122,Debonding,67.122,Debonding,1.0,True
+8,300,100,5,67.012,Debonding,67.015,Debonding,1.0,True
+8,300,100,10,66.687,Debonding,66.698,Debonding,0.9998,True
+8,300,100,15,66.147,Debonding,66.172,Debonding,0.9996,True
+8,300,100,20,65.399,Debonding,65.442,Debonding,0.9993,True
+8,300,100,25,64.448,Debonding,64.514,Debonding then rupture,0.999,True
+8,300,100,30,63.437,Debonding,63.508,Debonding then rupture,0.9989,False
+8,300,100,35,62.946,Debonding then rupture,63.012,Debonding then rupture,0.999,False
+8,300,100,40,62.543,Debonding then rupture,62.609,Debonding then rupture,0.9989,False
+8,300,100,45,62.19,Debonding then rupture,62.258,Debonding then rupture,0.9989,False
+8,300,100,50,61.881,Debonding then rupture,61.948,Debonding then rupture,0.9989,False
+8,300,100,55,61.606,Debonding then rupture,61.674,Debonding then rupture,0.9989,False
+8,300,100,60,61.362,Debonding then rupture,61.431,Debonding then rupture,0.9989,False
+8,300,100,65,61.144,Debonding then rupture,61.212,Debonding then rupture,0.9989,False
+8,300,100,70,60.947,Debonding then rupture,61.016,Debonding then rupture,0.9989,False
+8,300,100,75,60.769,Debonding then rupture,60.839,Debonding then rupture,0.9988,False
+8,300,100,80,60.606,Debonding then rupture,60.677,Debonding then rupture,0.9988,False
+8,300,100,85,60.458,Debonding then rupture,60.53,Debonding then rupture,0.9988,False
+8,300,100,90,60.322,Debonding then rupture,60.396,Debonding then rupture,0.9988,False
+8,300,150,0,71.13,Debonding,71.13,Debonding,1.0,True
+8,300,150,5,71.04,Debonding,71.043,Debonding,1.0,True
+8,300,150,10,70.778,Debonding,70.788,Debonding,0.9999,True
+8,300,150,15,70.363,Debonding,70.383,Debonding,0.9997,True
+8,300,150,20,69.832,Debonding,69.864,Debonding,0.9995,False
+8,300,150,25,69.237,Debonding,69.281,Debonding then rupture,0.9994,False
+8,300,150,30,68.647,Debonding,68.699,Debonding then rupture,0.9992,False
+8,300,150,35,68.086,Debonding then rupture,68.151,Debonding then rupture,0.999,False
+8,300,150,40,67.57,Debonding then rupture,67.65,Debonding then rupture,0.9988,False
+8,300,150,45,66.826,Debonding then rupture,67.019,Debonding then rupture,0.9971,False
+8,300,150,50,62.591,Debonding then rupture,63.965,Debonding then rupture,0.9785,False
+8,300,150,55,61.653,Debonding then rupture,61.723,Debonding then rupture,0.9989,False
+8,300,150,60,61.397,Debonding then rupture,61.467,Debonding then rupture,0.9989,False
+8,300,150,65,61.169,Debonding then rupture,61.239,Debonding then rupture,0.9989,False
+8,300,150,70,60.966,Debonding then rupture,61.036,Debonding then rupture,0.9989,False
+8,300,150,75,60.783,Debonding then rupture,60.853,Debonding then rupture,0.9988,False
+8,300,150,80,60.617,Debonding then rupture,60.688,Debonding then rupture,0.9988,False
+8,300,150,85,60.466,Debonding then rupture,60.538,Debonding then rupture,0.9988,False
+8,300,150,90,60.328,Debonding then rupture,60.401,Debonding then rupture,0.9988,False
+8,300,200,0,75.07,Debonding,75.07,Debonding,1.0,True
+8,300,200,5,75.048,Debonding,75.049,Debonding,1.0,True
+8,300,200,10,74.987,Debonding,74.992,Debonding,0.9999,True
+8,300,200,15,74.898,Debonding,74.909,Debonding,0.9999,False
+8,300,200,20,74.792,Debonding,74.812,Debonding,0.9997,False
+8,300,200,25,74.66,Debonding,74.692,Debonding then rupture,0.9996,False
+8,300,200,30,74.519,Debonding then rupture,74.564,Debonding then rupture,0.9994,False
+8,300,200,35,74.394,Debonding then rupture,74.455,Debonding then rupture,0.9992,False
+8,300,200,40,73.576,Debonding then rupture,74.317,Debonding then rupture,0.99,False
+8,300,200,45,67.619,Debonding then rupture,69.201,Debonding then rupture,0.9771,False
+8,300,200,50,62.806,Debonding then rupture,64.218,Debonding then rupture,0.978,False
+8,300,200,55,61.662,Debonding then rupture,61.733,Debonding then rupture,0.9988,False
+8,300,200,60,61.404,Debonding then rupture,61.474,Debonding then rupture,0.9989,False
+8,300,200,65,61.174,Debonding then rupture,61.244,Debonding then rupture,0.9989,False
+8,300,200,70,60.969,Debonding then rupture,61.04,Debonding then rupture,0.9988,False
+8,300,200,75,60.785,Debonding then rupture,60.856,Debonding then rupture,0.9988,False
+8,300,200,80,60.619,Debonding then rupture,60.69,Debonding then rupture,0.9988,False
+8,300,200,85,60.467,Debonding then rupture,60.539,Debonding then rupture,0.9988,False
+8,300,200,90,60.329,Debonding then rupture,60.402,Debonding then rupture,0.9988,False
+8,300,250,0,78.341,Debonding,78.341,Debonding,1.0,True
+8,300,250,5,78.342,Debonding,78.343,Debonding,1.0,True
+8,300,250,10,78.345,Debonding,78.35,Debonding,0.9999,True
+8,300,250,15,78.352,Debonding,78.361,Debonding,0.9999,False
+8,300,250,20,78.361,Debonding,78.378,Debonding,0.9998,False
+8,300,250,25,78.375,Debonding,78.403,Debonding then rupture,0.9996,False
+8,300,250,30,78.395,Debonding then rupture,78.436,Debonding then rupture,0.9995,False
+8,300,250,35,78.421,Debonding then rupture,78.481,Debonding then rupture,0.9992,False
+8,300,250,40,73.717,Debonding then rupture,75.534,Debonding then rupture,0.9759,False
+8,300,250,45,67.683,Debonding then rupture,69.275,Debonding then rupture,0.977,False
+8,300,250,50,62.841,Debonding then rupture,64.259,Debonding then rupture,0.9779,False
+8,300,250,55,61.664,Debonding then rupture,61.735,Debonding then rupture,0.9988,False
+8,300,250,60,61.405,Debonding then rupture,61.476,Debonding then rupture,0.9988,False
+8,300,250,65,61.175,Debonding then rupture,61.245,Debonding then rupture,0.9989,False
+8,300,250,70,60.97,Debonding then rupture,61.04,Debonding then rupture,0.9989,False
+8,300,250,75,60.786,Debonding then rupture,60.857,Debonding then rupture,0.9988,False
+8,300,250,80,60.619,Debonding then rupture,60.69,Debonding then rupture,0.9988,False
+8,300,250,85,60.467,Debonding then rupture,60.54,Debonding then rupture,0.9988,False
+8,300,250,90,60.329,Debonding then rupture,60.403,Debonding then rupture,0.9988,False
+8,300,300,0,81.463,Debonding,81.463,Debonding,1.0,True
+8,300,300,5,81.466,Debonding,81.467,Debonding,1.0,True
+8,300,300,10,81.472,Debonding,81.478,Debonding,0.9999,False
+8,300,300,15,81.484,Debonding,81.496,Debonding,0.9999,False
+8,300,300,20,81.501,Debonding,81.524,Debonding,0.9997,False
+8,300,300,25,81.526,Debonding,81.561,Debonding then rupture,0.9996,False
+8,300,300,30,81.558,Debonding then rupture,81.612,Debonding then rupture,0.9993,False
+8,300,300,35,81.602,Debonding then rupture,81.678,Debonding then rupture,0.9991,False
+8,300,300,40,73.731,Debonding then rupture,75.561,Debonding then rupture,0.9758,False
+8,300,300,45,67.692,Debonding then rupture,69.285,Debonding then rupture,0.977,False
+8,300,300,50,62.85,Debonding then rupture,64.267,Debonding then rupture,0.978,False
+8,300,300,55,61.665,Debonding then rupture,61.736,Debonding then rupture,0.9988,False
+8,300,300,60,61.405,Debonding then rupture,61.476,Debonding then rupture,0.9988,False
+8,300,300,65,61.175,Debonding then rupture,61.245,Debonding then rupture,0.9989,False
+8,300,300,70,60.97,Debonding then rupture,61.041,Debonding then rupture,0.9988,False
+8,300,300,75,60.786,Debonding then rupture,60.857,Debonding then rupture,0.9988,False
+8,300,300,80,60.619,Debonding then rupture,60.69,Debonding then rupture,0.9988,False
+8,300,300,85,60.468,Debonding then rupture,60.54,Debonding then rupture,0.9988,False
+8,300,300,90,60.329,Debonding then rupture,60.403,Debonding then rupture,0.9988,False
+10,50,50,0,46.513,Debonding,46.513,Debonding,1.0,True
+10,50,50,5,46.463,Debonding,46.463,Debonding,1.0,True
+10,50,50,10,46.302,Debonding,46.3,Debonding,1.0,True
+10,50,50,15,46.042,Debonding,46.039,Debonding then rupture,1.0001,True
+10,50,50,20,45.675,Debonding,45.676,Debonding then rupture,1.0,True
+10,50,50,25,45.207,Debonding then rupture,45.205,Debonding then rupture,1.0,True
+10,50,50,30,44.639,Debonding then rupture,44.636,Debonding then rupture,1.0001,True
+10,50,50,35,43.97,Debonding then rupture,43.971,Debonding then rupture,1.0,True
+10,50,50,40,43.206,Debonding then rupture,43.204,Debonding then rupture,1.0,True
+10,50,50,45,42.344,Debonding then rupture,42.346,Debonding then rupture,1.0,True
+10,50,50,50,41.394,Debonding then rupture,41.399,Debonding then rupture,0.9999,True
+10,50,50,55,40.356,Debonding then rupture,40.361,Debonding then rupture,0.9999,True
+10,50,50,60,39.233,Debonding then rupture,39.242,Debonding then rupture,0.9998,True
+10,50,50,65,38.032,Debonding then rupture,38.045,Debonding then rupture,0.9997,True
+10,50,50,70,36.754,Debonding then rupture,36.773,Debonding then rupture,0.9995,True
+10,50,50,75,35.411,Debonding then rupture,35.437,Debonding then rupture,0.9993,True
+10,50,50,80,34.005,Debonding then rupture,34.042,Debonding then rupture,0.9989,True
+10,50,50,85,32.545,Debonding then rupture,32.597,Debonding then rupture,0.9984,True
+10,50,50,90,31.04,Debonding then rupture,31.111,Debonding then rupture,0.9977,False
+10,50,100,0,64.433,Debonding,64.433,Debonding,1.0,True
+10,50,100,5,64.353,Debonding,64.354,Debonding,1.0,True
+10,50,100,10,64.104,Debonding,64.111,Debonding,0.9999,True
+10,50,100,15,63.695,Debonding,63.708,Debonding then rupture,0.9998,True
+10,50,100,20,63.122,Debonding then rupture,63.144,Debonding then rupture,0.9997,True
+10,50,100,25,62.386,Debonding then rupture,62.423,Debonding then rupture,0.9994,True
+10,50,100,30,61.492,Debonding then rupture,61.543,Debonding then rupture,0.9992,False
+10,50,100,35,60.442,Debonding then rupture,60.513,Debonding then rupture,0.9988,False
+10,50,100,40,59.236,Debonding then rupture,59.328,Debonding then rupture,0.9984,False
+10,50,100,45,57.879,Debonding then rupture,57.998,Debonding then rupture,0.9979,False
+10,50,100,50,56.374,Debonding then rupture,54.608,Rupture,1.0323,False
+10,50,100,55,54.727,Debonding then rupture,51.473,Rupture,1.0632,False
+10,50,100,60,52.938,Debonding then rupture,48.716,Rupture,1.0867,False
+10,50,100,65,51.161,Debonding then rupture,46.264,Rupture,1.1058,False
+10,50,100,70,49.321,Debonding then rupture,44.065,Rupture,1.1193,False
+10,50,100,75,47.012,Debonding then rupture,42.09,Rupture,1.1169,False
+10,50,100,80,43.646,Debonding then rupture,40.326,Rupture,1.0823,False
+10,50,100,85,40.473,Debonding then rupture,38.785,Rupture,1.0435,False
+10,50,100,90,37.555,Debonding then rupture,37.555,Rupture,1.0,False
+10,50,150,0,76.006,Debonding,76.006,Debonding,1.0,True
+10,50,150,5,75.902,Debonding,75.905,Debonding,1.0,True
+10,50,150,10,75.592,Debonding,75.601,Debonding,0.9999,True
+10,50,150,15,75.076,Debonding,75.096,Debonding then rupture,0.9997,True
+10,50,150,20,74.356,Debonding then rupture,74.391,Debonding then rupture,0.9995,False
+10,50,150,25,73.432,Debonding then rupture,73.487,Debonding then rupture,0.9993,False
+10,50,150,30,72.307,Debonding then rupture,72.387,Debonding then rupture,0.9989,False
+10,50,150,35,71.063,Debonding then rupture,66.703,Rupture,1.0654,False
+10,50,150,40,69.909,Debonding then rupture,61.943,Rupture,1.1286,False
+10,50,150,45,68.847,Debonding then rupture,57.89,Rupture,1.1893,False
+10,50,150,50,67.855,Debonding then rupture,54.381,Rupture,1.2478,False
+10,50,150,55,66.262,Debonding then rupture,51.302,Rupture,1.2916,False
+10,50,150,60,61.022,Debonding then rupture,48.573,Rupture,1.2563,False
+10,50,150,65,56.141,Debonding then rupture,46.132,Rupture,1.217,False
+10,50,150,70,51.736,Debonding then rupture,43.934,Rupture,1.1776,False
+10,50,150,75,47.765,Debonding then rupture,41.949,Rupture,1.1386,False
+10,50,150,80,44.169,Debonding then rupture,40.159,Rupture,1.0999,False
+10,50,150,85,40.89,Debonding then rupture,38.56,Rupture,1.0604,False
+10,50,150,90,37.881,Debonding then rupture,37.183,Rupture,1.0188,False
+10,50,200,0,81.968,Debonding,81.968,Debonding,1.0,True
+10,50,200,5,81.892,Debonding,81.891,Debonding,1.0,True
+10,50,200,10,81.678,Debonding,81.673,Debonding,1.0001,True
+10,50,200,15,81.355,Debonding,81.342,Debonding then rupture,1.0002,False
+10,50,200,20,80.965,Debonding then rupture,80.938,Debonding then rupture,1.0003,False
+10,50,200,25,80.543,Debonding then rupture,80.498,Debonding then rupture,1.0006,False
+10,50,200,30,80.116,Debonding then rupture,72.268,Rupture,1.1086,False
+10,50,200,35,79.705,Debonding then rupture,66.618,Rupture,1.1964,False
+10,50,200,40,79.308,Debonding then rupture,61.889,Rupture,1.2815,False
+10,50,200,45,78.783,Debonding then rupture,57.852,Rupture,1.3618,False
+10,50,200,50,73.484,Debonding then rupture,54.351,Rupture,1.352,False
+10,50,200,55,66.974,Debonding then rupture,51.278,Rupture,1.3061,False
+10,50,200,60,61.335,Debonding then rupture,48.551,Rupture,1.2633,False
+10,50,200,65,56.344,Debonding then rupture,46.111,Rupture,1.2219,False
+10,50,200,70,51.888,Debonding then rupture,43.913,Rupture,1.1816,False
+10,50,200,75,47.891,Debonding then rupture,41.925,Rupture,1.1423,False
+10,50,200,80,44.267,Debonding then rupture,40.131,Rupture,1.1031,False
+10,50,200,85,40.968,Debonding then rupture,38.524,Rupture,1.0634,False
+10,50,200,90,37.939,Debonding then rupture,37.134,Rupture,1.0217,False
+10,50,250,0,86.523,Debonding,86.523,Debonding,1.0,True
+10,50,250,5,86.507,Debonding,86.505,Debonding,1.0,True
+10,50,250,10,86.462,Debonding,86.454,Debonding,1.0001,True
+10,50,250,15,86.396,Debonding,86.378,Debonding then rupture,1.0002,False
+10,50,250,20,86.319,Debonding then rupture,86.287,Debonding then rupture,1.0004,False
+10,50,250,25,86.238,Debonding then rupture,79.248,Rupture,1.0882,False
+10,50,250,30,86.16,Debonding then rupture,72.236,Rupture,1.1928,False
+10,50,250,35,86.089,Debonding then rupture,66.602,Rupture,1.2926,False
+10,50,250,40,86.024,Debonding then rupture,61.878,Rupture,1.3902,False
+10,50,250,45,81.507,Debonding then rupture,57.844,Rupture,1.4091,False
+10,50,250,50,73.643,Debonding then rupture,54.345,Rupture,1.3551,False
+10,50,250,55,67.072,Debonding then rupture,51.273,Rupture,1.3081,False
+10,50,250,60,61.398,Debonding then rupture,48.546,Rupture,1.2647,False
+10,50,250,65,56.386,Debonding then rupture,46.107,Rupture,1.2229,False
+10,50,250,70,51.925,Debonding then rupture,43.908,Rupture,1.1826,False
+10,50,250,75,47.918,Debonding then rupture,41.92,Rupture,1.1431,False
+10,50,250,80,44.289,Debonding then rupture,40.125,Rupture,1.1038,False
+10,50,250,85,40.986,Debonding then rupture,38.517,Rupture,1.0641,False
+10,50,250,90,37.953,Debonding then rupture,37.123,Rupture,1.0224,False
+10,50,300,0,90.426,Debonding,90.426,Debonding,1.0,True
+10,50,300,5,90.426,Debonding,90.424,Debonding,1.0,True
+10,50,300,10,90.423,Debonding,90.415,Debonding,1.0001,False
+10,50,300,15,90.42,Debonding,90.403,Debonding then rupture,1.0002,False
+10,50,300,20,90.417,Debonding then rupture,90.387,Debonding then rupture,1.0003,False
+10,50,300,25,90.416,Debonding then rupture,79.197,Rupture,1.1417,False
+10,50,300,30,90.419,Debonding then rupture,72.228,Rupture,1.2519,False
+10,50,300,35,90.427,Debonding then rupture,66.598,Rupture,1.3578,False
+10,50,300,40,90.424,Debonding then rupture,61.875,Rupture,1.4614,False
+10,50,300,45,81.582,Debonding then rupture,57.842,Rupture,1.4104,False
+10,50,300,50,73.676,Debonding then rupture,54.344,Rupture,1.3557,False
+10,50,300,55,67.091,Debonding then rupture,51.271,Rupture,1.3086,False
+10,50,300,60,61.41,Debonding then rupture,48.545,Rupture,1.265,False
+10,50,300,65,56.397,Debonding then rupture,46.106,Rupture,1.2232,False
+10,50,300,70,51.933,Debonding then rupture,43.907,Rupture,1.1828,False
+10,50,300,75,47.925,Debonding then rupture,41.919,Rupture,1.1433,False
+10,50,300,80,44.294,Debonding then rupture,40.124,Rupture,1.1039,False
+10,50,300,85,40.991,Debonding then rupture,38.515,Rupture,1.0643,False
+10,50,300,90,37.957,Debonding then rupture,37.12,Rupture,1.0225,False
+10,100,50,0,62.788,Debonding,62.788,Debonding,1.0,True
+10,100,50,5,62.711,Debonding,62.712,Debonding,1.0,True
+10,100,50,10,62.485,Debonding,62.489,Debonding,0.9999,True
+10,100,50,15,62.104,Debonding,62.115,Debonding,0.9998,True
+10,100,50,20,61.579,Debonding,61.597,Debonding,0.9997,True
+10,100,50,25,60.907,Debonding,60.936,Debonding,0.9995,True
+10,100,50,30,60.097,Debonding,60.138,Debonding then rupture,0.9993,True
+10,100,50,35,59.153,Debonding,59.212,Debonding then rupture,0.999,True
+10,100,50,40,58.087,Debonding then rupture,58.165,Debonding then rupture,0.9987,True
+10,100,50,45,56.907,Debonding then rupture,57.01,Debonding then rupture,0.9982,True
+10,100,50,50,55.631,Debonding then rupture,55.759,Debonding then rupture,0.9977,True
+10,100,50,55,54.274,Debonding then rupture,54.433,Debonding then rupture,0.9971,True
+10,100,50,60,52.856,Debonding then rupture,53.05,Debonding then rupture,0.9963,True
+10,100,50,65,51.4,Debonding then rupture,51.636,Debonding then rupture,0.9954,True
+10,100,50,70,49.94,Debonding then rupture,50.22,Debonding then rupture,0.9944,True
+10,100,50,75,48.497,Debonding then rupture,48.828,Debonding then rupture,0.9932,True
+10,100,50,80,47.095,Debonding then rupture,47.475,Debonding then rupture,0.992,True
+10,100,50,85,45.746,Debonding then rupture,46.176,Debonding then rupture,0.9907,True
+10,100,50,90,44.461,Debonding then rupture,44.945,Debonding then rupture,0.9892,False
+10,100,100,0,74.507,Debonding,74.507,Debonding,1.0,True
+10,100,100,5,74.371,Debonding,74.374,Debonding,1.0,True
+10,100,100,10,73.967,Debonding,73.98,Debonding,0.9998,True
+10,100,100,15,73.294,Debonding,73.323,Debonding,0.9996,True
+10,100,100,20,72.355,Debonding,72.406,Debonding,0.9993,True
+10,100,100,25,71.153,Debonding,71.233,Debonding,0.9989,True
+10,100,100,30,69.694,Debonding,69.807,Debonding then rupture,0.9984,False
+10,100,100,35,67.987,Debonding,68.14,Debonding then rupture,0.9978,False
+10,100,100,40,66.052,Debonding then rupture,66.247,Debonding then rupture,0.9971,False
+10,100,100,45,63.921,Debonding then rupture,64.158,Debonding then rupture,0.9963,False
+10,100,100,50,61.64,Debonding then rupture,61.918,Debonding then rupture,0.9955,False
+10,100,100,55,59.274,Debonding then rupture,59.588,Debonding then rupture,0.9947,False
+10,100,100,60,56.896,Debonding then rupture,57.244,Debonding then rupture,0.9939,False
+10,100,100,65,54.928,Debonding then rupture,55.172,Debonding then rupture,0.9956,False
+10,100,100,70,52.989,Debonding then rupture,53.427,Debonding then rupture,0.9918,False
+10,100,100,75,50.337,Debonding then rupture,51.539,Debonding then rupture,0.9767,False
+10,100,100,80,48.437,Debonding then rupture,48.936,Debonding then rupture,0.9898,False
+10,100,100,85,46.737,Debonding then rupture,47.283,Debonding then rupture,0.9885,False
+10,100,100,90,45.196,Debonding then rupture,45.795,Debonding then rupture,0.9869,False
+10,100,150,0,80.584,Debonding,80.584,Debonding,1.0,True
+10,100,150,5,80.434,Debonding,80.437,Debonding,1.0,True
+10,100,150,10,79.99,Debonding,80.005,Debonding,0.9998,True
+10,100,150,15,79.273,Debonding,79.305,Debonding,0.9996,True
+10,100,150,20,78.316,Debonding,78.37,Debonding,0.9993,False
+10,100,150,25,77.179,Debonding,77.256,Debonding,0.999,False
+10,100,150,30,75.949,Debonding,76.044,Debonding then rupture,0.9988,False
+10,100,150,35,74.742,Debonding,74.846,Debonding then rupture,0.9986,False
+10,100,150,40,73.631,Debonding then rupture,73.744,Debonding then rupture,0.9985,False
+10,100,150,45,72.608,Debonding then rupture,72.741,Debonding then rupture,0.9982,False
+10,100,150,50,71.623,Debonding then rupture,71.781,Debonding then rupture,0.9978,False
+10,100,150,55,69.336,Debonding then rupture,70.463,Debonding then rupture,0.984,False
+10,100,150,60,63.997,Debonding then rupture,65.869,Debonding then rupture,0.9716,False
+10,100,150,65,59.17,Debonding then rupture,60.964,Debonding then rupture,0.9706,False
+10,100,150,70,54.846,Debonding then rupture,56.549,Debonding then rupture,0.9699,False
+10,100,150,75,50.958,Debonding then rupture,52.573,Debonding then rupture,0.9693,False
+10,100,150,80,48.701,Debonding then rupture,49.194,Debonding then rupture,0.99,False
+10,100,150,85,46.909,Debonding then rupture,47.448,Debonding then rupture,0.9886,False
+10,100,150,90,45.304,Debonding then rupture,45.9,Debonding then rupture,0.987,False
+10,100,200,0,85.587,Debonding,85.587,Debonding,1.0,True
+10,100,200,5,85.513,Debonding,85.515,Debonding,1.0,True
+10,100,200,10,85.305,Debonding,85.313,Debonding,0.9999,True
+10,100,200,15,84.993,Debonding,85.01,Debonding,0.9998,False
+10,100,200,20,84.618,Debonding,84.648,Debonding,0.9996,False
+10,100,200,25,84.216,Debonding,84.262,Debonding,0.9995,False
+10,100,200,30,83.813,Debonding,83.877,Debonding then rupture,0.9992,False
+10,100,200,35,83.427,Debonding then rupture,83.514,Debonding then rupture,0.999,False
+10,100,200,40,83.06,Debonding then rupture,83.175,Debonding then rupture,0.9986,False
+10,100,200,45,82.547,Debonding then rupture,82.723,Debonding then rupture,0.9979,False
+10,100,200,50,76.259,Debonding then rupture,78.472,Debonding then rupture,0.9718,False
+10,100,200,55,69.827,Debonding then rupture,71.88,Debonding then rupture,0.9714,False
+10,100,200,60,64.261,Debonding then rupture,66.18,Debonding then rupture,0.971,False
+10,100,200,65,59.349,Debonding then rupture,61.164,Debonding then rupture,0.9703,False
+10,100,200,70,54.98,Debonding then rupture,56.692,Debonding then rupture,0.9698,False
+10,100,200,75,51.069,Debonding then rupture,52.692,Debonding then rupture,0.9692,False
+10,100,200,80,48.762,Debonding then rupture,49.259,Debonding then rupture,0.9899,False
+10,100,200,85,46.948,Debonding then rupture,47.488,Debonding then rupture,0.9886,False
+10,100,200,90,45.328,Debonding then rupture,45.924,Debonding then rupture,0.987,False
+10,100,250,0,90.142,Debonding,90.142,Debonding,1.0,True
+10,100,250,5,90.128,Debonding,90.13,Debonding,1.0,True
+10,100,250,10,90.09,Debonding,90.096,Debonding,0.9999,True
+10,100,250,15,90.034,Debonding,90.048,Debonding,0.9998,False
+10,100,250,20,89.972,Debonding,89.996,Debonding,0.9997,False
+10,100,250,25,89.91,Debonding,89.947,Debonding,0.9996,False
+10,100,250,30,89.854,Debonding,89.908,Debonding then rupture,0.9994,False
+10,100,250,35,89.809,Debonding then rupture,89.883,Debonding then rupture,0.9992,False
+10,100,250,40,89.776,Debonding then rupture,89.875,Debonding then rupture,0.9989,False
+10,100,250,45,84.193,Debonding then rupture,86.647,Debonding then rupture,0.9717,False
+10,100,250,50,76.396,Debonding then rupture,78.638,Debonding then rupture,0.9715,False
+10,100,250,55,69.907,Debonding then rupture,71.971,Debonding then rupture,0.9713,False
+10,100,250,60,64.317,Debonding then rupture,66.242,Debonding then rupture,0.9709,False
+10,100,250,65,59.388,Debonding then rupture,61.205,Debonding then rupture,0.9703,False
+10,100,250,70,55.012,Debonding then rupture,56.727,Debonding then rupture,0.9698,False
+10,100,250,75,51.097,Debonding then rupture,52.72,Debonding then rupture,0.9692,False
+10,100,250,80,48.777,Debonding then rupture,49.274,Debonding then rupture,0.9899,False
+10,100,250,85,46.957,Debonding then rupture,47.497,Debonding then rupture,0.9886,False
+10,100,250,90,45.334,Debonding then rupture,45.93,Debonding then rupture,0.987,False
+10,100,300,0,94.045,Debonding,94.045,Debonding,1.0,True
+10,100,300,5,94.046,Debonding,94.048,Debonding,1.0,True
+10,100,300,10,94.05,Debonding,94.056,Debonding,0.9999,False
+10,100,300,15,94.057,Debonding,94.07,Debonding,0.9999,False
+10,100,300,20,94.067,Debonding,94.092,Debonding,0.9997,False
+10,100,300,25,94.083,Debonding,94.123,Debonding,0.9996,False
+10,100,300,30,94.106,Debonding,94.165,Debonding then rupture,0.9994,False
+10,100,300,35,94.139,Debonding then rupture,94.223,Debonding then rupture,0.9991,False
+10,100,300,40,94.19,Debonding then rupture,94.303,Debonding then rupture,0.9988,False
+10,100,300,45,84.243,Debonding then rupture,86.714,Debonding then rupture,0.9715,False
+10,100,300,50,76.424,Debonding then rupture,78.673,Debonding then rupture,0.9714,False
+10,100,300,55,69.93,Debonding then rupture,71.994,Debonding then rupture,0.9713,False
+10,100,300,60,64.329,Debonding then rupture,66.256,Debonding then rupture,0.9709,False
+10,100,300,65,59.397,Debonding then rupture,61.214,Debonding then rupture,0.9703,False
+10,100,300,70,55.02,Debonding then rupture,56.735,Debonding then rupture,0.9698,False
+10,100,300,75,51.103,Debonding then rupture,52.726,Debonding then rupture,0.9692,False
+10,100,300,80,48.781,Debonding then rupture,49.278,Debonding then rupture,0.9899,False
+10,100,300,85,46.959,Debonding then rupture,47.499,Debonding then rupture,0.9886,False
+10,100,300,90,45.335,Debonding then rupture,45.931,Debonding then rupture,0.987,False
+10,150,50,0,73.24,Debonding,73.24,Debonding,1.0,True
+10,150,50,5,73.164,Debonding,73.166,Debonding,1.0,True
+10,150,50,10,72.939,Debonding,72.948,Debonding,0.9999,True
+10,150,50,15,72.569,Debonding,72.589,Debonding,0.9997,True
+10,150,50,20,72.063,Debonding,72.098,Debonding,0.9995,True
+10,150,50,25,71.432,Debonding,71.488,Debonding,0.9992,True
+10,150,50,30,70.692,Debonding,70.773,Debonding,0.9989,True
+10,150,50,35,69.864,Debonding,69.973,Debonding then rupture,0.9984,True
+10,150,50,40,68.966,Debonding then rupture,69.107,Debonding then rupture,0.998,True
+10,150,50,45,68.023,Debonding then rupture,68.198,Debonding then rupture,0.9974,True
+10,150,50,50,67.056,Debonding then rupture,67.267,Debonding then rupture,0.9969,True
+10,150,50,55,66.086,Debonding then rupture,66.331,Debonding then rupture,0.9963,True
+10,150,50,60,65.129,Debonding then rupture,65.409,Debonding then rupture,0.9957,True
+10,150,50,65,64.204,Debonding then rupture,64.511,Debonding then rupture,0.9952,True
+10,150,50,70,63.313,Debonding then rupture,63.647,Debonding then rupture,0.9948,True
+10,150,50,75,62.465,Debonding then rupture,62.822,Debonding then rupture,0.9943,True
+10,150,50,80,61.661,Debonding then rupture,62.039,Debonding then rupture,0.9939,True
+10,150,50,85,60.904,Debonding then rupture,61.296,Debonding then rupture,0.9936,True
+10,150,50,90,60.19,Debonding then rupture,60.596,Debonding then rupture,0.9933,False
+10,150,100,0,79.235,Debonding,79.235,Debonding,1.0,True
+10,150,100,5,79.089,Debonding,79.092,Debonding,1.0,True
+10,150,100,10,78.654,Debonding,78.668,Debonding,0.9998,True
+10,150,100,15,77.94,Debonding,77.972,Debonding,0.9996,True
+10,150,100,20,76.971,Debonding,77.027,Debonding,0.9993,True
+10,150,100,25,75.816,Debonding,75.9,Debonding,0.9989,True
+10,150,100,30,74.547,Debonding,74.663,Debonding then rupture,0.9984,False
+10,150,100,35,73.174,Debonding,73.325,Debonding then rupture,0.9979,False
+10,150,100,40,71.75,Debonding then rupture,71.939,Debonding then rupture,0.9974,False
+10,150,100,45,70.315,Debonding then rupture,70.544,Debonding then rupture,0.9968,False
+10,150,100,50,68.911,Debonding then rupture,69.177,Debonding then rupture,0.9962,False
+10,150,100,55,67.567,Debonding then rupture,67.869,Debonding then rupture,0.9956,False
+10,150,100,60,66.299,Debonding then rupture,66.637,Debonding then rupture,0.9949,False
+10,150,100,65,65.12,Debonding then rupture,65.488,Debonding then rupture,0.9944,False
+10,150,100,70,64.032,Debonding then rupture,64.422,Debonding then rupture,0.9939,False
+10,150,100,75,63.026,Debonding then rupture,63.44,Debonding then rupture,0.9935,False
+10,150,100,80,62.102,Debonding then rupture,62.535,Debonding then rupture,0.9931,False
+10,150,100,85,61.251,Debonding then rupture,61.698,Debonding then rupture,0.9928,False
+10,150,100,90,60.466,Debonding then rupture,60.929,Debonding then rupture,0.9924,False
+10,150,150,0,84.203,Debonding,84.203,Debonding,1.0,True
+10,150,150,5,84.053,Debonding,84.056,Debonding,1.0,True
+10,150,150,10,83.61,Debonding,83.624,Debonding,0.9998,True
+10,150,150,15,82.892,Debonding,82.924,Debonding,0.9996,True
+10,150,150,20,81.935,Debonding,81.988,Debonding,0.9994,False
+10,150,150,25,80.798,Debonding,80.875,Debonding,0.999,False
+10,150,150,30,79.568,Debonding,79.663,Debonding then rupture,0.9988,False
+10,150,150,35,78.361,Debonding,78.466,Debonding then rupture,0.9987,False
+10,150,150,40,77.25,Debonding then rupture,77.366,Debonding then rupture,0.9985,False
+10,150,150,45,76.228,Debonding then rupture,76.362,Debonding then rupture,0.9982,False
+10,150,150,50,75.242,Debonding then rupture,75.402,Debonding then rupture,0.9979,False
+10,150,150,55,72.953,Debonding then rupture,74.085,Debonding then rupture,0.9847,False
+10,150,150,60,67.614,Debonding then rupture,69.467,Debonding then rupture,0.9733,False
+10,150,150,65,65.304,Debonding then rupture,65.674,Debonding then rupture,0.9944,False
+10,150,150,70,64.165,Debonding then rupture,64.558,Debonding then rupture,0.9939,False
+10,150,150,75,63.126,Debonding then rupture,63.537,Debonding then rupture,0.9935,False
+10,150,150,80,62.173,Debonding then rupture,62.605,Debonding then rupture,0.9931,False
+10,150,150,85,61.302,Debonding then rupture,61.748,Debonding then rupture,0.9928,False
+10,150,150,90,60.502,Debonding then rupture,60.963,Debonding then rupture,0.9924,False
+10,150,200,0,89.206,Debonding,89.206,Debonding,1.0,True
+10,150,200,5,89.132,Debonding,89.134,Debonding,1.0,True
+10,150,200,10,88.924,Debonding,88.932,Debonding,0.9999,True
+10,150,200,15,88.612,Debonding,88.63,Debonding,0.9998,False
+10,150,200,20,88.237,Debonding,88.267,Debonding,0.9997,False
+10,150,200,25,87.835,Debonding,87.882,Debonding,0.9995,False
+10,150,200,30,87.432,Debonding,87.498,Debonding then rupture,0.9992,False
+10,150,200,35,87.047,Debonding,87.135,Debonding then rupture,0.999,False
+10,150,200,40,86.68,Debonding then rupture,86.796,Debonding then rupture,0.9987,False
+10,150,200,45,86.167,Debonding then rupture,86.346,Debonding then rupture,0.9979,False
+10,150,200,50,79.879,Debonding then rupture,82.066,Debonding then rupture,0.9734,False
+10,150,200,55,73.444,Debonding then rupture,75.475,Debonding then rupture,0.9731,False
+10,150,200,60,67.877,Debonding then rupture,69.779,Debonding then rupture,0.9727,False
+10,150,200,65,65.348,Debonding then rupture,65.718,Debonding then rupture,0.9944,False
+10,150,200,70,64.196,Debonding then rupture,64.59,Debonding then rupture,0.9939,False
+10,150,200,75,63.148,Debonding then rupture,63.559,Debonding then rupture,0.9935,False
+10,150,200,80,62.189,Debonding then rupture,62.621,Debonding then rupture,0.9931,False
+10,150,200,85,61.313,Debonding then rupture,61.76,Debonding then rupture,0.9928,False
+10,150,200,90,60.51,Debonding then rupture,60.971,Debonding then rupture,0.9924,False
+10,150,250,0,93.761,Debonding,93.761,Debonding,1.0,True
+10,150,250,5,93.747,Debonding,93.749,Debonding,1.0,True
+10,150,250,10,93.709,Debonding,93.715,Debonding,0.9999,True
+10,150,250,15,93.653,Debonding,93.668,Debonding,0.9998,False
+10,150,250,20,93.591,Debonding,93.616,Debonding,0.9997,False
+10,150,250,25,93.529,Debonding,93.567,Debonding,0.9996,False
+10,150,250,30,93.473,Debonding,93.528,Debonding then rupture,0.9994,False
+10,150,250,35,93.429,Debonding then rupture,93.504,Debonding then rupture,0.9992,False
+10,150,250,40,93.396,Debonding then rupture,93.497,Debonding then rupture,0.9989,False
+10,150,250,45,87.806,Debonding then rupture,90.234,Debonding then rupture,0.9731,False
+10,150,250,50,80.008,Debonding then rupture,82.23,Debonding then rupture,0.973,False
+10,150,250,55,73.525,Debonding then rupture,75.569,Debonding then rupture,0.973,False
+10,150,250,60,67.933,Debonding then rupture,69.839,Debonding then rupture,0.9727,False
+10,150,250,65,65.358,Debonding then rupture,65.728,Debonding then rupture,0.9944,False
+10,150,250,70,64.204,Debonding then rupture,64.598,Debonding then rupture,0.9939,False
+10,150,250,75,63.154,Debonding then rupture,63.565,Debonding then rupture,0.9935,False
+10,150,250,80,62.193,Debonding then rupture,62.625,Debonding then rupture,0.9931,False
+10,150,250,85,61.316,Debonding then rupture,61.762,Debonding then rupture,0.9928,False
+10,150,250,90,60.512,Debonding then rupture,60.973,Debonding then rupture,0.9924,False
+10,150,300,0,97.664,Debonding,97.664,Debonding,1.0,True
+10,150,300,5,97.665,Debonding,97.667,Debonding,1.0,True
+10,150,300,10,97.669,Debonding,97.675,Debonding,0.9999,False
+10,150,300,15,97.676,Debonding,97.689,Debonding,0.9999,False
+10,150,300,20,97.687,Debonding,97.711,Debonding,0.9998,False
+10,150,300,25,97.702,Debonding,97.743,Debonding,0.9996,False
+10,150,300,30,97.726,Debonding,97.786,Debonding then rupture,0.9994,False
+10,150,300,35,97.758,Debonding then rupture,97.843,Debonding then rupture,0.9991,False
+10,150,300,40,97.809,Debonding then rupture,97.925,Debonding then rupture,0.9988,False
+10,150,300,45,87.858,Debonding then rupture,90.305,Debonding then rupture,0.9729,False
+10,150,300,50,80.035,Debonding then rupture,82.264,Debonding then rupture,0.9729,False
+10,150,300,55,73.545,Debonding then rupture,75.587,Debonding then rupture,0.973,False
+10,150,300,60,67.945,Debonding then rupture,69.854,Debonding then rupture,0.9727,False
+10,150,300,65,65.361,Debonding then rupture,65.731,Debonding then rupture,0.9944,False
+10,150,300,70,64.205,Debonding then rupture,64.6,Debonding then rupture,0.9939,False
+10,150,300,75,63.155,Debonding then rupture,63.566,Debonding then rupture,0.9935,False
+10,150,300,80,62.194,Debonding then rupture,62.626,Debonding then rupture,0.9931,False
+10,150,300,85,61.317,Debonding then rupture,61.763,Debonding then rupture,0.9928,False
+10,150,300,90,60.512,Debonding then rupture,60.973,Debonding then rupture,0.9924,False
+10,200,50,0,78.473,Debonding,78.473,Debonding,1.0,True
+10,200,50,5,78.426,Debonding,78.428,Debonding,1.0,True
+10,200,50,10,78.29,Debonding,78.298,Debonding,0.9999,True
+10,200,50,15,78.08,Debonding,78.097,Debonding,0.9998,True
+10,200,50,20,77.813,Debonding,77.841,Debonding,0.9996,True
+10,200,50,25,77.49,Debonding,77.532,Debonding,0.9995,True
+10,200,50,30,77.119,Debonding,77.176,Debonding,0.9993,True
+10,200,50,35,76.711,Debonding,76.785,Debonding then rupture,0.999,True
+10,200,50,40,76.277,Debonding then rupture,76.367,Debonding then rupture,0.9988,True
+10,200,50,45,75.824,Debonding then rupture,75.931,Debonding then rupture,0.9986,True
+10,200,50,50,75.361,Debonding then rupture,75.484,Debonding then rupture,0.9984,True
+10,200,50,55,74.893,Debonding then rupture,75.031,Debonding then rupture,0.9982,True
+10,200,50,60,74.425,Debonding then rupture,74.579,Debonding then rupture,0.9979,True
+10,200,50,65,73.963,Debonding then rupture,74.132,Debonding then rupture,0.9977,True
+10,200,50,70,73.508,Debonding then rupture,73.69,Debonding then rupture,0.9975,True
+10,200,50,75,73.061,Debonding then rupture,73.258,Debonding then rupture,0.9973,True
+10,200,50,80,72.626,Debonding then rupture,72.836,Debonding then rupture,0.9971,True
+10,200,50,85,72.202,Debonding then rupture,72.426,Debonding then rupture,0.9969,True
+10,200,50,90,71.79,Debonding then rupture,72.027,Debonding then rupture,0.9967,False
+10,200,100,0,82.854,Debonding,82.854,Debonding,1.0,True
+10,200,100,5,82.707,Debonding,82.711,Debonding,1.0,True
+10,200,100,10,82.273,Debonding,82.287,Debonding,0.9998,True
+10,200,100,15,81.559,Debonding,81.591,Debonding,0.9996,True
+10,200,100,20,80.59,Debonding,80.646,Debonding,0.9993,True
+10,200,100,25,79.435,Debonding,79.519,Debonding,0.9989,True
+10,200,100,30,78.526,Debonding,78.625,Debonding then rupture,0.9987,False
+10,200,100,35,77.884,Debonding,77.98,Debonding then rupture,0.9988,False
+10,200,100,40,77.289,Debonding then rupture,77.403,Debonding then rupture,0.9985,False
+10,200,100,45,76.688,Debonding then rupture,76.82,Debonding then rupture,0.9983,False
+10,200,100,50,76.092,Debonding then rupture,76.24,Debonding then rupture,0.9981,False
+10,200,100,55,75.506,Debonding then rupture,75.67,Debonding then rupture,0.9978,False
+10,200,100,60,74.937,Debonding then rupture,75.116,Debonding then rupture,0.9976,False
+10,200,100,65,74.387,Debonding then rupture,74.58,Debonding then rupture,0.9974,False
+10,200,100,70,73.858,Debonding then rupture,74.064,Debonding then rupture,0.9972,False
+10,200,100,75,73.349,Debonding then rupture,73.57,Debonding then rupture,0.997,False
+10,200,100,80,72.862,Debonding then rupture,73.098,Debonding then rupture,0.9968,False
+10,200,100,85,72.397,Debonding then rupture,72.647,Debonding then rupture,0.9966,False
+10,200,100,90,71.951,Debonding then rupture,72.217,Debonding then rupture,0.9963,False
+10,200,150,0,87.821,Debonding,87.821,Debonding,1.0,True
+10,200,150,5,87.672,Debonding,87.675,Debonding,1.0,True
+10,200,150,10,87.228,Debonding,87.243,Debonding,0.9998,True
+10,200,150,15,86.511,Debonding,86.543,Debonding,0.9996,True
+10,200,150,20,85.554,Debonding,85.607,Debonding,0.9994,False
+10,200,150,25,84.417,Debonding,84.494,Debonding,0.9991,False
+10,200,150,30,83.187,Debonding,83.282,Debonding then rupture,0.9989,False
+10,200,150,35,81.98,Debonding,82.085,Debonding then rupture,0.9987,False
+10,200,150,40,80.869,Debonding then rupture,80.985,Debonding then rupture,0.9986,False
+10,200,150,45,79.847,Debonding then rupture,79.981,Debonding then rupture,0.9983,False
+10,200,150,50,78.861,Debonding then rupture,79.022,Debonding then rupture,0.998,False
+10,200,150,55,76.572,Debonding then rupture,77.703,Debonding then rupture,0.9854,False
+10,200,150,60,75.038,Debonding then rupture,75.218,Debonding then rupture,0.9976,False
+10,200,150,65,74.467,Debonding then rupture,74.661,Debonding then rupture,0.9974,False
+10,200,150,70,73.92,Debonding then rupture,74.127,Debonding then rupture,0.9972,False
+10,200,150,75,73.398,Debonding then rupture,73.618,Debonding then rupture,0.997,False
+10,200,150,80,72.9,Debonding then rupture,73.134,Debonding then rupture,0.9968,False
+10,200,150,85,72.425,Debonding then rupture,72.673,Debonding then rupture,0.9966,False
+10,200,150,90,71.972,Debonding then rupture,72.236,Debonding then rupture,0.9963,False
+10,200,200,0,92.825,Debonding,92.825,Debonding,1.0,True
+10,200,200,5,92.751,Debonding,92.753,Debonding,1.0,True
+10,200,200,10,92.543,Debonding,92.551,Debonding,0.9999,True
+10,200,200,15,92.231,Debonding,92.249,Debonding,0.9998,False
+10,200,200,20,91.856,Debonding,91.886,Debonding,0.9997,False
+10,200,200,25,91.454,Debonding,91.501,Debonding,0.9995,False
+10,200,200,30,91.051,Debonding,91.117,Debonding then rupture,0.9993,False
+10,200,200,35,90.666,Debonding,90.754,Debonding then rupture,0.999,False
+10,200,200,40,90.299,Debonding then rupture,90.415,Debonding then rupture,0.9987,False
+10,200,200,45,89.786,Debonding then rupture,89.964,Debonding then rupture,0.998,False
+10,200,200,50,83.497,Debonding then rupture,85.684,Debonding then rupture,0.9745,False
+10,200,200,55,77.064,Debonding then rupture,79.095,Debonding then rupture,0.9743,False
+10,200,200,60,75.062,Debonding then rupture,75.242,Debonding then rupture,0.9976,False
+10,200,200,65,74.486,Debonding then rupture,74.68,Debonding then rupture,0.9974,False
+10,200,200,70,73.934,Debonding then rupture,74.142,Debonding then rupture,0.9972,False
+10,200,200,75,73.409,Debonding then rupture,73.63,Debonding then rupture,0.997,False
+10,200,200,80,72.909,Debonding then rupture,73.143,Debonding then rupture,0.9968,False
+10,200,200,85,72.431,Debonding then rupture,72.679,Debonding then rupture,0.9966,False
+10,200,200,90,71.977,Debonding then rupture,72.24,Debonding then rupture,0.9964,False
+10,200,250,0,97.38,Debonding,97.38,Debonding,1.0,True
+10,200,250,5,97.366,Debonding,97.368,Debonding,1.0,True
+10,200,250,10,97.327,Debonding,97.334,Debonding,0.9999,True
+10,200,250,15,97.272,Debonding,97.287,Debonding,0.9998,False
+10,200,250,20,97.21,Debonding,97.235,Debonding,0.9997,False
+10,200,250,25,97.148,Debonding,97.186,Debonding,0.9996,False
+10,200,250,30,97.092,Debonding,97.147,Debonding then rupture,0.9994,False
+10,200,250,35,97.048,Debonding then rupture,97.123,Debonding then rupture,0.9992,False
+10,200,250,40,97.015,Debonding then rupture,97.116,Debonding then rupture,0.999,False
+10,200,250,45,91.427,Debonding then rupture,93.855,Debonding then rupture,0.9741,False
+10,200,250,50,83.631,Debonding then rupture,85.849,Debonding then rupture,0.9742,False
+10,200,250,55,77.144,Debonding then rupture,79.186,Debonding then rupture,0.9742,False
+10,200,250,60,75.067,Debonding then rupture,75.248,Debonding then rupture,0.9976,False
+10,200,250,65,74.49,Debonding then rupture,74.685,Debonding then rupture,0.9974,False
+10,200,250,70,73.938,Debonding then rupture,74.146,Debonding then rupture,0.9972,False
+10,200,250,75,73.411,Debonding then rupture,73.632,Debonding then rupture,0.997,False
+10,200,250,80,72.911,Debonding then rupture,73.145,Debonding then rupture,0.9968,False
+10,200,250,85,72.433,Debonding then rupture,72.68,Debonding then rupture,0.9966,False
+10,200,250,90,71.978,Debonding then rupture,72.241,Debonding then rupture,0.9964,False
+10,200,300,0,101.283,Debonding,101.283,Debonding,1.0,True
+10,200,300,5,101.284,Debonding,101.286,Debonding,1.0,True
+10,200,300,10,101.288,Debonding,101.294,Debonding,0.9999,False
+10,200,300,15,101.295,Debonding,101.309,Debonding,0.9999,False
+10,200,300,20,101.305,Debonding,101.331,Debonding,0.9997,False
+10,200,300,25,101.321,Debonding,101.362,Debonding,0.9996,False
+10,200,300,30,101.344,Debonding,101.405,Debonding then rupture,0.9994,False
+10,200,300,35,101.377,Debonding then rupture,101.463,Debonding then rupture,0.9992,False
+10,200,300,40,101.428,Debonding then rupture,101.544,Debonding then rupture,0.9989,False
+10,200,300,45,91.476,Debonding then rupture,93.922,Debonding then rupture,0.974,False
+10,200,300,50,83.659,Debonding then rupture,85.883,Debonding then rupture,0.9741,False
+10,200,300,55,77.164,Debonding then rupture,79.208,Debonding then rupture,0.9742,False
+10,200,300,60,75.068,Debonding then rupture,75.249,Debonding then rupture,0.9976,False
+10,200,300,65,74.491,Debonding then rupture,74.686,Debonding then rupture,0.9974,False
+10,200,300,70,73.939,Debonding then rupture,74.146,Debonding then rupture,0.9972,False
+10,200,300,75,73.412,Debonding then rupture,73.633,Debonding then rupture,0.997,False
+10,200,300,80,72.911,Debonding then rupture,73.145,Debonding then rupture,0.9968,False
+10,200,300,85,72.433,Debonding then rupture,72.681,Debonding then rupture,0.9966,False
+10,200,300,90,71.978,Debonding then rupture,72.241,Debonding then rupture,0.9964,False
+10,250,50,0,82.092,Debonding,82.092,Debonding,1.0,True
+10,250,50,5,82.045,Debonding,82.047,Debonding,1.0,True
+10,250,50,10,81.909,Debonding,81.917,Debonding,0.9999,True
+10,250,50,15,81.699,Debonding,81.716,Debonding,0.9998,True
+10,250,50,20,81.435,Debonding,81.463,Debonding,0.9997,True
+10,250,50,25,81.138,Debonding,81.176,Debonding,0.9995,True
+10,250,50,30,80.824,Debonding,80.871,Debonding,0.9994,True
+10,250,50,35,80.506,Debonding,80.561,Debonding then rupture,0.9993,True
+10,250,50,40,80.193,Debonding then rupture,80.255,Debonding then rupture,0.9992,True
+10,250,50,45,79.89,Debonding then rupture,79.959,Debonding then rupture,0.9991,True
+10,250,50,50,79.601,Debonding then rupture,79.676,Debonding then rupture,0.9991,True
+10,250,50,55,79.327,Debonding then rupture,79.407,Debonding then rupture,0.999,True
+10,250,50,60,79.07,Debonding then rupture,79.153,Debonding then rupture,0.999,True
+10,250,50,65,78.828,Debonding then rupture,78.914,Debonding then rupture,0.9989,True
+10,250,50,70,78.602,Debonding then rupture,78.691,Debonding then rupture,0.9989,True
+10,250,50,75,78.389,Debonding then rupture,78.482,Debonding then rupture,0.9988,True
+10,250,50,80,78.191,Debonding then rupture,78.285,Debonding then rupture,0.9988,True
+10,250,50,85,78.004,Debonding then rupture,78.101,Debonding then rupture,0.9988,True
+10,250,50,90,77.825,Debonding then rupture,77.928,Debonding then rupture,0.9987,False
+10,250,100,0,86.472,Debonding,86.472,Debonding,1.0,True
+10,250,100,5,86.327,Debonding,86.33,Debonding,1.0,True
+10,250,100,10,85.892,Debonding,85.906,Debonding,0.9998,True
+10,250,100,15,85.178,Debonding,85.21,Debonding,0.9996,True
+10,250,100,20,84.209,Debonding,84.265,Debonding,0.9993,True
+10,250,100,25,83.054,Debonding,83.138,Debonding,0.999,True
+10,250,100,30,82.145,Debonding,82.243,Debonding then rupture,0.9988,False
+10,250,100,35,81.504,Debonding,81.599,Debonding then rupture,0.9988,False
+10,250,100,40,80.964,Debonding then rupture,81.062,Debonding then rupture,0.9988,False
+10,250,100,45,80.488,Debonding then rupture,80.588,Debonding then rupture,0.9988,False
+10,250,100,50,80.066,Debonding then rupture,80.167,Debonding then rupture,0.9987,False
+10,250,100,55,79.689,Debonding then rupture,79.791,Debonding then rupture,0.9987,False
+10,250,100,60,79.352,Debonding then rupture,79.455,Debonding then rupture,0.9987,False
+10,250,100,65,79.049,Debonding then rupture,79.153,Debonding then rupture,0.9987,False
+10,250,100,70,78.774,Debonding then rupture,78.88,Debonding then rupture,0.9987,False
+10,250,100,75,78.525,Debonding then rupture,78.632,Debonding then rupture,0.9986,False
+10,250,100,80,78.298,Debonding then rupture,78.406,Debonding then rupture,0.9986,False
+10,250,100,85,78.089,Debonding then rupture,78.2,Debonding then rupture,0.9986,False
+10,250,100,90,77.895,Debonding then rupture,78.01,Debonding then rupture,0.9985,False
+10,250,150,0,91.44,Debonding,91.44,Debonding,1.0,True
+10,250,150,5,91.291,Debonding,91.294,Debonding,1.0,True
+10,250,150,10,90.848,Debonding,90.862,Debonding,0.9998,True
+10,250,150,15,90.13,Debonding,90.162,Debonding,0.9996,True
+10,250,150,20,89.173,Debonding,89.227,Debonding,0.9994,False
+10,250,150,25,88.036,Debonding,88.113,Debonding,0.9991,False
+10,250,150,30,86.806,Debonding,86.902,Debonding then rupture,0.9989,False
+10,250,150,35,85.599,Debonding,85.703,Debonding then rupture,0.9988,False
+10,250,150,40,84.488,Debonding then rupture,84.604,Debonding then rupture,0.9986,False
+10,250,150,45,83.466,Debonding then rupture,83.6,Debonding then rupture,0.9984,False
+10,250,150,50,82.48,Debonding then rupture,82.64,Debonding then rupture,0.9981,False
+10,250,150,55,80.191,Debonding then rupture,81.323,Debonding then rupture,0.9861,False
+10,250,150,60,79.411,Debonding then rupture,79.516,Debonding then rupture,0.9987,False
+10,250,150,65,79.092,Debonding then rupture,79.197,Debonding then rupture,0.9987,False
+10,250,150,70,78.806,Debonding then rupture,78.912,Debonding then rupture,0.9987,False
+10,250,150,75,78.549,Debonding then rupture,78.656,Debonding then rupture,0.9986,False
+10,250,150,80,78.315,Debonding then rupture,78.423,Debonding then rupture,0.9986,False
+10,250,150,85,78.101,Debonding then rupture,78.212,Debonding then rupture,0.9986,False
+10,250,150,90,77.904,Debonding then rupture,78.018,Debonding then rupture,0.9985,False
+10,250,200,0,96.443,Debonding,96.443,Debonding,1.0,True
+10,250,200,5,96.37,Debonding,96.372,Debonding,1.0,True
+10,250,200,10,96.161,Debonding,96.17,Debonding,0.9999,True
+10,250,200,15,95.85,Debonding,95.867,Debonding,0.9998,False
+10,250,200,20,95.475,Debonding,95.505,Debonding,0.9997,False
+10,250,200,25,95.073,Debonding,95.119,Debonding,0.9995,False
+10,250,200,30,94.669,Debonding,94.736,Debonding then rupture,0.9993,False
+10,250,200,35,94.285,Debonding,94.373,Debonding then rupture,0.9991,False
+10,250,200,40,93.918,Debonding then rupture,94.034,Debonding then rupture,0.9988,False
+10,250,200,45,93.405,Debonding then rupture,93.583,Debonding then rupture,0.9981,False
+10,250,200,50,87.111,Debonding then rupture,89.305,Debonding then rupture,0.9754,False
+10,250,200,55,80.683,Debonding then rupture,82.712,Debonding then rupture,0.9755,False
+10,250,200,60,79.424,Debonding then rupture,79.53,Debonding then rupture,0.9987,False
+10,250,200,65,79.102,Debonding then rupture,79.208,Debonding then rupture,0.9987,False
+10,250,200,70,78.814,Debonding then rupture,78.92,Debonding then rupture,0.9987,False
+10,250,200,75,78.554,Debonding then rupture,78.661,Debonding then rupture,0.9986,False
+10,250,200,80,78.319,Debonding then rupture,78.427,Debonding then rupture,0.9986,False
+10,250,200,85,78.104,Debonding then rupture,78.214,Debonding then rupture,0.9986,False
+10,250,200,90,77.906,Debonding then rupture,78.02,Debonding then rupture,0.9985,False
+10,250,250,0,100.999,Debonding,100.999,Debonding,1.0,True
+10,250,250,5,100.985,Debonding,100.987,Debonding,1.0,True
+10,250,250,10,100.946,Debonding,100.953,Debonding,0.9999,True
+10,250,250,15,100.891,Debonding,100.905,Debonding,0.9999,False
+10,250,250,20,100.829,Debonding,100.854,Debonding,0.9998,False
+10,250,250,25,100.767,Debonding,100.805,Debonding,0.9996,False
+10,250,250,30,100.711,Debonding,100.766,Debonding then rupture,0.9995,False
+10,250,250,35,100.666,Debonding then rupture,100.742,Debonding then rupture,0.9992,False
+10,250,250,40,100.634,Debonding then rupture,100.735,Debonding then rupture,0.999,False
+10,250,250,45,95.049,Debonding then rupture,97.474,Debonding then rupture,0.9751,False
+10,250,250,50,87.246,Debonding then rupture,89.468,Debonding then rupture,0.9752,False
+10,250,250,55,80.763,Debonding then rupture,82.805,Debonding then rupture,0.9753,False
+10,250,250,60,79.427,Debonding then rupture,79.534,Debonding then rupture,0.9987,False
+10,250,250,65,79.105,Debonding then rupture,79.21,Debonding then rupture,0.9987,False
+10,250,250,70,78.815,Debonding then rupture,78.922,Debonding then rupture,0.9986,False
+10,250,250,75,78.555,Debonding then rupture,78.662,Debonding then rupture,0.9986,False
+10,250,250,80,78.32,Debonding then rupture,78.428,Debonding then rupture,0.9986,False
+10,250,250,85,78.104,Debonding then rupture,78.215,Debonding then rupture,0.9986,False
+10,250,250,90,77.907,Debonding then rupture,78.021,Debonding then rupture,0.9985,False
+10,250,300,0,104.902,Debonding,104.902,Debonding,1.0,True
+10,250,300,5,104.903,Debonding,104.904,Debonding,1.0,True
+10,250,300,10,104.907,Debonding,104.913,Debonding,0.9999,False
+10,250,300,15,104.914,Debonding,104.927,Debonding,0.9999,False
+10,250,300,20,104.924,Debonding,104.949,Debonding,0.9998,False
+10,250,300,25,104.94,Debonding,104.981,Debonding,0.9996,False
+10,250,300,30,104.963,Debonding,105.024,Debonding then rupture,0.9994,False
+10,250,300,35,104.996,Debonding then rupture,105.081,Debonding then rupture,0.9992,False
+10,250,300,40,105.047,Debonding then rupture,105.163,Debonding then rupture,0.9989,False
+10,250,300,45,95.101,Debonding then rupture,97.538,Debonding then rupture,0.975,False
+10,250,300,50,87.273,Debonding then rupture,89.501,Debonding then rupture,0.9751,False
+10,250,300,55,80.783,Debonding then rupture,82.827,Debonding then rupture,0.9753,False
+10,250,300,60,79.428,Debonding then rupture,79.535,Debonding then rupture,0.9987,False
+10,250,300,65,79.105,Debonding then rupture,79.211,Debonding then rupture,0.9987,False
+10,250,300,70,78.816,Debonding then rupture,78.922,Debonding then rupture,0.9987,False
+10,250,300,75,78.556,Debonding then rupture,78.663,Debonding then rupture,0.9986,False
+10,250,300,80,78.32,Debonding then rupture,78.428,Debonding then rupture,0.9986,False
+10,250,300,85,78.104,Debonding then rupture,78.215,Debonding then rupture,0.9986,False
+10,250,300,90,77.907,Debonding then rupture,78.021,Debonding then rupture,0.9985,False
+10,300,50,0,85.711,Debonding,85.711,Debonding,1.0,True
+10,300,50,5,85.664,Debonding,85.666,Debonding,1.0,True
+10,300,50,10,85.528,Debonding,85.536,Debonding,0.9999,True
+10,300,50,15,85.318,Debonding,85.335,Debonding,0.9998,True
+10,300,50,20,85.054,Debonding,85.081,Debonding,0.9997,True
+10,300,50,25,84.757,Debonding,84.794,Debonding,0.9996,True
+10,300,50,30,84.443,Debonding,84.49,Debonding,0.9994,True
+10,300,50,35,84.125,Debonding,84.18,Debonding then rupture,0.9993,True
+10,300,50,40,83.812,Debonding then rupture,83.874,Debonding then rupture,0.9993,True
+10,300,50,45,83.509,Debonding then rupture,83.578,Debonding then rupture,0.9992,True
+10,300,50,50,83.22,Debonding then rupture,83.294,Debonding then rupture,0.9991,True
+10,300,50,55,82.946,Debonding then rupture,83.026,Debonding then rupture,0.999,True
+10,300,50,60,82.689,Debonding then rupture,82.772,Debonding then rupture,0.999,True
+10,300,50,65,82.447,Debonding then rupture,82.534,Debonding then rupture,0.9989,True
+10,300,50,70,82.22,Debonding then rupture,82.31,Debonding then rupture,0.9989,True
+10,300,50,75,82.008,Debonding then rupture,82.101,Debonding then rupture,0.9989,True
+10,300,50,80,81.809,Debonding then rupture,81.904,Debonding then rupture,0.9988,True
+10,300,50,85,81.622,Debonding then rupture,81.72,Debonding then rupture,0.9988,True
+10,300,50,90,81.447,Debonding then rupture,81.548,Debonding then rupture,0.9988,False
+10,300,100,0,90.091,Debonding,90.091,Debonding,1.0,True
+10,300,100,5,89.946,Debonding,89.95,Debonding,1.0,True
+10,300,100,10,89.511,Debonding,89.525,Debonding,0.9998,True
+10,300,100,15,88.797,Debonding,88.829,Debonding,0.9996,True
+10,300,100,20,87.828,Debonding,87.884,Debonding,0.9994,True
+10,300,100,25,86.673,Debonding,86.757,Debonding,0.999,True
+10,300,100,30,85.764,Debonding,85.862,Debonding then rupture,0.9989,False
+10,300,100,35,85.123,Debonding,85.218,Debonding then rupture,0.9989,False
+10,300,100,40,84.583,Debonding then rupture,84.681,Debonding then rupture,0.9988,False
+10,300,100,45,84.107,Debonding then rupture,84.207,Debonding then rupture,0.9988,False
+10,300,100,50,83.684,Debonding then rupture,83.785,Debonding then rupture,0.9988,False
+10,300,100,55,83.308,Debonding then rupture,83.41,Debonding then rupture,0.9988,False
+10,300,100,60,82.971,Debonding then rupture,83.074,Debonding then rupture,0.9988,False
+10,300,100,65,82.668,Debonding then rupture,82.772,Debonding then rupture,0.9987,False
+10,300,100,70,82.394,Debonding then rupture,82.499,Debonding then rupture,0.9987,False
+10,300,100,75,82.144,Debonding then rupture,82.251,Debonding then rupture,0.9987,False
+10,300,100,80,81.917,Debonding then rupture,82.025,Debonding then rupture,0.9987,False
+10,300,100,85,81.708,Debonding then rupture,81.819,Debonding then rupture,0.9986,False
+10,300,100,90,81.515,Debonding then rupture,81.628,Debonding then rupture,0.9986,False
+10,300,150,0,95.059,Debonding,95.059,Debonding,1.0,True
+10,300,150,5,94.909,Debonding,94.913,Debonding,1.0,True
+10,300,150,10,94.466,Debonding,94.481,Debonding,0.9998,True
+10,300,150,15,93.749,Debonding,93.781,Debonding,0.9997,True
+10,300,150,20,92.792,Debonding,92.846,Debonding,0.9994,False
+10,300,150,25,91.656,Debonding,91.731,Debonding,0.9992,False
+10,300,150,30,90.425,Debonding,90.52,Debonding then rupture,0.999,False
+10,300,150,35,89.217,Debonding,89.322,Debonding then rupture,0.9988,False
+10,300,150,40,88.106,Debonding then rupture,88.222,Debonding then rupture,0.9987,False
+10,300,150,45,87.085,Debonding then rupture,87.219,Debonding then rupture,0.9985,False
+10,300,150,50,86.099,Debonding then rupture,86.259,Debonding then rupture,0.9981,False
+10,300,150,55,83.809,Debonding then rupture,84.941,Debonding then rupture,0.9867,False
+10,300,150,60,83.03,Debonding then rupture,83.135,Debonding then rupture,0.9987,False
+10,300,150,65,82.711,Debonding then rupture,82.817,Debonding then rupture,0.9987,False
+10,300,150,70,82.425,Debonding then rupture,82.532,Debonding then rupture,0.9987,False
+10,300,150,75,82.168,Debonding then rupture,82.275,Debonding then rupture,0.9987,False
+10,300,150,80,81.934,Debonding then rupture,82.042,Debonding then rupture,0.9987,False
+10,300,150,85,81.72,Debonding then rupture,81.831,Debonding then rupture,0.9986,False
+10,300,150,90,81.524,Debonding then rupture,81.637,Debonding then rupture,0.9986,False
+10,300,200,0,100.063,Debonding,100.063,Debonding,1.0,True
+10,300,200,5,99.989,Debonding,99.991,Debonding,1.0,True
+10,300,200,10,99.78,Debonding,99.788,Debonding,0.9999,True
+10,300,200,15,99.469,Debonding,99.486,Debonding,0.9998,False
+10,300,200,20,99.094,Debonding,99.124,Debonding,0.9997,False
+10,300,200,25,98.692,Debonding,98.738,Debonding,0.9995,False
+10,300,200,30,98.288,Debonding,98.354,Debonding then rupture,0.9993,False
+10,300,200,35,97.904,Debonding,97.992,Debonding then rupture,0.9991,False
+10,300,200,40,97.537,Debonding then rupture,97.653,Debonding then rupture,0.9988,False
+10,300,200,45,97.024,Debonding then rupture,97.202,Debonding then rupture,0.9982,False
+10,300,200,50,90.735,Debonding then rupture,92.923,Debonding then rupture,0.9765,False
+10,300,200,55,84.302,Debonding then rupture,86.332,Debonding then rupture,0.9765,False
+10,300,200,60,83.043,Debonding then rupture,83.149,Debonding then rupture,0.9987,False
+10,300,200,65,82.721,Debonding then rupture,82.827,Debonding then rupture,0.9987,False
+10,300,200,70,82.433,Debonding then rupture,82.539,Debonding then rupture,0.9987,False
+10,300,200,75,82.173,Debonding then rupture,82.28,Debonding then rupture,0.9987,False
+10,300,200,80,81.938,Debonding then rupture,82.046,Debonding then rupture,0.9987,False
+10,300,200,85,81.723,Debonding then rupture,81.833,Debonding then rupture,0.9987,False
+10,300,200,90,81.526,Debonding then rupture,81.639,Debonding then rupture,0.9986,False
+10,300,250,0,104.618,Debonding,104.618,Debonding,1.0,True
+10,300,250,5,104.604,Debonding,104.606,Debonding,1.0,True
+10,300,250,10,104.565,Debonding,104.572,Debonding,0.9999,True
+10,300,250,15,104.51,Debonding,104.524,Debonding,0.9999,False
+10,300,250,20,104.448,Debonding,104.472,Debonding,0.9998,False
+10,300,250,25,104.386,Debonding,104.424,Debonding,0.9996,False
+10,300,250,30,104.33,Debonding,104.385,Debonding then rupture,0.9995,False
+10,300,250,35,104.285,Debonding,104.361,Debonding then rupture,0.9993,False
+10,300,250,40,104.253,Debonding then rupture,104.353,Debonding then rupture,0.999,False
+10,300,250,45,98.668,Debonding then rupture,101.091,Debonding then rupture,0.976,False
+10,300,250,50,90.869,Debonding then rupture,93.087,Debonding then rupture,0.9762,False
+10,300,250,55,84.381,Debonding then rupture,86.425,Debonding then rupture,0.9763,False
+10,300,250,60,83.046,Debonding then rupture,83.153,Debonding then rupture,0.9987,False
+10,300,250,65,82.723,Debonding then rupture,82.829,Debonding then rupture,0.9987,False
+10,300,250,70,82.435,Debonding then rupture,82.541,Debonding then rupture,0.9987,False
+10,300,250,75,82.174,Debonding then rupture,82.282,Debonding then rupture,0.9987,False
+10,300,250,80,81.939,Debonding then rupture,82.047,Debonding then rupture,0.9987,False
+10,300,250,85,81.723,Debonding then rupture,81.834,Debonding then rupture,0.9986,False
+10,300,250,90,81.526,Debonding then rupture,81.639,Debonding then rupture,0.9986,False
+10,300,300,0,108.521,Debonding,108.521,Debonding,1.0,True
+10,300,300,5,108.522,Debonding,108.524,Debonding,1.0,True
+10,300,300,10,108.526,Debonding,108.532,Debonding,0.9999,False
+10,300,300,15,108.532,Debonding,108.546,Debonding,0.9999,False
+10,300,300,20,108.543,Debonding,108.568,Debonding,0.9998,False
+10,300,300,25,108.559,Debonding,108.599,Debonding,0.9996,False
+10,300,300,30,108.582,Debonding,108.642,Debonding then rupture,0.9994,False
+10,300,300,35,108.615,Debonding then rupture,108.7,Debonding then rupture,0.9992,False
+10,300,300,40,108.666,Debonding then rupture,108.781,Debonding then rupture,0.9989,False
+10,300,300,45,98.722,Debonding then rupture,101.162,Debonding then rupture,0.9759,False
+10,300,300,50,90.896,Debonding then rupture,93.121,Debonding then rupture,0.9761,False
+10,300,300,55,84.403,Debonding then rupture,86.445,Debonding then rupture,0.9764,False
+10,300,300,60,83.047,Debonding then rupture,83.153,Debonding then rupture,0.9987,False
+10,300,300,65,82.724,Debonding then rupture,82.83,Debonding then rupture,0.9987,False
+10,300,300,70,82.435,Debonding then rupture,82.541,Debonding then rupture,0.9987,False
+10,300,300,75,82.175,Debonding then rupture,82.282,Debonding then rupture,0.9987,False
+10,300,300,80,81.939,Debonding then rupture,82.047,Debonding then rupture,0.9987,False
+10,300,300,85,81.724,Debonding then rupture,81.834,Debonding then rupture,0.9987,False
+10,300,300,90,81.526,Debonding then rupture,81.639,Debonding then rupture,0.9986,False
+12,50,50,0,56.504,Debonding,56.504,Debonding,1.0,True
+12,50,50,5,56.434,Debonding,56.433,Debonding,1.0,True
+12,50,50,10,56.252,Debonding,56.243,Debonding then rupture,1.0002,True
+12,50,50,15,55.933,Debonding,55.906,Debonding then rupture,1.0005,True
+12,50,50,20,55.483,Debonding then rupture,55.445,Debonding then rupture,1.0007,True
+12,50,50,25,54.917,Debonding then rupture,54.863,Debonding then rupture,1.001,True
+12,50,50,30,54.225,Debonding then rupture,54.149,Debonding then rupture,1.0014,True
+12,50,50,35,53.409,Debonding then rupture,53.312,Debonding then rupture,1.0018,True
+12,50,50,40,52.485,Debonding then rupture,52.355,Debonding then rupture,1.0025,True
+12,50,50,45,51.444,Debonding then rupture,51.282,Debonding then rupture,1.0032,True
+12,50,50,50,50.293,Debonding then rupture,50.097,Debonding then rupture,1.0039,True
+12,50,50,55,49.043,Debonding then rupture,48.81,Debonding then rupture,1.0048,True
+12,50,50,60,47.691,Debonding then rupture,47.421,Debonding then rupture,1.0057,True
+12,50,50,65,46.248,Debonding then rupture,45.939,Debonding then rupture,1.0067,True
+12,50,50,70,44.72,Debonding then rupture,44.372,Debonding then rupture,1.0078,True
+12,50,50,75,43.113,Debonding then rupture,42.73,Debonding then rupture,1.009,True
+12,50,50,80,41.437,Debonding then rupture,41.02,Debonding then rupture,1.0102,True
+12,50,50,85,39.702,Debonding then rupture,39.252,Debonding then rupture,1.0115,True
+12,50,50,90,37.919,Debonding then rupture,37.445,Debonding then rupture,1.0127,False
+12,50,100,0,79.508,Debonding,79.508,Debonding,1.0,True
+12,50,100,5,79.405,Debonding,79.404,Debonding,1.0,True
+12,50,100,10,79.103,Debonding,79.095,Debonding then rupture,1.0001,True
+12,50,100,15,78.602,Debonding then rupture,78.585,Debonding then rupture,1.0002,True
+12,50,100,20,77.902,Debonding then rupture,77.867,Debonding then rupture,1.0004,True
+12,50,100,25,77.005,Debonding then rupture,76.952,Debonding then rupture,1.0007,True
+12,50,100,30,75.919,Debonding then rupture,75.843,Debonding then rupture,1.001,False
+12,50,100,35,74.641,Debonding then rupture,74.543,Debonding then rupture,1.0013,False
+12,50,100,40,73.182,Debonding then rupture,73.054,Debonding then rupture,1.0018,False
+12,50,100,45,71.542,Debonding then rupture,71.386,Debonding then rupture,1.0022,False
+12,50,100,50,69.731,Debonding then rupture,69.545,Debonding then rupture,1.0027,False
+12,50,100,55,67.757,Debonding then rupture,66.318,Rupture,1.0217,False
+12,50,100,60,65.627,Debonding then rupture,62.505,Rupture,1.0499,False
+12,50,100,65,63.349,Debonding then rupture,59.35,Rupture,1.0674,False
+12,50,100,70,60.936,Debonding then rupture,56.731,Rupture,1.0741,False
+12,50,100,75,58.678,Debonding then rupture,54.715,Rupture,1.0724,False
+12,50,100,80,56.695,Debonding then rupture,54.819,Rupture,1.0342,False
+12,50,100,85,54.427,Debonding then rupture,53.841,Debonding then rupture,1.0109,False
+12,50,100,90,51.791,Debonding then rupture,51.884,Debonding then rupture,0.9982,False
+12,50,150,0,95.764,Debonding,95.764,Debonding,1.0,True
+12,50,150,5,95.636,Debonding,95.634,Debonding,1.0,True
+12,50,150,10,95.257,Debonding,95.251,Debonding then rupture,1.0001,True
+12,50,150,15,94.625,Debonding then rupture,94.61,Debonding then rupture,1.0002,True
+12,50,150,20,93.744,Debonding then rupture,93.718,Debonding then rupture,1.0003,False
+12,50,150,25,92.618,Debonding then rupture,92.576,Debonding then rupture,1.0005,False
+12,50,150,30,91.248,Debonding then rupture,91.191,Debonding then rupture,1.0006,False
+12,50,150,35,89.641,Debonding then rupture,86.205,Rupture,1.0399,False
+12,50,150,40,87.805,Debonding then rupture,79.342,Rupture,1.1067,False
+12,50,150,45,85.847,Debonding then rupture,73.736,Rupture,1.1642,False
+12,50,150,50,84.057,Debonding then rupture,68.997,Rupture,1.2183,False
+12,50,150,55,82.425,Debonding then rupture,64.923,Rupture,1.2696,False
+12,50,150,60,80.811,Debonding then rupture,61.382,Rupture,1.3165,False
+12,50,150,65,78.48,Debonding then rupture,58.286,Rupture,1.3465,False
+12,50,150,70,72.632,Debonding then rupture,55.586,Rupture,1.3067,False
+12,50,150,75,66.952,Debonding then rupture,53.263,Rupture,1.257,False
+12,50,150,80,61.757,Debonding then rupture,51.375,Rupture,1.2021,False
+12,50,150,85,57.019,Debonding then rupture,50.116,Rupture,1.1377,False
+12,50,150,90,52.678,Debonding then rupture,50.613,Rupture,1.0408,False
+12,50,200,0,105.058,Debonding,105.058,Debonding,1.0,True
+12,50,200,5,104.916,Debonding,104.914,Debonding,1.0,True
+12,50,200,10,104.491,Debonding,104.484,Debonding then rupture,1.0001,True
+12,50,200,15,103.828,Debonding then rupture,103.798,Debonding then rupture,1.0003,False
+12,50,200,20,102.998,Debonding then rupture,102.916,Debonding then rupture,1.0008,False
+12,50,200,25,102.074,Debonding then rupture,101.911,Debonding then rupture,1.0016,False
+12,50,200,30,101.116,Debonding then rupture,93.878,Rupture,1.0771,False
+12,50,200,35,100.165,Debonding then rupture,85.65,Rupture,1.1695,False
+12,50,200,40,99.25,Debonding then rupture,79.029,Rupture,1.2559,False
+12,50,200,45,98.384,Debonding then rupture,73.511,Rupture,1.3384,False
+12,50,200,50,97.523,Debonding then rupture,68.816,Rupture,1.4172,False
+12,50,200,55,94.767,Debonding then rupture,64.763,Rupture,1.4633,False
+12,50,200,60,86.711,Debonding then rupture,61.234,Rupture,1.4161,False
+12,50,200,65,79.501,Debonding then rupture,58.139,Rupture,1.3674,False
+12,50,200,70,73.041,Debonding then rupture,55.432,Rupture,1.3177,False
+12,50,200,75,67.23,Debonding then rupture,53.089,Rupture,1.2664,False
+12,50,200,80,61.976,Debonding then rupture,51.15,Rupture,1.2117,False
+12,50,200,85,57.194,Debonding then rupture,49.761,Rupture,1.1494,False
+12,50,200,90,52.812,Debonding then rupture,49.577,Rupture,1.0653,False
+12,50,250,0,110.918,Debonding,110.918,Debonding,1.0,True
+12,50,250,5,110.868,Debonding,110.859,Debonding,1.0001,True
+12,50,250,10,110.726,Debonding,110.691,Debonding then rupture,1.0003,True
+12,50,250,15,110.501,Debonding then rupture,110.424,Debonding then rupture,1.0007,False
+12,50,250,20,110.191,Debonding then rupture,110.055,Debonding then rupture,1.0012,False
+12,50,250,25,109.819,Debonding then rupture,105.377,Rupture,1.0422,False
+12,50,250,30,109.44,Debonding then rupture,93.656,Rupture,1.1685,False
+12,50,250,35,109.071,Debonding then rupture,85.547,Rupture,1.275,False
+12,50,250,40,108.721,Debonding then rupture,78.96,Rupture,1.3769,False
+12,50,250,45,108.382,Debonding then rupture,73.459,Rupture,1.4754,False
+12,50,250,50,104.794,Debonding then rupture,68.772,Rupture,1.5238,False
+12,50,250,55,95.208,Debonding then rupture,64.724,Rupture,1.471,False
+12,50,250,60,86.909,Debonding then rupture,61.198,Rupture,1.4201,False
+12,50,250,65,79.629,Debonding then rupture,58.103,Rupture,1.3705,False
+12,50,250,70,73.132,Debonding then rupture,55.394,Rupture,1.3202,False
+12,50,250,75,67.298,Debonding then rupture,53.046,Rupture,1.2687,False
+12,50,250,80,62.031,Debonding then rupture,51.097,Rupture,1.214,False
+12,50,250,85,57.238,Debonding then rupture,49.678,Rupture,1.1522,False
+12,50,250,90,52.848,Debonding then rupture,49.386,Rupture,1.0701,False
+12,50,300,0,115.772,Debonding,115.772,Debonding,1.0,True
+12,50,300,5,115.763,Debonding,115.754,Debonding,1.0001,True
+12,50,300,10,115.736,Debonding,115.701,Debonding then rupture,1.0003,False
+12,50,300,15,115.694,Debonding then rupture,115.616,Debonding then rupture,1.0007,False
+12,50,300,20,115.638,Debonding then rupture,115.5,Debonding then rupture,1.0012,False
+12,50,300,25,115.572,Debonding then rupture,104.531,Rupture,1.1056,False
+12,50,300,30,115.498,Debonding then rupture,93.606,Rupture,1.2339,False
+12,50,300,35,115.422,Debonding then rupture,85.521,Rupture,1.3496,False
+12,50,300,40,115.348,Debonding then rupture,78.942,Rupture,1.4612,False
+12,50,300,45,115.209,Debonding then rupture,73.445,Rupture,1.5686,False
+12,50,300,50,104.976,Debonding then rupture,68.76,Rupture,1.5267,False
+12,50,300,55,95.286,Debonding then rupture,64.714,Rupture,1.4724,False
+12,50,300,60,86.961,Debonding then rupture,61.188,Rupture,1.4212,False
+12,50,300,65,79.663,Debonding then rupture,58.093,Rupture,1.3713,False
+12,50,300,70,73.157,Debonding then rupture,55.384,Rupture,1.3209,False
+12,50,300,75,67.314,Debonding then rupture,53.034,Rupture,1.2693,False
+12,50,300,80,62.046,Debonding then rupture,51.083,Rupture,1.2146,False
+12,50,300,85,57.249,Debonding then rupture,49.656,Rupture,1.1529,False
+12,50,300,90,52.857,Debonding then rupture,49.336,Rupture,1.0714,False
+12,100,50,0,77.471,Debonding,77.471,Debonding,1.0,True
+12,100,50,5,77.379,Debonding,77.38,Debonding,1.0,True
+12,100,50,10,77.106,Debonding,77.111,Debonding,0.9999,True
+12,100,50,15,76.653,Debonding,76.666,Debonding,0.9998,True
+12,100,50,20,76.025,Debonding,76.046,Debonding,0.9997,True
+12,100,50,25,75.221,Debonding,75.255,Debonding,0.9995,True
+12,100,50,30,74.249,Debonding,74.297,Debonding,0.9994,True
+12,100,50,35,73.116,Debonding,73.181,Debonding then rupture,0.9991,True
+12,100,50,40,71.826,Debonding,71.916,Debonding then rupture,0.9987,True
+12,100,50,45,70.395,Debonding then rupture,70.509,Debonding then rupture,0.9984,True
+12,100,50,50,68.829,Debonding then rupture,68.973,Debonding then rupture,0.9979,True
+12,100,50,55,67.146,Debonding then rupture,67.327,Debonding then rupture,0.9973,True
+12,100,50,60,65.363,Debonding then rupture,65.584,Debonding then rupture,0.9966,True
+12,100,50,65,63.499,Debonding then rupture,63.768,Debonding then rupture,0.9958,True
+12,100,50,70,61.579,Debonding then rupture,61.902,Debonding then rupture,0.9948,True
+12,100,50,75,59.625,Debonding then rupture,60.013,Debonding then rupture,0.9935,True
+12,100,50,80,57.681,Debonding then rupture,58.134,Debonding then rupture,0.9922,True
+12,100,50,85,55.768,Debonding then rupture,56.291,Debonding then rupture,0.9907,True
+12,100,50,90,53.902,Debonding then rupture,54.501,Debonding then rupture,0.989,False
+12,100,100,0,93.89,Debonding,93.89,Debonding,1.0,True
+12,100,100,5,93.728,Debonding,93.732,Debonding,1.0,True
+12,100,100,10,93.243,Debonding,93.256,Debonding,0.9999,True
+12,100,100,15,92.434,Debonding,92.463,Debonding,0.9997,True
+12,100,100,20,91.307,Debonding,91.358,Debonding,0.9994,True
+12,100,100,25,89.863,Debonding,89.945,Debonding,0.9991,True
+12,100,100,30,88.113,Debonding,88.228,Debonding,0.9987,False
+12,100,100,35,86.063,Debonding,86.218,Debonding then rupture,0.9982,False
+12,100,100,40,83.731,Debonding,83.932,Debonding then rupture,0.9976,False
+12,100,100,45,81.141,Debonding then rupture,81.391,Debonding then rupture,0.9969,False
+12,100,100,50,78.33,Debonding then rupture,78.629,Debonding then rupture,0.9962,False
+12,100,100,55,75.347,Debonding then rupture,75.696,Debonding then rupture,0.9954,False
+12,100,100,60,72.26,Debonding then rupture,72.66,Debonding then rupture,0.9945,False
+12,100,100,65,69.149,Debonding then rupture,69.595,Debonding then rupture,0.9936,False
+12,100,100,70,66.086,Debonding then rupture,66.586,Debonding then rupture,0.9925,False
+12,100,100,75,63.745,Debonding then rupture,64.062,Debonding then rupture,0.9951,False
+12,100,100,80,61.657,Debonding then rupture,62.11,Debonding then rupture,0.9927,False
+12,100,100,85,59.233,Debonding then rupture,60.004,Debonding then rupture,0.9872,False
+12,100,100,90,55.734,Debonding then rupture,57.635,Debonding then rupture,0.967,False
+12,100,150,0,103.358,Debonding,103.358,Debonding,1.0,True
+12,100,150,5,103.149,Debonding,103.154,Debonding,1.0,True
+12,100,150,10,102.521,Debonding,102.541,Debonding,0.9998,True
+12,100,150,15,101.482,Debonding,101.526,Debonding,0.9996,True
+12,100,150,20,100.07,Debonding,100.145,Debonding,0.9993,False
+12,100,150,25,98.339,Debonding,98.45,Debonding,0.9989,False
+12,100,150,30,96.38,Debonding,96.524,Debonding,0.9985,False
+12,100,150,35,94.324,Debonding,94.493,Debonding then rupture,0.9982,False
+12,100,150,40,92.35,Debonding,92.525,Debonding then rupture,0.9981,False
+12,100,150,45,90.567,Debonding then rupture,90.751,Debonding then rupture,0.998,False
+12,100,150,50,88.928,Debonding then rupture,89.136,Debonding then rupture,0.9977,False
+12,100,150,55,87.427,Debonding then rupture,87.676,Debonding then rupture,0.9972,False
+12,100,150,60,85.714,Debonding then rupture,86.081,Debonding then rupture,0.9957,False
+12,100,150,65,81.655,Debonding then rupture,83.957,Debonding then rupture,0.9726,False
+12,100,150,70,75.606,Debonding then rupture,77.971,Debonding then rupture,0.9697,False
+12,100,150,75,70.103,Debonding then rupture,72.394,Debonding then rupture,0.9684,False
+12,100,150,80,65.119,Debonding then rupture,67.325,Debonding then rupture,0.9672,False
+12,100,150,85,60.587,Debonding then rupture,62.717,Debonding then rupture,0.966,False
+12,100,150,90,56.436,Debonding then rupture,58.513,Debonding then rupture,0.9645,False
+12,100,200,0,109.407,Debonding,109.407,Debonding,1.0,True
+12,100,200,5,109.263,Debonding,109.267,Debonding,1.0,True
+12,100,200,10,108.85,Debonding,108.863,Debonding,0.9999,True
+12,100,200,15,108.217,Debonding,108.245,Debonding,0.9997,False
+12,100,200,20,107.437,Debonding,107.481,Debonding,0.9996,False
+12,100,200,25,106.579,Debonding,106.644,Debonding,0.9994,False
+12,100,200,30,105.701,Debonding,105.791,Debonding,0.9991,False
+12,100,200,35,104.841,Debonding,104.962,Debonding then rupture,0.9988,False
+12,100,200,40,104.024,Debonding,104.182,Debonding then rupture,0.9985,False
+12,100,200,45,103.265,Debonding then rupture,103.467,Debonding then rupture,0.998,False
+12,100,200,50,102.446,Debonding then rupture,102.698,Debonding then rupture,0.9975,False
+12,100,200,55,97.085,Debonding then rupture,99.862,Debonding then rupture,0.9722,False
+12,100,200,60,89.121,Debonding then rupture,91.786,Debonding then rupture,0.971,False
+12,100,200,65,82.125,Debonding then rupture,84.654,Debonding then rupture,0.9701,False
+12,100,200,70,75.889,Debonding then rupture,78.314,Debonding then rupture,0.969,False
+12,100,200,75,70.317,Debonding then rupture,72.63,Debonding then rupture,0.9682,False
+12,100,200,80,65.29,Debonding then rupture,67.514,Debonding then rupture,0.9671,False
+12,100,200,85,60.723,Debonding then rupture,62.867,Debonding then rupture,0.9659,False
+12,100,200,90,56.551,Debonding then rupture,58.635,Debonding then rupture,0.9645,False
+12,100,250,0,115.26,Debonding,115.26,Debonding,1.0,True
+12,100,250,5,115.218,Debonding,115.22,Debonding,1.0,True
+12,100,250,10,115.098,Debonding,115.108,Debonding,0.9999,True
+12,100,250,15,114.91,Debonding,114.933,Debonding,0.9998,False
+12,100,250,20,114.65,Debonding,114.691,Debonding,0.9996,False
+12,100,250,25,114.342,Debonding,114.404,Debonding,0.9995,False
+12,100,250,30,114.039,Debonding,114.127,Debonding,0.9992,False
+12,100,250,35,113.756,Debonding,113.874,Debonding then rupture,0.999,False
+12,100,250,40,113.503,Debonding,113.655,Debonding then rupture,0.9987,False
+12,100,250,45,113.266,Debonding then rupture,113.451,Debonding then rupture,0.9984,False
+12,100,250,50,106.763,Debonding then rupture,109.796,Debonding then rupture,0.9724,False
+12,100,250,55,97.323,Debonding then rupture,100.197,Debonding then rupture,0.9713,False
+12,100,250,60,89.264,Debonding then rupture,91.951,Debonding then rupture,0.9708,False
+12,100,250,65,82.215,Debonding then rupture,84.761,Debonding then rupture,0.97,False
+12,100,250,70,75.957,Debonding then rupture,78.392,Debonding then rupture,0.9689,False
+12,100,250,75,70.373,Debonding then rupture,72.688,Debonding then rupture,0.9682,False
+12,100,250,80,65.337,Debonding then rupture,67.563,Debonding then rupture,0.9671,False
+12,100,250,85,60.761,Debonding then rupture,62.906,Debonding then rupture,0.9659,False
+12,100,250,90,56.579,Debonding then rupture,58.665,Debonding then rupture,0.9644,False
+12,100,300,0,120.114,Debonding,120.114,Debonding,1.0,True
+12,100,300,5,120.112,Debonding,120.114,Debonding,1.0,True
+12,100,300,10,120.106,Debonding,120.113,Debonding,0.9999,False
+12,100,300,15,120.099,Debonding,120.115,Debonding,0.9999,False
+12,100,300,20,120.091,Debonding,120.12,Debonding,0.9998,False
+12,100,300,25,120.085,Debonding,120.132,Debonding,0.9996,False
+12,100,300,30,120.084,Debonding,120.155,Debonding then rupture,0.9994,False
+12,100,300,35,120.092,Debonding,120.193,Debonding then rupture,0.9992,False
+12,100,300,40,120.113,Debonding then rupture,120.252,Debonding then rupture,0.9988,False
+12,100,300,45,118.466,Debonding then rupture,120.347,Debonding then rupture,0.9844,False
+12,100,300,50,106.866,Debonding then rupture,109.934,Debonding then rupture,0.9721,False
+12,100,300,55,97.376,Debonding then rupture,100.259,Debonding then rupture,0.9712,False
+12,100,300,60,89.298,Debonding then rupture,91.991,Debonding then rupture,0.9707,False
+12,100,300,65,82.235,Debonding then rupture,84.786,Debonding then rupture,0.9699,False
+12,100,300,70,75.974,Debonding then rupture,78.41,Debonding then rupture,0.9689,False
+12,100,300,75,70.389,Debonding then rupture,72.702,Debonding then rupture,0.9682,False
+12,100,300,80,65.349,Debonding then rupture,67.576,Debonding then rupture,0.967,False
+12,100,300,85,60.771,Debonding then rupture,62.917,Debonding then rupture,0.9659,False
+12,100,300,90,56.585,Debonding then rupture,58.671,Debonding then rupture,0.9644,False
+12,150,50,0,92.218,Debonding,92.218,Debonding,1.0,True
+12,150,50,5,92.12,Debonding,92.122,Debonding,1.0,True
+12,150,50,10,91.826,Debonding,91.837,Debonding,0.9999,True
+12,150,50,15,91.342,Debonding,91.366,Debonding,0.9997,True
+12,150,50,20,90.674,Debonding,90.716,Debonding,0.9995,True
+12,150,50,25,89.833,Debonding,89.9,Debonding,0.9993,True
+12,150,50,30,88.834,Debonding,88.931,Debonding,0.9989,True
+12,150,50,35,87.694,Debonding,87.828,Debonding,0.9985,True
+12,150,50,40,86.436,Debonding,86.613,Debonding then rupture,0.998,True
+12,150,50,45,85.087,Debonding then rupture,85.311,Debonding then rupture,0.9974,True
+12,150,50,50,83.672,Debonding then rupture,83.948,Debonding then rupture,0.9967,True
+12,150,50,55,82.221,Debonding then rupture,82.552,Debonding then rupture,0.996,True
+12,150,50,60,80.761,Debonding then rupture,81.147,Debonding then rupture,0.9952,True
+12,150,50,65,79.315,Debonding then rupture,79.758,Debonding then rupture,0.9944,True
+12,150,50,70,77.907,Debonding then rupture,78.4,Debonding then rupture,0.9937,True
+12,150,50,75,76.548,Debonding then rupture,77.09,Debonding then rupture,0.993,True
+12,150,50,80,75.25,Debonding then rupture,75.838,Debonding then rupture,0.9922,True
+12,150,50,85,74.02,Debonding then rupture,74.644,Debonding then rupture,0.9916,True
+12,150,50,90,72.859,Debonding then rupture,73.509,Debonding then rupture,0.9912,False
+12,150,100,0,101.764,Debonding,101.764,Debonding,1.0,True
+12,150,100,5,101.582,Debonding,101.586,Debonding,1.0,True
+12,150,100,10,101.039,Debonding,101.056,Debonding,0.9998,True
+12,150,100,15,100.147,Debonding,100.186,Debonding,0.9996,True
+12,150,100,20,98.927,Debonding,98.994,Debonding,0.9993,True
+12,150,100,25,97.408,Debonding,97.511,Debonding,0.9989,True
+12,150,100,30,95.632,Debonding,95.778,Debonding,0.9985,False
+12,150,100,35,93.652,Debonding,93.844,Debonding then rupture,0.998,False
+12,150,100,40,91.529,Debonding,91.773,Debonding then rupture,0.9973,False
+12,150,100,45,89.336,Debonding then rupture,89.633,Debonding then rupture,0.9967,False
+12,150,100,50,87.154,Debonding then rupture,87.511,Debonding then rupture,0.9959,False
+12,150,100,55,85.021,Debonding then rupture,85.439,Debonding then rupture,0.9951,False
+12,150,100,60,82.978,Debonding then rupture,83.456,Debonding then rupture,0.9943,False
+12,150,100,65,81.051,Debonding then rupture,81.588,Debonding then rupture,0.9934,False
+12,150,100,70,79.252,Debonding then rupture,79.848,Debonding then rupture,0.9925,False
+12,150,100,75,77.591,Debonding then rupture,78.235,Debonding then rupture,0.9918,False
+12,150,100,80,76.057,Debonding then rupture,76.75,Debonding then rupture,0.991,False
+12,150,100,85,74.647,Debonding then rupture,75.378,Debonding then rupture,0.9903,False
+12,150,100,90,73.347,Debonding then rupture,74.119,Debonding then rupture,0.9896,False
+12,150,150,0,107.713,Debonding,107.713,Debonding,1.0,True
+12,150,150,5,107.499,Debonding,107.505,Debonding,0.9999,True
+12,150,150,10,106.864,Debonding,106.884,Debonding,0.9998,True
+12,150,150,15,105.824,Debonding,105.868,Debonding,0.9996,True
+12,150,150,20,104.412,Debonding,104.487,Debonding,0.9993,False
+12,150,150,25,102.681,Debonding,102.791,Debonding,0.9989,False
+12,150,150,30,100.722,Debonding,100.865,Debonding,0.9986,False
+12,150,150,35,98.667,Debonding,98.834,Debonding then rupture,0.9983,False
+12,150,150,40,96.695,Debonding,96.867,Debonding then rupture,0.9982,False
+12,150,150,45,94.912,Debonding then rupture,95.094,Debonding then rupture,0.9981,False
+12,150,150,50,93.275,Debonding then rupture,93.478,Debonding then rupture,0.9978,False
+12,150,150,55,91.777,Debonding then rupture,92.017,Debonding then rupture,0.9974,False
+12,150,150,60,90.061,Debonding then rupture,90.422,Debonding then rupture,0.996,False
+12,150,150,65,85.98,Debonding then rupture,88.294,Debonding then rupture,0.9738,False
+12,150,150,70,79.929,Debonding then rupture,82.307,Debonding then rupture,0.9711,False
+12,150,150,75,77.8,Debonding then rupture,78.446,Debonding then rupture,0.9918,False
+12,150,150,80,76.207,Debonding then rupture,76.896,Debonding then rupture,0.991,False
+12,150,150,85,74.753,Debonding then rupture,75.48,Debonding then rupture,0.9904,False
+12,150,150,90,73.421,Debonding then rupture,74.188,Debonding then rupture,0.9897,False
+12,150,200,0,113.75,Debonding,113.75,Debonding,1.0,True
+12,150,200,5,113.606,Debonding,113.61,Debonding,1.0,True
+12,150,200,10,113.193,Debonding,113.206,Debonding,0.9999,True
+12,150,200,15,112.561,Debonding,112.588,Debonding,0.9998,False
+12,150,200,20,111.78,Debonding,111.824,Debonding,0.9996,False
+12,150,200,25,110.923,Debonding,110.987,Debonding,0.9994,False
+12,150,200,30,110.046,Debonding,110.134,Debonding,0.9992,False
+12,150,200,35,109.187,Debonding,109.305,Debonding then rupture,0.9989,False
+12,150,200,40,108.371,Debonding,108.525,Debonding then rupture,0.9986,False
+12,150,200,45,107.614,Debonding then rupture,107.807,Debonding then rupture,0.9982,False
+12,150,200,50,106.794,Debonding then rupture,107.04,Debonding then rupture,0.9977,False
+12,150,200,55,101.404,Debonding then rupture,104.19,Debonding then rupture,0.9733,False
+12,150,200,60,93.443,Debonding then rupture,96.114,Debonding then rupture,0.9722,False
+12,150,200,65,86.445,Debonding then rupture,88.986,Debonding then rupture,0.9714,False
+12,150,200,70,80.212,Debonding then rupture,82.65,Debonding then rupture,0.9705,False
+12,150,200,75,77.852,Debonding then rupture,78.498,Debonding then rupture,0.9918,False
+12,150,200,80,76.242,Debonding then rupture,76.932,Debonding then rupture,0.991,False
+12,150,200,85,74.778,Debonding then rupture,75.504,Debonding then rupture,0.9904,False
+12,150,200,90,73.438,Debonding then rupture,74.204,Debonding then rupture,0.9897,False
+12,150,250,0,119.603,Debonding,119.603,Debonding,1.0,True
+12,150,250,5,119.561,Debonding,119.563,Debonding,1.0,True
+12,150,250,10,119.441,Debonding,119.451,Debonding,0.9999,True
+12,150,250,15,119.254,Debonding,119.276,Debonding,0.9998,False
+12,150,250,20,118.994,Debonding,119.034,Debonding,0.9997,False
+12,150,250,25,118.686,Debonding,118.747,Debonding,0.9995,False
+12,150,250,30,118.384,Debonding,118.469,Debonding,0.9993,False
+12,150,250,35,118.103,Debonding,118.216,Debonding then rupture,0.999,False
+12,150,250,40,117.85,Debonding,117.995,Debonding then rupture,0.9988,False
+12,150,250,45,117.614,Debonding then rupture,117.791,Debonding then rupture,0.9985,False
+12,150,250,50,111.074,Debonding then rupture,114.12,Debonding then rupture,0.9733,False
+12,150,250,55,101.635,Debonding then rupture,104.52,Debonding then rupture,0.9724,False
+12,150,250,60,93.579,Debonding then rupture,96.276,Debonding then rupture,0.972,False
+12,150,250,65,86.534,Debonding then rupture,89.091,Debonding then rupture,0.9713,False
+12,150,250,70,80.281,Debonding then rupture,82.725,Debonding then rupture,0.9705,False
+12,150,250,75,77.866,Debonding then rupture,78.511,Debonding then rupture,0.9918,False
+12,150,250,80,76.252,Debonding then rupture,76.942,Debonding then rupture,0.991,False
+12,150,250,85,74.785,Debonding then rupture,75.511,Debonding then rupture,0.9904,False
+12,150,250,90,73.442,Debonding then rupture,74.208,Debonding then rupture,0.9897,False
+12,150,300,0,124.457,Debonding,124.457,Debonding,1.0,True
+12,150,300,5,124.455,Debonding,124.457,Debonding,1.0,True
+12,150,300,10,124.449,Debonding,124.456,Debonding,0.9999,False
+12,150,300,15,124.442,Debonding,124.457,Debonding,0.9999,False
+12,150,300,20,124.435,Debonding,124.462,Debonding,0.9998,False
+12,150,300,25,124.429,Debonding,124.474,Debonding,0.9996,False
+12,150,300,30,124.429,Debonding,124.496,Debonding,0.9995,False
+12,150,300,35,124.438,Debonding,124.533,Debonding then rupture,0.9992,False
+12,150,300,40,124.46,Debonding,124.59,Debonding then rupture,0.999,False
+12,150,300,45,122.762,Debonding then rupture,124.688,Debonding then rupture,0.9846,False
+12,150,300,50,111.176,Debonding then rupture,114.257,Debonding then rupture,0.973,False
+12,150,300,55,101.69,Debonding then rupture,104.581,Debonding then rupture,0.9724,False
+12,150,300,60,93.615,Debonding then rupture,96.316,Debonding then rupture,0.972,False
+12,150,300,65,86.556,Debonding then rupture,89.117,Debonding then rupture,0.9713,False
+12,150,300,70,80.297,Debonding then rupture,82.746,Debonding then rupture,0.9704,False
+12,150,300,75,77.869,Debonding then rupture,78.515,Debonding then rupture,0.9918,False
+12,150,300,80,76.254,Debonding then rupture,76.944,Debonding then rupture,0.991,False
+12,150,300,85,74.787,Debonding then rupture,75.513,Debonding then rupture,0.9904,False
+12,150,300,90,73.444,Debonding then rupture,74.209,Debonding then rupture,0.9897,False
+12,200,50,0,100.804,Debonding,100.804,Debonding,1.0,True
+12,200,50,5,100.732,Debonding,100.735,Debonding,1.0,True
+12,200,50,10,100.517,Debonding,100.531,Debonding,0.9999,True
+12,200,50,15,100.167,Debonding,100.197,Debonding,0.9997,True
+12,200,50,20,99.695,Debonding,99.747,Debonding,0.9995,True
+12,200,50,25,99.116,Debonding,99.194,Debonding,0.9992,True
+12,200,50,30,98.447,Debonding,98.556,Debonding,0.9989,True
+12,200,50,35,97.711,Debonding,97.851,Debonding,0.9986,True
+12,200,50,40,96.926,Debonding,97.099,Debonding then rupture,0.9982,True
+12,200,50,45,96.111,Debonding then rupture,96.316,Debonding then rupture,0.9979,True
+12,200,50,50,95.284,Debonding then rupture,95.519,Debonding then rupture,0.9975,True
+12,200,50,55,94.458,Debonding then rupture,94.72,Debonding then rupture,0.9972,True
+12,200,50,60,93.642,Debonding then rupture,93.929,Debonding then rupture,0.9969,True
+12,200,50,65,92.842,Debonding then rupture,93.153,Debonding then rupture,0.9967,True
+12,200,50,70,92.058,Debonding then rupture,92.391,Debonding then rupture,0.9964,True
+12,200,50,75,91.291,Debonding then rupture,91.648,Debonding then rupture,0.9961,True
+12,200,50,80,90.546,Debonding then rupture,90.925,Debonding then rupture,0.9958,True
+12,200,50,85,89.822,Debonding then rupture,90.221,Debonding then rupture,0.9956,True
+12,200,50,90,89.122,Debonding then rupture,89.539,Debonding then rupture,0.9953,False
+12,200,100,0,106.158,Debonding,106.158,Debonding,1.0,True
+12,200,100,5,105.98,Debonding,105.984,Debonding,1.0,True
+12,200,100,10,105.45,Debonding,105.468,Debonding,0.9998,True
+12,200,100,15,104.591,Debonding,104.631,Debonding,0.9996,True
+12,200,100,20,103.45,Debonding,103.52,Debonding,0.9993,True
+12,200,100,25,102.231,Debonding,102.34,Debonding,0.9989,True
+12,200,100,30,101.15,Debonding,101.292,Debonding,0.9986,False
+12,200,100,35,100.045,Debonding,100.227,Debonding then rupture,0.9982,False
+12,200,100,40,98.909,Debonding,99.13,Debonding then rupture,0.9978,False
+12,200,100,45,97.773,Debonding then rupture,98.032,Debonding then rupture,0.9974,False
+12,200,100,50,96.663,Debonding then rupture,96.952,Debonding then rupture,0.997,False
+12,200,100,55,95.591,Debonding then rupture,95.91,Debonding then rupture,0.9967,False
+12,200,100,60,94.569,Debonding then rupture,94.913,Debonding then rupture,0.9964,False
+12,200,100,65,93.601,Debonding then rupture,93.964,Debonding then rupture,0.9961,False
+12,200,100,70,92.68,Debonding then rupture,93.067,Debonding then rupture,0.9958,False
+12,200,100,75,91.802,Debonding then rupture,92.212,Debonding then rupture,0.9956,False
+12,200,100,80,90.965,Debonding then rupture,91.399,Debonding then rupture,0.9953,False
+12,200,100,85,90.166,Debonding then rupture,90.626,Debonding then rupture,0.9949,False
+12,200,100,90,89.406,Debonding then rupture,89.889,Debonding then rupture,0.9946,False
+12,200,150,0,112.056,Debonding,112.056,Debonding,1.0,True
+12,200,150,5,111.843,Debonding,111.848,Debonding,1.0,True
+12,200,150,10,111.207,Debonding,111.227,Debonding,0.9998,True
+12,200,150,15,110.167,Debonding,110.211,Debonding,0.9996,True
+12,200,150,20,108.755,Debonding,108.829,Debonding,0.9993,False
+12,200,150,25,107.024,Debonding,107.133,Debonding,0.999,False
+12,200,150,30,105.064,Debonding,105.208,Debonding,0.9986,False
+12,200,150,35,103.01,Debonding,103.177,Debonding then rupture,0.9984,False
+12,200,150,40,101.037,Debonding,101.211,Debonding then rupture,0.9983,False
+12,200,150,45,99.256,Debonding then rupture,99.436,Debonding then rupture,0.9982,False
+12,200,150,50,97.618,Debonding then rupture,97.82,Debonding then rupture,0.9979,False
+12,200,150,55,96.121,Debonding then rupture,96.362,Debonding then rupture,0.9975,False
+12,200,150,60,94.779,Debonding then rupture,95.126,Debonding then rupture,0.9964,False
+12,200,150,65,93.763,Debonding then rupture,94.13,Debonding then rupture,0.9961,False
+12,200,150,70,92.806,Debonding then rupture,93.193,Debonding then rupture,0.9958,False
+12,200,150,75,91.898,Debonding then rupture,92.308,Debonding then rupture,0.9956,False
+12,200,150,80,91.038,Debonding then rupture,91.471,Debonding then rupture,0.9953,False
+12,200,150,85,90.223,Debonding then rupture,90.678,Debonding then rupture,0.995,False
+12,200,150,90,89.449,Debonding then rupture,89.928,Debonding then rupture,0.9947,False
+12,200,200,0,118.093,Debonding,118.093,Debonding,1.0,True
+12,200,200,5,117.949,Debonding,117.952,Debonding,1.0,True
+12,200,200,10,117.536,Debonding,117.549,Debonding,0.9999,True
+12,200,200,15,116.904,Debonding,116.931,Debonding,0.9998,False
+12,200,200,20,116.123,Debonding,116.167,Debonding,0.9996,False
+12,200,200,25,115.266,Debonding,115.329,Debonding,0.9995,False
+12,200,200,30,114.389,Debonding,114.477,Debonding,0.9992,False
+12,200,200,35,113.53,Debonding,113.648,Debonding then rupture,0.999,False
+12,200,200,40,112.713,Debonding,112.867,Debonding then rupture,0.9986,False
+12,200,200,45,111.956,Debonding then rupture,112.15,Debonding then rupture,0.9983,False
+12,200,200,50,111.137,Debonding then rupture,111.382,Debonding then rupture,0.9978,False
+12,200,200,55,105.746,Debonding then rupture,108.527,Debonding then rupture,0.9744,False
+12,200,200,60,97.781,Debonding then rupture,100.454,Debonding then rupture,0.9734,False
+12,200,200,65,93.804,Debonding then rupture,94.171,Debonding then rupture,0.9961,False
+12,200,200,70,92.837,Debonding then rupture,93.224,Debonding then rupture,0.9958,False
+12,200,200,75,91.922,Debonding then rupture,92.332,Debonding then rupture,0.9956,False
+12,200,200,80,91.056,Debonding then rupture,91.488,Debonding then rupture,0.9953,False
+12,200,200,85,90.236,Debonding then rupture,90.69,Debonding then rupture,0.995,False
+12,200,200,90,89.458,Debonding then rupture,89.936,Debonding then rupture,0.9947,False
+12,200,250,0,123.946,Debonding,123.946,Debonding,1.0,True
+12,200,250,5,123.903,Debonding,123.906,Debonding,1.0,True
+12,200,250,10,123.783,Debonding,123.793,Debonding,0.9999,True
+12,200,250,15,123.596,Debonding,123.619,Debonding,0.9998,False
+12,200,250,20,123.336,Debonding,123.377,Debonding,0.9997,False
+12,200,250,25,123.029,Debonding,123.09,Debonding,0.9995,False
+12,200,250,30,122.727,Debonding,122.812,Debonding,0.9993,False
+12,200,250,35,122.446,Debonding,122.559,Debonding then rupture,0.9991,False
+12,200,250,40,122.193,Debonding,122.338,Debonding then rupture,0.9988,False
+12,200,250,45,121.957,Debonding then rupture,122.134,Debonding then rupture,0.9986,False
+12,200,250,50,115.409,Debonding then rupture,118.46,Debonding then rupture,0.9742,False
+12,200,250,55,105.975,Debonding then rupture,108.861,Debonding then rupture,0.9735,False
+12,200,250,60,97.922,Debonding then rupture,100.617,Debonding then rupture,0.9732,False
+12,200,250,65,93.815,Debonding then rupture,94.182,Debonding then rupture,0.9961,False
+12,200,250,70,92.846,Debonding then rupture,93.232,Debonding then rupture,0.9959,False
+12,200,250,75,91.928,Debonding then rupture,92.338,Debonding then rupture,0.9956,False
+12,200,250,80,91.061,Debonding then rupture,91.493,Debonding then rupture,0.9953,False
+12,200,250,85,90.24,Debonding then rupture,90.694,Debonding then rupture,0.995,False
+12,200,250,90,89.461,Debonding then rupture,89.939,Debonding then rupture,0.9947,False
+12,200,300,0,128.8,Debonding,128.8,Debonding,1.0,True
+12,200,300,5,128.798,Debonding,128.8,Debonding,1.0,True
+12,200,300,10,128.792,Debonding,128.799,Debonding,0.9999,False
+12,200,300,15,128.785,Debonding,128.8,Debonding,0.9999,False
+12,200,300,20,128.777,Debonding,128.805,Debonding,0.9998,False
+12,200,300,25,128.772,Debonding,128.816,Debonding,0.9997,False
+12,200,300,30,128.773,Debonding,128.839,Debonding,0.9995,False
+12,200,300,35,128.781,Debonding,128.876,Debonding then rupture,0.9993,False
+12,200,300,40,128.803,Debonding,128.933,Debonding then rupture,0.999,False
+12,200,300,45,127.114,Debonding then rupture,129.031,Debonding then rupture,0.9851,False
+12,200,300,50,115.521,Debonding then rupture,118.594,Debonding then rupture,0.9741,False
+12,200,300,55,106.034,Debonding then rupture,108.922,Debonding then rupture,0.9735,False
+12,200,300,60,97.955,Debonding then rupture,100.657,Debonding then rupture,0.9732,False
+12,200,300,65,93.818,Debonding then rupture,94.185,Debonding then rupture,0.9961,False
+12,200,300,70,92.848,Debonding then rupture,93.234,Debonding then rupture,0.9959,False
+12,200,300,75,91.93,Debonding then rupture,92.34,Debonding then rupture,0.9956,False
+12,200,300,80,91.062,Debonding then rupture,91.494,Debonding then rupture,0.9953,False
+12,200,300,85,90.241,Debonding then rupture,90.694,Debonding then rupture,0.995,False
+12,200,300,90,89.461,Debonding then rupture,89.939,Debonding then rupture,0.9947,False
+12,250,50,0,105.386,Debonding,105.386,Debonding,1.0,True
+12,250,50,5,105.329,Debonding,105.332,Debonding,1.0,True
+12,250,50,10,105.165,Debonding,105.176,Debonding,0.9999,True
+12,250,50,15,104.911,Debonding,104.934,Debonding,0.9998,True
+12,250,50,20,104.589,Debonding,104.625,Debonding,0.9997,True
+12,250,50,25,104.223,Debonding,104.273,Debonding,0.9995,True
+12,250,50,30,103.832,Debonding,103.896,Debonding,0.9994,True
+12,250,50,35,103.433,Debonding,103.509,Debonding,0.9993,True
+12,250,50,40,103.037,Debonding,103.124,Debonding then rupture,0.9992,True
+12,250,50,45,102.652,Debonding then rupture,102.747,Debonding then rupture,0.9991,True
+12,250,50,50,102.276,Debonding then rupture,102.383,Debonding then rupture,0.999,True
+12,250,50,55,101.894,Debonding then rupture,102.016,Debonding then rupture,0.9988,True
+12,250,50,60,101.505,Debonding then rupture,101.643,Debonding then rupture,0.9986,True
+12,250,50,65,101.114,Debonding then rupture,101.267,Debonding then rupture,0.9985,True
+12,250,50,70,100.723,Debonding then rupture,100.89,Debonding then rupture,0.9983,True
+12,250,50,75,100.334,Debonding then rupture,100.516,Debonding then rupture,0.9982,True
+12,250,50,80,99.95,Debonding then rupture,100.146,Debonding then rupture,0.998,True
+12,250,50,85,99.571,Debonding then rupture,99.781,Debonding then rupture,0.9979,True
+12,250,50,90,99.198,Debonding then rupture,99.421,Debonding then rupture,0.9978,False
+12,250,100,0,110.501,Debonding,110.501,Debonding,1.0,True
+12,250,100,5,110.322,Debonding,110.327,Debonding,1.0,True
+12,250,100,10,109.793,Debonding,109.811,Debonding,0.9998,True
+12,250,100,15,108.934,Debonding,108.974,Debonding,0.9996,True
+12,250,100,20,107.793,Debonding,107.863,Debonding,0.9994,True
+12,250,100,25,106.574,Debonding,106.682,Debonding,0.999,True
+12,250,100,30,105.538,Debonding,105.668,Debonding,0.9988,False
+12,250,100,35,104.739,Debonding,104.867,Debonding then rupture,0.9988,False
+12,250,100,40,104.055,Debonding,104.188,Debonding then rupture,0.9987,False
+12,250,100,45,103.446,Debonding then rupture,103.583,Debonding then rupture,0.9987,False
+12,250,100,50,102.902,Debonding then rupture,103.041,Debonding then rupture,0.9987,False
+12,250,100,55,102.413,Debonding then rupture,102.556,Debonding then rupture,0.9986,False
+12,250,100,60,101.946,Debonding then rupture,102.104,Debonding then rupture,0.9985,False
+12,250,100,65,101.485,Debonding then rupture,101.66,Debonding then rupture,0.9983,False
+12,250,100,70,101.034,Debonding then rupture,101.224,Debonding then rupture,0.9981,False
+12,250,100,75,100.594,Debonding then rupture,100.801,Debonding then rupture,0.9979,False
+12,250,100,80,100.167,Debonding then rupture,100.39,Debonding then rupture,0.9978,False
+12,250,100,85,99.752,Debonding then rupture,99.991,Debonding then rupture,0.9976,False
+12,250,100,90,99.349,Debonding then rupture,99.606,Debonding then rupture,0.9974,False
+12,250,150,0,116.399,Debonding,116.399,Debonding,1.0,True
+12,250,150,5,116.185,Debonding,116.19,Debonding,1.0,True
+12,250,150,10,115.55,Debonding,115.57,Debonding,0.9998,True
+12,250,150,15,114.51,Debonding,114.554,Debonding,0.9996,True
+12,250,150,20,113.097,Debonding,113.172,Debonding,0.9993,False
+12,250,150,25,111.366,Debonding,111.477,Debonding,0.999,False
+12,250,150,30,109.407,Debonding,109.55,Debonding,0.9987,False
+12,250,150,35,107.352,Debonding,107.52,Debonding then rupture,0.9984,False
+12,250,150,40,105.38,Debonding,105.553,Debonding then rupture,0.9984,False
+12,250,150,45,103.666,Debonding then rupture,103.813,Debonding then rupture,0.9986,False
+12,250,150,50,103.063,Debonding then rupture,103.21,Debonding then rupture,0.9986,False
+12,250,150,55,102.533,Debonding then rupture,102.68,Debonding then rupture,0.9986,False
+12,250,150,60,102.043,Debonding then rupture,102.203,Debonding then rupture,0.9984,False
+12,250,150,65,101.563,Debonding then rupture,101.738,Debonding then rupture,0.9983,False
+12,250,150,70,101.097,Debonding then rupture,101.287,Debonding then rupture,0.9981,False
+12,250,150,75,100.643,Debonding then rupture,100.848,Debonding then rupture,0.998,False
+12,250,150,80,100.205,Debonding then rupture,100.426,Debonding then rupture,0.9978,False
+12,250,150,85,99.782,Debonding then rupture,100.019,Debonding then rupture,0.9976,False
+12,250,150,90,99.372,Debonding then rupture,99.626,Debonding then rupture,0.9975,False
+12,250,200,0,122.435,Debonding,122.435,Debonding,1.0,True
+12,250,200,5,122.292,Debonding,122.295,Debonding,1.0,True
+12,250,200,10,121.878,Debonding,121.891,Debonding,0.9999,True
+12,250,200,15,121.246,Debonding,121.273,Debonding,0.9998,False
+12,250,200,20,120.466,Debonding,120.51,Debonding,0.9996,False
+12,250,200,25,119.609,Debonding,119.672,Debonding,0.9995,False
+12,250,200,30,118.732,Debonding,118.82,Debonding,0.9993,False
+12,250,200,35,117.872,Debonding,117.99,Debonding then rupture,0.999,False
+12,250,200,40,117.057,Debonding,117.21,Debonding then rupture,0.9987,False
+12,250,200,45,116.299,Debonding then rupture,116.493,Debonding then rupture,0.9983,False
+12,250,200,50,115.48,Debonding then rupture,115.725,Debonding then rupture,0.9979,False
+12,250,200,55,110.085,Debonding then rupture,112.873,Debonding then rupture,0.9753,False
+12,250,200,60,102.125,Debonding then rupture,104.796,Debonding then rupture,0.9745,False
+12,250,200,65,101.583,Debonding then rupture,101.757,Debonding then rupture,0.9983,False
+12,250,200,70,101.112,Debonding then rupture,101.302,Debonding then rupture,0.9981,False
+12,250,200,75,100.655,Debonding then rupture,100.86,Debonding then rupture,0.998,False
+12,250,200,80,100.214,Debonding then rupture,100.435,Debonding then rupture,0.9978,False
+12,250,200,85,99.788,Debonding then rupture,100.025,Debonding then rupture,0.9976,False
+12,250,200,90,99.377,Debonding then rupture,99.63,Debonding then rupture,0.9975,False
+12,250,250,0,128.288,Debonding,128.288,Debonding,1.0,True
+12,250,250,5,128.246,Debonding,128.249,Debonding,1.0,True
+12,250,250,10,128.126,Debonding,128.136,Debonding,0.9999,True
+12,250,250,15,127.939,Debonding,127.962,Debonding,0.9998,False
+12,250,250,20,127.679,Debonding,127.72,Debonding,0.9997,False
+12,250,250,25,127.371,Debonding,127.432,Debonding,0.9995,False
+12,250,250,30,127.069,Debonding,127.155,Debonding,0.9993,False
+12,250,250,35,126.788,Debonding,126.901,Debonding then rupture,0.9991,False
+12,250,250,40,126.536,Debonding,126.68,Debonding then rupture,0.9989,False
+12,250,250,45,126.3,Debonding then rupture,126.477,Debonding then rupture,0.9986,False
+12,250,250,50,119.76,Debonding then rupture,122.802,Debonding then rupture,0.9752,False
+12,250,250,55,110.321,Debonding then rupture,113.199,Debonding then rupture,0.9746,False
+12,250,250,60,102.265,Debonding then rupture,104.961,Debonding then rupture,0.9743,False
+12,250,250,65,101.588,Debonding then rupture,101.763,Debonding then rupture,0.9983,False
+12,250,250,70,101.116,Debonding then rupture,101.306,Debonding then rupture,0.9981,False
+12,250,250,75,100.658,Debonding then rupture,100.863,Debonding then rupture,0.998,False
+12,250,250,80,100.217,Debonding then rupture,100.437,Debonding then rupture,0.9978,False
+12,250,250,85,99.79,Debonding then rupture,100.027,Debonding then rupture,0.9976,False
+12,250,250,90,99.378,Debonding then rupture,99.632,Debonding then rupture,0.9975,False
+12,250,300,0,133.142,Debonding,133.142,Debonding,1.0,True
+12,250,300,5,133.14,Debonding,133.142,Debonding,1.0,True
+12,250,300,10,133.135,Debonding,133.141,Debonding,1.0,False
+12,250,300,15,133.127,Debonding,133.143,Debonding,0.9999,False
+12,250,300,20,133.12,Debonding,133.147,Debonding,0.9998,False
+12,250,300,25,133.115,Debonding,133.159,Debonding,0.9997,False
+12,250,300,30,133.115,Debonding,133.182,Debonding,0.9995,False
+12,250,300,35,133.124,Debonding,133.219,Debonding then rupture,0.9993,False
+12,250,300,40,133.145,Debonding,133.276,Debonding then rupture,0.999,False
+12,250,300,45,131.451,Debonding then rupture,133.374,Debonding then rupture,0.9856,False
+12,250,300,50,119.858,Debonding then rupture,122.939,Debonding then rupture,0.9749,False
+12,250,300,55,110.375,Debonding then rupture,113.261,Debonding then rupture,0.9745,False
+12,250,300,60,102.297,Debonding then rupture,105.0,Debonding then rupture,0.9743,False
+12,250,300,65,101.589,Debonding then rupture,101.764,Debonding then rupture,0.9983,False
+12,250,300,70,101.117,Debonding then rupture,101.307,Debonding then rupture,0.9981,False
+12,250,300,75,100.659,Debonding then rupture,100.864,Debonding then rupture,0.998,False
+12,250,300,80,100.217,Debonding then rupture,100.438,Debonding then rupture,0.9978,False
+12,250,300,85,99.791,Debonding then rupture,100.027,Debonding then rupture,0.9976,False
+12,250,300,90,99.379,Debonding then rupture,99.632,Debonding then rupture,0.9975,False
+12,300,50,0,109.729,Debonding,109.729,Debonding,1.0,True
+12,300,50,5,109.672,Debonding,109.675,Debonding,1.0,True
+12,300,50,10,109.508,Debonding,109.519,Debonding,0.9999,True
+12,300,50,15,109.254,Debonding,109.276,Debonding,0.9998,True
+12,300,50,20,108.932,Debonding,108.968,Debonding,0.9997,True
+12,300,50,25,108.566,Debonding,108.616,Debonding,0.9995,True
+12,300,50,30,108.175,Debonding,108.239,Debonding,0.9994,True
+12,300,50,35,107.776,Debonding,107.852,Debonding,0.9993,True
+12,300,50,40,107.38,Debonding,107.467,Debonding then rupture,0.9992,True
+12,300,50,45,106.994,Debonding then rupture,107.09,Debonding then rupture,0.9991,True
+12,300,50,50,106.624,Debonding then rupture,106.727,Debonding then rupture,0.999,True
+12,300,50,55,106.271,Debonding then rupture,106.382,Debonding then rupture,0.999,True
+12,300,50,60,105.938,Debonding then rupture,106.053,Debonding then rupture,0.9989,True
+12,300,50,65,105.622,Debonding then rupture,105.743,Debonding then rupture,0.9989,True
+12,300,50,70,105.326,Debonding then rupture,105.451,Debonding then rupture,0.9988,True
+12,300,50,75,105.047,Debonding then rupture,105.175,Debonding then rupture,0.9988,True
+12,300,50,80,104.784,Debonding then rupture,104.917,Debonding then rupture,0.9987,True
+12,300,50,85,104.538,Debonding then rupture,104.673,Debonding then rupture,0.9987,True
+12,300,50,90,104.305,Debonding then rupture,104.442,Debonding then rupture,0.9987,False
+12,300,100,0,114.843,Debonding,114.843,Debonding,1.0,True
+12,300,100,5,114.665,Debonding,114.669,Debonding,1.0,True
+12,300,100,10,114.136,Debonding,114.154,Debonding,0.9998,True
+12,300,100,15,113.276,Debonding,113.316,Debonding,0.9996,True
+12,300,100,20,112.135,Debonding,112.206,Debonding,0.9994,True
+12,300,100,25,110.916,Debonding,111.025,Debonding,0.999,True
+12,300,100,30,109.881,Debonding,110.011,Debonding,0.9988,False
+12,300,100,35,109.082,Debonding,109.21,Debonding then rupture,0.9988,False
+12,300,100,40,108.397,Debonding,108.531,Debonding then rupture,0.9988,False
+12,300,100,45,107.788,Debonding then rupture,107.925,Debonding then rupture,0.9987,False
+12,300,100,50,107.244,Debonding then rupture,107.384,Debonding then rupture,0.9987,False
+12,300,100,55,106.756,Debonding then rupture,106.899,Debonding then rupture,0.9987,False
+12,300,100,60,106.318,Debonding then rupture,106.463,Debonding then rupture,0.9986,False
+12,300,100,65,105.921,Debonding then rupture,106.068,Debonding then rupture,0.9986,False
+12,300,100,70,105.561,Debonding then rupture,105.71,Debonding then rupture,0.9986,False
+12,300,100,75,105.232,Debonding then rupture,105.384,Debonding then rupture,0.9986,False
+12,300,100,80,104.931,Debonding then rupture,105.085,Debonding then rupture,0.9985,False
+12,300,100,85,104.654,Debonding then rupture,104.812,Debonding then rupture,0.9985,False
+12,300,100,90,104.398,Debonding then rupture,104.56,Debonding then rupture,0.9985,False
+12,300,150,0,120.742,Debonding,120.742,Debonding,1.0,True
+12,300,150,5,120.528,Debonding,120.533,Debonding,1.0,True
+12,300,150,10,119.893,Debonding,119.913,Debonding,0.9998,True
+12,300,150,15,118.852,Debonding,118.896,Debonding,0.9996,True
+12,300,150,20,117.44,Debonding,117.515,Debonding,0.9994,False
+12,300,150,25,115.709,Debonding,115.819,Debonding,0.9991,False
+12,300,150,30,113.75,Debonding,113.893,Debonding,0.9987,False
+12,300,150,35,111.695,Debonding,111.862,Debonding then rupture,0.9985,False
+12,300,150,40,109.723,Debonding,109.895,Debonding then rupture,0.9984,False
+12,300,150,45,108.009,Debonding then rupture,108.156,Debonding then rupture,0.9986,False
+12,300,150,50,107.406,Debonding then rupture,107.553,Debonding then rupture,0.9986,False
+12,300,150,55,106.875,Debonding then rupture,107.023,Debonding then rupture,0.9986,False
+12,300,150,60,106.405,Debonding then rupture,106.553,Debonding then rupture,0.9986,False
+12,300,150,65,105.986,Debonding then rupture,106.135,Debonding then rupture,0.9986,False
+12,300,150,70,105.609,Debonding then rupture,105.759,Debonding then rupture,0.9986,False
+12,300,150,75,105.268,Debonding then rupture,105.419,Debonding then rupture,0.9986,False
+12,300,150,80,104.957,Debonding then rupture,105.112,Debonding then rupture,0.9985,False
+12,300,150,85,104.673,Debonding then rupture,104.83,Debonding then rupture,0.9985,False
+12,300,150,90,104.412,Debonding then rupture,104.573,Debonding then rupture,0.9985,False
+12,300,200,0,126.778,Debonding,126.778,Debonding,1.0,True
+12,300,200,5,126.634,Debonding,126.638,Debonding,1.0,True
+12,300,200,10,126.221,Debonding,126.235,Debonding,0.9999,True
+12,300,200,15,125.589,Debonding,125.616,Debonding,0.9998,False
+12,300,200,20,124.808,Debonding,124.853,Debonding,0.9996,False
+12,300,200,25,123.951,Debonding,124.015,Debonding,0.9995,False
+12,300,200,30,123.074,Debonding,123.162,Debonding,0.9993,False
+12,300,200,35,122.215,Debonding,122.333,Debonding then rupture,0.999,False
+12,300,200,40,121.399,Debonding,121.552,Debonding then rupture,0.9987,False
+12,300,200,45,120.641,Debonding then rupture,120.835,Debonding then rupture,0.9984,False
+12,300,200,50,119.822,Debonding then rupture,120.069,Debonding then rupture,0.9979,False
+12,300,200,55,114.431,Debonding then rupture,117.213,Debonding then rupture,0.9763,False
+12,300,200,60,106.471,Debonding then rupture,109.139,Debonding then rupture,0.9756,False
+12,300,200,65,106.002,Debonding then rupture,106.152,Debonding then rupture,0.9986,False
+12,300,200,70,105.621,Debonding then rupture,105.771,Debonding then rupture,0.9986,False
+12,300,200,75,105.276,Debonding then rupture,105.428,Debonding then rupture,0.9986,False
+12,300,200,80,104.963,Debonding then rupture,105.118,Debonding then rupture,0.9985,False
+12,300,200,85,104.678,Debonding then rupture,104.834,Debonding then rupture,0.9985,False
+12,300,200,90,104.415,Debonding then rupture,104.576,Debonding then rupture,0.9985,False
+12,300,250,0,132.631,Debonding,132.631,Debonding,1.0,True
+12,300,250,5,132.589,Debonding,132.591,Debonding,1.0,True
+12,300,250,10,132.469,Debonding,132.479,Debonding,0.9999,True
+12,300,250,15,132.282,Debonding,132.304,Debonding,0.9998,False
+12,300,250,20,132.022,Debonding,132.062,Debonding,0.9997,False
+12,300,250,25,131.714,Debonding,131.775,Debonding,0.9995,False
+12,300,250,30,131.412,Debonding,131.497,Debonding,0.9994,False
+12,300,250,35,131.13,Debonding,131.243,Debonding then rupture,0.9991,False
+12,300,250,40,130.878,Debonding,131.023,Debonding then rupture,0.9989,False
+12,300,250,45,130.643,Debonding then rupture,130.82,Debonding then rupture,0.9986,False
+12,300,250,50,124.101,Debonding then rupture,127.146,Debonding then rupture,0.9761,False
+12,300,250,55,114.662,Debonding then rupture,117.542,Debonding then rupture,0.9755,False
+12,300,250,60,106.607,Debonding then rupture,109.303,Debonding then rupture,0.9753,False
+12,300,250,65,106.007,Debonding then rupture,106.157,Debonding then rupture,0.9986,False
+12,300,250,70,105.624,Debonding then rupture,105.775,Debonding then rupture,0.9986,False
+12,300,250,75,105.279,Debonding then rupture,105.43,Debonding then rupture,0.9986,False
+12,300,250,80,104.965,Debonding then rupture,105.119,Debonding then rupture,0.9985,False
+12,300,250,85,104.679,Debonding then rupture,104.836,Debonding then rupture,0.9985,False
+12,300,250,90,104.416,Debonding then rupture,104.576,Debonding then rupture,0.9985,False
+12,300,300,0,137.485,Debonding,137.485,Debonding,1.0,True
+12,300,300,5,137.483,Debonding,137.485,Debonding,1.0,True
+12,300,300,10,137.478,Debonding,137.484,Debonding,1.0,False
+12,300,300,15,137.47,Debonding,137.485,Debonding,0.9999,False
+12,300,300,20,137.462,Debonding,137.49,Debonding,0.9998,False
+12,300,300,25,137.457,Debonding,137.502,Debonding,0.9997,False
+12,300,300,30,137.458,Debonding,137.525,Debonding,0.9995,False
+12,300,300,35,137.466,Debonding,137.561,Debonding then rupture,0.9993,False
+12,300,300,40,137.488,Debonding,137.618,Debonding then rupture,0.9991,False
+12,300,300,45,135.799,Debonding then rupture,137.717,Debonding then rupture,0.9861,False
+12,300,300,50,124.202,Debonding then rupture,127.279,Debonding then rupture,0.9758,False
+12,300,300,55,114.719,Debonding then rupture,117.604,Debonding then rupture,0.9755,False
+12,300,300,60,106.643,Debonding then rupture,109.342,Debonding then rupture,0.9753,False
+12,300,300,65,106.008,Debonding then rupture,106.158,Debonding then rupture,0.9986,False
+12,300,300,70,105.625,Debonding then rupture,105.776,Debonding then rupture,0.9986,False
+12,300,300,75,105.279,Debonding then rupture,105.431,Debonding then rupture,0.9986,False
+12,300,300,80,104.965,Debonding then rupture,105.12,Debonding then rupture,0.9985,False
+12,300,300,85,104.679,Debonding then rupture,104.836,Debonding then rupture,0.9985,False
+12,300,300,90,104.416,Debonding then rupture,104.577,Debonding then rupture,0.9985,False

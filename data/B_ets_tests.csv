@@ -1,0 +1,162 @@
+study,role,specimen,fibre,surface,d_mm,Ef_GPa,Ef_assumed,ffu_MPa,hole_mm,hole_execution,adhesive,fc_from_cube,fc_cylinder_MPa,Lb_mm,Fmax_exp_kN,Fmax_derived_from_mean_stress,sl_exp_mm,failure_mode,Fmax_pred_kN,ratio_pred_exp,location_in_source,DOI
+VAL09,calibration,ARA-Arapree7.5-15,AFRP,sand-coated,7.5,60.0,False,1400.0,9.5,drilled,epoxy,True,48.0,15.0,9.19,True,,interlaminar shear in bar,3.19,0.347,"Table 2, p. 314",10.1680/stbu.2009.162.5.311
+VAL09,calibration,H500-Arapree7.5-15,AFRP,sand-coated,7.5,60.0,False,1400.0,9.5,drilled,epoxy,True,48.0,15.0,6.01,True,,interlaminar shear in bar,3.19,0.531,"Table 2, p. 314",10.1680/stbu.2009.162.5.311
+VAL09,calibration,ARA-Arapree7.5-30,AFRP,sand-coated,7.5,60.0,False,1400.0,9.5,drilled,epoxy,True,48.0,30.0,14.14,True,,interlaminar shear in bar,6.32,0.447,"Table 2, p. 314",10.1680/stbu.2009.162.5.311
+VAL09,calibration,H500-Arapree7.5-30,AFRP,sand-coated,7.5,60.0,False,1400.0,9.5,drilled,epoxy,True,48.0,30.0,9.9,True,,interlaminar shear in bar,6.32,0.638,"Table 2, p. 314",10.1680/stbu.2009.162.5.311
+VAL09,calibration,ARA-Arapree7.5-45,AFRP,sand-coated,7.5,60.0,False,1400.0,9.5,drilled,epoxy,True,48.0,45.0,19.09,True,,interlaminar shear in bar,9.34,0.489,"Table 2, p. 314",10.1680/stbu.2009.162.5.311
+VAL09,calibration,H500-Arapree7.5-45,AFRP,sand-coated,7.5,60.0,False,1400.0,9.5,drilled,epoxy,True,48.0,45.0,10.6,True,,interlaminar shear in bar,9.34,0.881,"Table 2, p. 314",10.1680/stbu.2009.162.5.311
+VAL09,calibration,ARA-Arapree7.5-60,AFRP,sand-coated,7.5,60.0,False,1400.0,9.5,drilled,epoxy,True,48.0,60.0,24.03,True,,interlaminar shear in bar,12.2,0.508,"Table 2, p. 314",10.1680/stbu.2009.162.5.311
+VAL09,calibration,H500-Arapree7.5-60,AFRP,sand-coated,7.5,60.0,False,1400.0,9.5,drilled,epoxy,True,48.0,60.0,9.9,True,,interlaminar shear in bar,12.2,1.232,"Table 2, p. 314",10.1680/stbu.2009.162.5.311
+VAL09,calibration,ARA-Arapree7.5-75,AFRP,sand-coated,7.5,60.0,False,1400.0,9.5,drilled,epoxy,True,48.0,75.0,22.97,True,,interlaminar shear in bar,14.84,0.646,"Table 2, p. 314",10.1680/stbu.2009.162.5.311
+VAL09,calibration,H500-Arapree7.5-75,AFRP,sand-coated,7.5,60.0,False,1400.0,9.5,drilled,epoxy,True,48.0,75.0,12.37,True,,interlaminar shear in bar,14.84,1.2,"Table 2, p. 314",10.1680/stbu.2009.162.5.311
+VAL09,calibration,H150-Arapree7.5-15,AFRP,sand-coated,7.5,60.0,False,1400.0,9.5,drilled,methacrylate-cement,True,48.0,15.0,2.47,True,,interlaminar shear in bar,2.07,0.84,"Table 2, p. 314",10.1680/stbu.2009.162.5.311
+VAL09,calibration,H150-Arapree7.5-30,AFRP,sand-coated,7.5,60.0,False,1400.0,9.5,drilled,methacrylate-cement,True,48.0,30.0,4.24,True,,interlaminar shear in bar,4.12,0.971,"Table 2, p. 314",10.1680/stbu.2009.162.5.311
+VAL09,calibration,H150-Arapree7.5-45,AFRP,sand-coated,7.5,60.0,False,1400.0,9.5,drilled,methacrylate-cement,True,48.0,45.0,8.48,True,,interlaminar shear in bar,6.12,0.721,"Table 2, p. 314",10.1680/stbu.2009.162.5.311
+VAL09,calibration,H150-Arapree7.5-60,AFRP,sand-coated,7.5,60.0,False,1400.0,9.5,drilled,methacrylate-cement,True,48.0,60.0,11.31,True,,interlaminar shear in bar,8.05,0.711,"Table 2, p. 314",10.1680/stbu.2009.162.5.311
+VAL09,calibration,H150-Arapree7.5-75,AFRP,sand-coated,7.5,60.0,False,1400.0,9.5,drilled,methacrylate-cement,True,48.0,75.0,8.84,True,,interlaminar shear in bar,9.89,1.118,"Table 2, p. 314",10.1680/stbu.2009.162.5.311
+VAL09,calibration,H500-Aslan6-15,CFRP,sand-coated,6.0,124.0,False,2060.0,8.0,drilled,epoxy,True,48.0,15.0,9.33,True,,interlaminar shear in bar,5.62,0.603,"Table 2, p. 314",10.1680/stbu.2009.162.5.311
+VAL09,calibration,H500-Aslan6-30,CFRP,sand-coated,6.0,124.0,False,2060.0,8.0,drilled,epoxy,True,48.0,30.0,16.96,True,,interlaminar shear in bar,11.1,0.655,"Table 2, p. 314",10.1680/stbu.2009.162.5.311
+VAL09,calibration,H500-Aslan6-45,CFRP,sand-coated,6.0,124.0,False,2060.0,8.0,drilled,epoxy,True,48.0,45.0,22.9,True,,interlaminar shear in bar,16.33,0.713,"Table 2, p. 314",10.1680/stbu.2009.162.5.311
+VAL09,calibration,H500-Aslan6-60,CFRP,sand-coated,6.0,124.0,False,2060.0,8.0,drilled,epoxy,True,48.0,60.0,26.01,True,,interlaminar shear in bar,21.18,0.814,"Table 2, p. 314",10.1680/stbu.2009.162.5.311
+VAL09,calibration,H500-Aslan6-75,CFRP,sand-coated,6.0,124.0,False,2060.0,8.0,drilled,epoxy,True,48.0,75.0,29.69,True,,interlaminar shear in bar,25.53,0.86,"Table 2, p. 314",10.1680/stbu.2009.162.5.311
+VAL09,calibration,ARA-Carbopree7.5-15,CFRP,sand-coated,7.5,130.0,False,2300.0,9.5,drilled,epoxy,True,48.0,15.0,11.66,True,,interlaminar shear in bar,7.04,0.604,"Table 2, p. 314",10.1680/stbu.2009.162.5.311
+VAL09,calibration,H500-Carbopree7.5-15,CFRP,sand-coated,7.5,130.0,False,2300.0,9.5,drilled,epoxy,True,48.0,15.0,12.72,True,,interlaminar shear in bar,7.04,0.553,"Table 2, p. 314",10.1680/stbu.2009.162.5.311
+VAL09,calibration,ARA-Carbopree7.5-30,CFRP,sand-coated,7.5,130.0,False,2300.0,9.5,drilled,epoxy,True,48.0,30.0,15.55,True,,interlaminar shear in bar,13.93,0.896,"Table 2, p. 314",10.1680/stbu.2009.162.5.311
+VAL09,calibration,H500-Carbopree7.5-30,CFRP,sand-coated,7.5,130.0,False,2300.0,9.5,drilled,epoxy,True,48.0,30.0,22.62,True,,interlaminar shear in bar,13.93,0.616,"Table 2, p. 314",10.1680/stbu.2009.162.5.311
+VAL09,calibration,ARA-Carbopree7.5-45,CFRP,sand-coated,7.5,130.0,False,2300.0,9.5,drilled,epoxy,True,48.0,45.0,29.69,True,,interlaminar shear in bar,20.59,0.693,"Table 2, p. 314",10.1680/stbu.2009.162.5.311
+VAL09,calibration,H500-Carbopree7.5-45,CFRP,sand-coated,7.5,130.0,False,2300.0,9.5,drilled,epoxy,True,48.0,45.0,29.69,True,,interlaminar shear in bar,20.59,0.693,"Table 2, p. 314",10.1680/stbu.2009.162.5.311
+VAL09,calibration,ARA-Carbopree7.5-60,CFRP,sand-coated,7.5,130.0,False,2300.0,9.5,drilled,epoxy,True,48.0,60.0,42.41,True,,interlaminar shear in bar,26.88,0.634,"Table 2, p. 314",10.1680/stbu.2009.162.5.311
+VAL09,calibration,H500-Carbopree7.5-60,CFRP,sand-coated,7.5,130.0,False,2300.0,9.5,drilled,epoxy,True,48.0,60.0,33.93,True,,interlaminar shear in bar,26.88,0.792,"Table 2, p. 314",10.1680/stbu.2009.162.5.311
+VAL09,calibration,ARA-Carbopree7.5-75,CFRP,sand-coated,7.5,130.0,False,2300.0,9.5,drilled,epoxy,True,48.0,75.0,54.78,True,,interlaminar shear in bar,32.69,0.597,"Table 2, p. 314",10.1680/stbu.2009.162.5.311
+VAL09,calibration,H500-Carbopree7.5-75,CFRP,sand-coated,7.5,130.0,False,2300.0,9.5,drilled,epoxy,True,48.0,75.0,44.18,True,,interlaminar shear in bar,32.69,0.74,"Table 2, p. 314",10.1680/stbu.2009.162.5.311
+VAL09,calibration,H150-Carbopree7.5-15,CFRP,sand-coated,7.5,130.0,False,2300.0,9.5,drilled,methacrylate-cement,True,48.0,15.0,6.01,True,,interlaminar shear in bar,4.57,0.761,"Table 2, p. 314",10.1680/stbu.2009.162.5.311
+VAL09,calibration,H150-Carbopree7.5-30,CFRP,sand-coated,7.5,130.0,False,2300.0,9.5,drilled,methacrylate-cement,True,48.0,30.0,12.02,True,,interlaminar shear in bar,9.08,0.755,"Table 2, p. 314",10.1680/stbu.2009.162.5.311
+VAL09,calibration,H150-Carbopree7.5-45,CFRP,sand-coated,7.5,130.0,False,2300.0,9.5,drilled,methacrylate-cement,True,48.0,45.0,16.96,True,,interlaminar shear in bar,13.48,0.795,"Table 2, p. 314",10.1680/stbu.2009.162.5.311
+VAL09,calibration,H150-Carbopree7.5-60,CFRP,sand-coated,7.5,130.0,False,2300.0,9.5,drilled,methacrylate-cement,True,48.0,60.0,26.86,True,,interlaminar shear in bar,17.73,0.66,"Table 2, p. 314",10.1680/stbu.2009.162.5.311
+VAL09,calibration,H150-Carbopree7.5-75,CFRP,sand-coated,7.5,130.0,False,2300.0,9.5,drilled,methacrylate-cement,True,48.0,75.0,33.58,True,,interlaminar shear in bar,21.78,0.649,"Table 2, p. 314",10.1680/stbu.2009.162.5.311
+VAL09,calibration,ARA-Aslan9-15,GFRP,sand-coated,9.0,40.8,False,760.0,11.0,drilled,epoxy,True,48.0,15.0,15.27,True,,interlaminar shear in bar,7.2,0.471,"Table 2, p. 314",10.1680/stbu.2009.162.5.311
+VAL09,calibration,H500-Aslan9-15,GFRP,sand-coated,9.0,40.8,False,760.0,11.0,drilled,epoxy,True,48.0,15.0,10.6,True,,interlaminar shear in bar,7.2,0.679,"Table 2, p. 314",10.1680/stbu.2009.162.5.311
+VAL09,calibration,ARA-Aslan9-30,GFRP,sand-coated,9.0,40.8,False,760.0,11.0,drilled,epoxy,True,48.0,30.0,3.39,True,,interlaminar shear in bar,14.1,4.159,"Table 2, p. 314",10.1680/stbu.2009.162.5.311
+VAL09,calibration,H500-Aslan9-30,GFRP,sand-coated,9.0,40.8,False,760.0,11.0,drilled,epoxy,True,48.0,30.0,22.9,True,,interlaminar shear in bar,14.1,0.616,"Table 2, p. 314",10.1680/stbu.2009.162.5.311
+VAL09,calibration,ARA-Aslan9-45,GFRP,sand-coated,9.0,40.8,False,760.0,11.0,drilled,epoxy,True,48.0,45.0,34.35,True,,interlaminar shear in bar,20.44,0.595,"Table 2, p. 314",10.1680/stbu.2009.162.5.311
+VAL09,calibration,H500-Aslan9-45,GFRP,sand-coated,9.0,40.8,False,760.0,11.0,drilled,epoxy,True,48.0,45.0,30.54,True,,interlaminar shear in bar,20.44,0.669,"Table 2, p. 314",10.1680/stbu.2009.162.5.311
+VAL09,calibration,ARA-Aslan9-60,GFRP,sand-coated,9.0,40.8,False,760.0,11.0,drilled,epoxy,True,48.0,60.0,37.32,True,,interlaminar shear in bar,25.95,0.695,"Table 2, p. 314",10.1680/stbu.2009.162.5.311
+VAL09,calibration,H500-Aslan9-60,GFRP,sand-coated,9.0,40.8,False,760.0,11.0,drilled,epoxy,True,48.0,60.0,33.93,True,,interlaminar shear in bar,25.95,0.765,"Table 2, p. 314",10.1680/stbu.2009.162.5.311
+VAL09,calibration,H150-Aslan9-15,GFRP,sand-coated,9.0,40.8,False,760.0,11.0,drilled,methacrylate-cement,True,48.0,15.0,6.79,True,,interlaminar shear in bar,4.68,0.69,"Table 2, p. 314",10.1680/stbu.2009.162.5.311
+VAL09,calibration,H150-Aslan9-30,GFRP,sand-coated,9.0,40.8,False,760.0,11.0,drilled,methacrylate-cement,True,48.0,30.0,13.57,True,,interlaminar shear in bar,9.24,0.681,"Table 2, p. 314",10.1680/stbu.2009.162.5.311
+VAL09,calibration,H150-Aslan9-45,GFRP,sand-coated,9.0,40.8,False,760.0,11.0,drilled,methacrylate-cement,True,48.0,45.0,21.63,True,,interlaminar shear in bar,13.55,0.627,"Table 2, p. 314",10.1680/stbu.2009.162.5.311
+VAL09,calibration,H150-Aslan9-60,GFRP,sand-coated,9.0,40.8,False,760.0,11.0,drilled,methacrylate-cement,True,48.0,60.0,28.84,True,,interlaminar shear in bar,17.51,0.607,"Table 2, p. 314",10.1680/stbu.2009.162.5.311
+VAL09,calibration,H150-Aslan9-75,GFRP,sand-coated,9.0,40.8,False,760.0,11.0,drilled,methacrylate-cement,True,48.0,75.0,36.05,True,,interlaminar shear in bar,21.01,0.583,"Table 2, p. 314",10.1680/stbu.2009.162.5.311
+VAL09,calibration,ARA-steel8-15,Steel,not stated,8.0,200.0,True,,10.0,drilled,epoxy,True,48.0,15.0,13.95,True,,shear in adhesive,6.56,0.47,"Table 2, p. 314",10.1680/stbu.2009.162.5.311
+VAL09,calibration,H500-steel8-15,Steel,not stated,8.0,200.0,True,,10.0,drilled,epoxy,True,48.0,15.0,13.95,True,,shear in adhesive,6.56,0.47,"Table 2, p. 314",10.1680/stbu.2009.162.5.311
+VAL09,calibration,ARA-steel8-30,Steel,not stated,8.0,200.0,True,,10.0,drilled,epoxy,True,48.0,30.0,20.36,True,,shear in adhesive,13.03,0.64,"Table 2, p. 314",10.1680/stbu.2009.162.5.311
+VAL09,calibration,H150-steel8-15,Steel,not stated,8.0,200.0,True,,10.0,drilled,methacrylate-cement,True,48.0,15.0,3.77,True,,shear in adhesive,4.26,1.13,"Table 2, p. 314",10.1680/stbu.2009.162.5.311
+VAL09,calibration,H150-steel8-30,Steel,not stated,8.0,200.0,True,,10.0,drilled,methacrylate-cement,True,48.0,30.0,12.82,True,,shear in adhesive,8.48,0.661,"Table 2, p. 314",10.1680/stbu.2009.162.5.311
+MUT26,calibration,P-C25-G-10db-D-AC-a,GFRP,not stated,12.0,46.5,True,900.0,16.0,drilled,acrylic grout,False,25.4,120.0,24.91,False,,concrete splitting,31.76,1.275,"Table 8, pp. 6–7",10.17515/resm2026-1246ic1012rs
+MUT26,calibration,P-C25-G-10db-D-AC-b,GFRP,not stated,12.0,46.5,True,900.0,16.0,drilled,acrylic grout,False,25.4,120.0,24.5,False,,concrete splitting,31.76,1.296,"Table 8, pp. 6–7",10.17515/resm2026-1246ic1012rs
+MUT26,calibration,P-C25-G-10db-W-AC-a,GFRP,not stated,12.0,46.5,True,900.0,16.0,drilled,acrylic grout,False,25.4,120.0,21.01,False,,concrete splitting,31.76,1.512,"Table 8, pp. 6–7",10.17515/resm2026-1246ic1012rs
+MUT26,calibration,P-C25-G-10db-W-AC-b,GFRP,not stated,12.0,46.5,True,900.0,16.0,drilled,acrylic grout,False,25.4,120.0,19.99,False,,concrete splitting,31.76,1.589,"Table 8, pp. 6–7",10.17515/resm2026-1246ic1012rs
+MUT26,calibration,P-C35-G-10db-D-AC-a,GFRP,not stated,12.0,46.5,True,900.0,16.0,drilled,acrylic grout,False,35.3,120.0,28.03,False,,concrete splitting,36.52,1.303,"Table 8, pp. 6–7",10.17515/resm2026-1246ic1012rs
+MUT26,calibration,P-C35-G-10db-D-AC-b,GFRP,not stated,12.0,46.5,True,900.0,16.0,drilled,acrylic grout,False,35.3,120.0,24.01,False,,concrete splitting,36.52,1.521,"Table 8, pp. 6–7",10.17515/resm2026-1246ic1012rs
+MUT26,calibration,P-C25-G-15db-D-AC-a,GFRP,not stated,12.0,46.5,True,900.0,16.0,drilled,acrylic grout,False,25.4,180.0,31.05,False,,concrete splitting,40.03,1.289,"Table 8, pp. 6–7",10.17515/resm2026-1246ic1012rs
+MUT26,calibration,P-C25-G-15db-D-AC-b,GFRP,not stated,12.0,46.5,True,900.0,16.0,drilled,acrylic grout,False,25.4,180.0,26.99,False,,concrete splitting,40.03,1.483,"Table 8, pp. 6–7",10.17515/resm2026-1246ic1012rs
+MUT26,calibration,P-C25-G-5db-D-AA-a,GFRP,not stated,12.0,46.5,True,900.0,16.0,drilled,epoxy,False,25.4,60.0,22.19,False,,concrete splitting,26.68,1.202,"Table 8, pp. 6–7",10.17515/resm2026-1246ic1012rs
+MUT26,calibration,P-C25-G-5db-D-AA-b,GFRP,not stated,12.0,46.5,True,900.0,16.0,drilled,epoxy,False,25.4,60.0,21.99,False,,concrete splitting,26.68,1.213,"Table 8, pp. 6–7",10.17515/resm2026-1246ic1012rs
+MUT26,calibration,P-C25-G-10db-D-AA-a,GFRP,not stated,12.0,46.5,True,900.0,16.0,drilled,epoxy,False,25.4,120.0,35.13,False,,concrete splitting,45.37,1.291,"Table 8, pp. 6–7",10.17515/resm2026-1246ic1012rs
+MUT26,calibration,P-C25-G-10db-D-AA-b,GFRP,not stated,12.0,46.5,True,900.0,16.0,drilled,epoxy,False,25.4,120.0,31.07,False,,concrete splitting,45.37,1.46,"Table 8, pp. 6–7",10.17515/resm2026-1246ic1012rs
+MUT26,calibration,P-C25-G-10db-W-AA-a,GFRP,not stated,12.0,46.5,True,900.0,16.0,drilled,epoxy,False,25.4,120.0,30.47,False,,concrete splitting,45.37,1.489,"Table 8, pp. 6–7",10.17515/resm2026-1246ic1012rs
+MUT26,calibration,P-C25-G-10db-W-AA-b,GFRP,not stated,12.0,46.5,True,900.0,16.0,drilled,epoxy,False,25.4,120.0,27.79,False,,concrete splitting,45.37,1.632,"Table 8, pp. 6–7",10.17515/resm2026-1246ic1012rs
+MUT26,calibration,P-C35-G-10db-D-AA-a,GFRP,not stated,12.0,46.5,True,900.0,16.0,drilled,epoxy,False,35.3,120.0,40.03,False,,concrete splitting,51.46,1.286,"Table 8, pp. 6–7",10.17515/resm2026-1246ic1012rs
+MUT26,calibration,P-C35-G-10db-D-AA-b,GFRP,not stated,12.0,46.5,True,900.0,16.0,drilled,epoxy,False,35.3,120.0,39.03,False,,concrete splitting,51.46,1.318,"Table 8, pp. 6–7",10.17515/resm2026-1246ic1012rs
+MUT26,calibration,P-C25-G-15db-D-AA-a,GFRP,not stated,12.0,46.5,True,900.0,16.0,drilled,epoxy,False,25.4,180.0,52.04,False,,concrete splitting,52.88,1.016,"Table 8, pp. 6–7",10.17515/resm2026-1246ic1012rs
+MUT26,calibration,P-C25-G-15db-D-AA-b,GFRP,not stated,12.0,46.5,True,900.0,16.0,drilled,epoxy,False,25.4,180.0,49.7,False,,concrete splitting,52.88,1.064,"Table 8, pp. 6–7",10.17515/resm2026-1246ic1012rs
+MUT26,calibration,P-C25-G-5db-D-AB-a,GFRP,not stated,12.0,46.5,True,900.0,16.0,drilled,epoxy acrylate,False,25.4,60.0,21.67,False,,concrete splitting,17.63,0.814,"Table 8, pp. 6–7",10.17515/resm2026-1246ic1012rs
+MUT26,calibration,P-C25-G-5db-D-AB-b,GFRP,not stated,12.0,46.5,True,900.0,16.0,drilled,epoxy acrylate,False,25.4,60.0,21.35,False,,concrete splitting,17.63,0.826,"Table 8, pp. 6–7",10.17515/resm2026-1246ic1012rs
+MUT26,calibration,P-C25-G-10db-D-AB-a,GFRP,not stated,12.0,46.5,True,900.0,16.0,drilled,epoxy acrylate,False,25.4,120.0,28.01,False,,concrete splitting,31.76,1.134,"Table 8, pp. 6–7",10.17515/resm2026-1246ic1012rs
+MUT26,calibration,P-C25-G-10db-D-AB-b,GFRP,not stated,12.0,46.5,True,900.0,16.0,drilled,epoxy acrylate,False,25.4,120.0,27.47,False,,concrete splitting,31.76,1.156,"Table 8, pp. 6–7",10.17515/resm2026-1246ic1012rs
+MUT26,calibration,P-C25-G-10db-W-AB-a,GFRP,not stated,12.0,46.5,True,900.0,16.0,drilled,epoxy acrylate,False,25.4,120.0,24.11,False,,concrete splitting,31.76,1.317,"Table 8, pp. 6–7",10.17515/resm2026-1246ic1012rs
+MUT26,calibration,P-C25-G-10db-W-AB-b,GFRP,not stated,12.0,46.5,True,900.0,16.0,drilled,epoxy acrylate,False,25.4,120.0,23.73,False,,concrete splitting,31.76,1.339,"Table 8, pp. 6–7",10.17515/resm2026-1246ic1012rs
+MUT26,calibration,P-C25-G-15db-D-AB-a,GFRP,not stated,12.0,46.5,True,900.0,16.0,drilled,epoxy acrylate,False,25.4,180.0,36.66,False,,concrete splitting,40.03,1.092,"Table 8, pp. 6–7",10.17515/resm2026-1246ic1012rs
+MUT26,calibration,P-C25-G-15db-D-AB-b,GFRP,not stated,12.0,46.5,True,900.0,16.0,drilled,epoxy acrylate,False,25.4,180.0,34.39,False,,concrete splitting,40.03,1.164,"Table 8, pp. 6–7",10.17515/resm2026-1246ic1012rs
+MUT26,calibration,P-C25-S-5db-D-AC-a,Steel,ribbed,12.0,200.0,True,463.0,16.0,drilled,acrylic grout,False,25.4,60.0,16.9,False,,concrete splitting,18.42,1.09,"Table 8, pp. 6–7",10.17515/resm2026-1246ic1012rs
+MUT26,calibration,P-C25-S-5db-D-AC-b,Steel,ribbed,12.0,200.0,True,463.0,16.0,drilled,acrylic grout,False,25.4,60.0,15.3,False,,concrete splitting,18.42,1.204,"Table 8, pp. 6–7",10.17515/resm2026-1246ic1012rs
+MUT26,calibration,P-C25-S-10db-D-AC-a,Steel,ribbed,12.0,200.0,True,463.0,16.0,drilled,acrylic grout,False,25.4,120.0,26.73,False,,concrete splitting,35.96,1.345,"Table 8, pp. 6–7",10.17515/resm2026-1246ic1012rs
+MUT26,calibration,P-C25-S-10db-D-AC-b,Steel,ribbed,12.0,200.0,True,463.0,16.0,drilled,acrylic grout,False,25.4,120.0,25.07,False,,concrete splitting,35.96,1.434,"Table 8, pp. 6–7",10.17515/resm2026-1246ic1012rs
+MUT26,calibration,P-C35-S-10db-D-AC-a,Steel,ribbed,12.0,200.0,True,463.0,16.0,drilled,acrylic grout,False,35.3,120.0,46.1,False,,concrete splitting,42.15,0.914,"Table 8, pp. 6–7",10.17515/resm2026-1246ic1012rs
+MUT26,calibration,P-C35-S-10db-D-AC-b,Steel,ribbed,12.0,200.0,True,463.0,16.0,drilled,acrylic grout,False,35.3,120.0,43.52,False,,concrete splitting,42.15,0.969,"Table 8, pp. 6–7",10.17515/resm2026-1246ic1012rs
+MUT26,calibration,P-C25-S-15db-D-AC-a,Steel,ribbed,12.0,200.0,True,463.0,16.0,drilled,acrylic grout,False,25.4,180.0,30.52,False,,concrete splitting,51.8,1.697,"Table 8, pp. 6–7",10.17515/resm2026-1246ic1012rs
+MUT26,calibration,P-C25-S-15db-D-AC-b,Steel,ribbed,12.0,200.0,True,463.0,16.0,drilled,acrylic grout,False,25.4,180.0,29.78,False,,concrete splitting,51.8,1.739,"Table 8, pp. 6–7",10.17515/resm2026-1246ic1012rs
+MUT26,calibration,P-C25-S-5db-D-AA-a,Steel,ribbed,12.0,200.0,True,463.0,16.0,drilled,epoxy,False,25.4,60.0,23.99,False,,concrete splitting,28.27,1.178,"Table 8, pp. 6–7",10.17515/resm2026-1246ic1012rs
+MUT26,calibration,P-C25-S-5db-D-AA-b,Steel,ribbed,12.0,200.0,True,463.0,16.0,drilled,epoxy,False,25.4,60.0,22.03,False,,concrete splitting,28.27,1.283,"Table 8, pp. 6–7",10.17515/resm2026-1246ic1012rs
+MUT26,calibration,P-C25-S-10db-D-AA-a,Steel,ribbed,12.0,200.0,True,463.0,16.0,drilled,epoxy,False,25.4,120.0,35.12,False,,concrete splitting,54.47,1.551,"Table 8, pp. 6–7",10.17515/resm2026-1246ic1012rs
+MUT26,calibration,P-C25-S-10db-D-AA-b,Steel,ribbed,12.0,200.0,True,463.0,16.0,drilled,epoxy,False,25.4,120.0,36.77,False,,concrete splitting,54.47,1.481,"Table 8, pp. 6–7",10.17515/resm2026-1246ic1012rs
+MUT26,calibration,P-C25-S-10db-W-AA-a,Steel,ribbed,12.0,200.0,True,463.0,16.0,drilled,epoxy,False,25.4,120.0,31.95,False,,concrete splitting,54.47,1.705,"Table 8, pp. 6–7",10.17515/resm2026-1246ic1012rs
+MUT26,calibration,P-C25-S-10db-W-AA-b,Steel,ribbed,12.0,200.0,True,463.0,16.0,drilled,epoxy,False,25.4,120.0,31.31,False,,concrete splitting,54.47,1.74,"Table 8, pp. 6–7",10.17515/resm2026-1246ic1012rs
+MUT26,calibration,P-C35-S-10db-D-AA-a,Steel,ribbed,12.0,200.0,True,463.0,16.0,drilled,epoxy,False,35.3,120.0,44.67,False,,concrete splitting,63.64,1.425,"Table 8, pp. 6–7",10.17515/resm2026-1246ic1012rs
+MUT26,calibration,P-C35-S-10db-D-AA-b,Steel,ribbed,12.0,200.0,True,463.0,16.0,drilled,epoxy,False,35.3,120.0,43.83,False,,concrete splitting,63.64,1.452,"Table 8, pp. 6–7",10.17515/resm2026-1246ic1012rs
+MUT26,calibration,P-C25-S-15db-D-AA-a,Steel,ribbed,12.0,200.0,True,463.0,16.0,drilled,epoxy,False,25.4,180.0,54.17,False,,concrete splitting,76.69,1.416,"Table 8, pp. 6–7",10.17515/resm2026-1246ic1012rs
+MUT26,calibration,P-C25-S-15db-D-AA-b,Steel,ribbed,12.0,200.0,True,463.0,16.0,drilled,epoxy,False,25.4,180.0,52.31,False,,concrete splitting,76.69,1.466,"Table 8, pp. 6–7",10.17515/resm2026-1246ic1012rs
+MUT26,calibration,P-C25-S-10db-D-AB-a,Steel,ribbed,12.0,200.0,True,463.0,16.0,drilled,epoxy acrylate,False,25.4,120.0,28.45,False,,concrete splitting,35.96,1.264,"Table 8, pp. 6–7",10.17515/resm2026-1246ic1012rs
+MUT26,calibration,P-C25-S-10db-D-AB-b,Steel,ribbed,12.0,200.0,True,463.0,16.0,drilled,epoxy acrylate,False,25.4,120.0,31.08,False,,concrete splitting,35.96,1.157,"Table 8, pp. 6–7",10.17515/resm2026-1246ic1012rs
+MUT26,calibration,P-C25-S-10db-W-AB-a,Steel,ribbed,12.0,200.0,True,463.0,16.0,drilled,epoxy acrylate,False,25.4,120.0,25.97,False,,concrete splitting,35.96,1.385,"Table 8, pp. 6–7",10.17515/resm2026-1246ic1012rs
+MUT26,calibration,P-C25-S-10db-W-AB-b,Steel,ribbed,12.0,200.0,True,463.0,16.0,drilled,epoxy acrylate,False,25.4,120.0,25.23,False,,concrete splitting,35.96,1.425,"Table 8, pp. 6–7",10.17515/resm2026-1246ic1012rs
+MUT26,calibration,P-C35-S-10db-D-AB-a,Steel,ribbed,12.0,200.0,True,463.0,16.0,drilled,epoxy acrylate,False,35.3,120.0,33.03,False,,concrete splitting,42.15,1.276,"Table 8, pp. 6–7",10.17515/resm2026-1246ic1012rs
+MUT26,calibration,P-C35-S-10db-D-AB-b,Steel,ribbed,12.0,200.0,True,463.0,16.0,drilled,epoxy acrylate,False,35.3,120.0,34.67,False,,concrete splitting,42.15,1.216,"Table 8, pp. 6–7",10.17515/resm2026-1246ic1012rs
+MUT26,calibration,P-C25-S-15db-D-AB-a,Steel,ribbed,12.0,200.0,True,463.0,16.0,drilled,epoxy acrylate,False,25.4,180.0,40.47,False,,concrete splitting,51.8,1.28,"Table 8, pp. 6–7",10.17515/resm2026-1246ic1012rs
+MUT26,calibration,P-C25-S-15db-D-AB-b,Steel,ribbed,12.0,200.0,True,463.0,16.0,drilled,epoxy acrylate,False,25.4,180.0,39.03,False,,concrete splitting,51.8,1.327,"Table 8, pp. 6–7",10.17515/resm2026-1246ic1012rs
+DAL13,calibration,AK_D8_L50_T5-1,Steel,ribbed,8.0,200.8,False,578.75,18.0,drilled,epoxy,False,28.4,48.0,20.19,False,1.67,bar-adhesive,15.94,0.789,"Table 3, p. 21",
+DAL13,calibration,AK_D8_L50_T2-1,Steel,ribbed,8.0,200.8,False,578.75,12.0,drilled,epoxy,False,28.4,50.0,21.79,False,3.14,bar-adhesive,16.58,0.761,"Table 3, p. 21",
+DAL13,calibration,AS_D8_L50_T2-1,Steel,ribbed,8.0,200.8,False,578.75,12.0,drilled,epoxy,False,28.4,50.0,15.89,False,1.91,bar-adhesive,16.58,1.044,"Table 3, p. 21",
+DAL13,calibration,AK_D12_L50_T2-1,Steel,ribbed,12.0,200.5,False,589.62,16.0,drilled,epoxy,False,28.4,48.0,29.78,False,0.38,debonding + concrete cone,24.01,0.806,"Table 3, p. 21",
+DAL13,calibration,AK_D12_L50_T4-1,Steel,ribbed,12.0,200.5,False,589.62,20.0,drilled,epoxy,False,28.4,50.0,23.74,False,1.83,debonding + concrete cone,24.99,1.053,"Table 3, p. 21",
+DAL13,calibration,AK_D12_L50_T4-2,Steel,ribbed,12.0,200.5,False,589.62,20.0,drilled,epoxy,False,28.4,51.0,19.63,False,0.23,debonding + concrete cone,25.48,1.298,"Table 3, p. 21",
+DAL13,calibration,AK_D12_L50_T6-1,Steel,ribbed,12.0,200.5,False,589.62,24.0,drilled,epoxy,False,28.4,51.0,30.19,False,0.75,debonding + concrete cone,25.48,0.844,"Table 3, p. 21",
+DAL13,calibration,AK_D12_L50_T2-2,Steel,ribbed,12.0,200.5,False,589.62,16.0,drilled,epoxy,False,28.4,52.0,24.18,False,0.33,debonding + concrete cone,25.97,1.074,"Table 3, p. 21",
+DAL13,calibration,AK_D12_L50_T6-2,Steel,ribbed,12.0,200.5,False,589.62,24.0,drilled,epoxy,False,28.4,52.0,27.42,False,0.92,debonding + concrete cone,25.97,0.947,"Table 3, p. 21",
+DAL13,calibration,AS_D12_L75_T2-1,Steel,ribbed,12.0,200.5,False,589.62,16.0,drilled,epoxy,False,28.4,72.0,28.59,False,0.61,debonding + concrete cone,35.63,1.246,"Table 3, p. 21",
+DAL13,calibration,AK_D12_L75_T4-1,Steel,ribbed,12.0,200.5,False,589.62,20.0,drilled,epoxy,False,28.4,73.0,42.02,False,0.7,debonding + concrete cone,36.11,0.859,"Table 3, p. 21",
+DAL13,calibration,AK_D12_L75_T2-1,Steel,ribbed,12.0,200.5,False,589.62,16.0,drilled,epoxy,False,28.4,75.0,46.42,False,0.63,debonding + concrete cone,37.06,0.798,"Table 3, p. 21",
+DAL13,calibration,AK_D12_L75_T6-2,Steel,ribbed,12.0,200.5,False,589.62,24.0,drilled,epoxy,False,28.4,75.0,41.53,False,1.33,debonding + concrete cone,37.06,0.892,"Table 3, p. 21",
+DAL13,calibration,AS_D12_L75_T4-1,Steel,ribbed,12.0,200.5,False,589.62,20.0,drilled,epoxy,False,28.4,75.0,37.77,False,0.72,debonding + concrete cone,37.06,0.981,"Table 3, p. 21",
+DAL13,calibration,AK_D12_L75_T2-2,Steel,ribbed,12.0,200.5,False,589.62,16.0,drilled,epoxy,False,28.4,76.0,35.75,False,0.4,debonding + concrete cone,37.53,1.05,"Table 3, p. 21",
+DAL13,calibration,AK_D12_L75_T4-2,Steel,ribbed,12.0,200.5,False,589.62,20.0,drilled,epoxy,False,28.4,76.0,41.16,False,0.16,debonding + concrete cone,37.53,0.912,"Table 3, p. 21",
+DAL13,calibration,AK_D12_L75_T6-1,Steel,ribbed,12.0,200.5,False,589.62,24.0,drilled,epoxy,False,28.4,76.0,39.93,False,1.8,debonding + concrete cone,37.53,0.94,"Table 3, p. 21",
+DAL13,calibration,AS_D12_L75_T6-1,Steel,ribbed,12.0,200.5,False,589.62,24.0,drilled,epoxy,False,28.4,76.0,40.49,False,1.49,debonding + concrete cone,37.53,0.927,"Table 3, p. 21",
+DAL13,calibration,AS_D12_L75_T2-2,Steel,ribbed,12.0,200.5,False,589.62,16.0,drilled,epoxy,False,28.4,77.0,34.29,False,3.24,debonding + concrete cone,38.01,1.108,"Table 3, p. 21",
+DAL13,calibration,AS_D12_L75_T6-2,Steel,ribbed,12.0,200.5,False,589.62,24.0,drilled,epoxy,False,28.4,78.0,37.63,False,0.43,debonding + concrete cone,38.48,1.023,"Table 3, p. 21",
+DAL13,calibration,AS_D12_L75_T4-2,Steel,ribbed,12.0,200.5,False,589.62,20.0,drilled,epoxy,False,28.4,82.0,37.5,False,0.94,debonding + concrete cone,40.36,1.076,"Table 3, p. 21",
+CAR17,calibration,C46-5db-CFRP10-1.5db,CFRP,sand-coated,10.0,130.0,False,2300.0,15.0,cast,epoxy,False,45.6,50.0,21.1,False,,pull-out,29.8,1.412,Tables 1–2 (AAM),10.1016/j.engstruct.2017.05.069
+CAR17,calibration,C46-10db-CFRP10-1.5db,CFRP,sand-coated,10.0,130.0,False,2300.0,15.0,cast,epoxy,False,45.6,100.0,43.5,False,,pull-out,55.35,1.272,Tables 1–2 (AAM),10.1016/j.engstruct.2017.05.069
+CAR17,calibration,C26-15db-CFRP10-1.5db,CFRP,sand-coated,10.0,130.0,False,2300.0,15.0,cast,epoxy,False,26.1,150.0,56.2,False,,pull-out,58.49,1.041,Tables 1–2 (AAM),10.1016/j.engstruct.2017.05.069
+CAR17,calibration,C46-15db-CFRP10-1.5db,CFRP,sand-coated,10.0,130.0,False,2300.0,15.0,cast,epoxy,False,45.6,150.0,74.8,False,,pull-out,73.15,0.978,Tables 1–2 (AAM),10.1016/j.engstruct.2017.05.069
+CAR17,calibration,C25-5db-CFRP12-1.5db-a,CFRP,sand-coated,12.0,130.0,False,2300.0,18.0,cast,epoxy,False,24.8,60.0,31.6,False,,pull-out,31.74,1.004,Tables 1–2 (AAM),10.1016/j.engstruct.2017.05.069
+CAR17,calibration,C25-5db-CFRP12-1.5db-b,CFRP,sand-coated,12.0,130.0,False,2300.0,18.0,cast,epoxy,False,24.8,60.0,30.1,False,,pull-out,31.74,1.054,Tables 1–2 (AAM),10.1016/j.engstruct.2017.05.069
+CAR17,calibration,C25-10db-CFRP12-1.5db,CFRP,sand-coated,12.0,130.0,False,2300.0,18.0,cast,epoxy,False,24.8,120.0,49.6,False,,pull-out,59.46,1.199,Tables 1–2 (AAM),10.1016/j.engstruct.2017.05.069
+CAR17,calibration,C26-15db-CFRP12-1.5db,CFRP,sand-coated,12.0,130.0,False,2300.0,18.0,cast,epoxy,False,26.1,180.0,73.3,False,,concrete splitting,81.37,1.11,Tables 1–2 (AAM),10.1016/j.engstruct.2017.05.069
+CAR17,calibration,C46-5db-GFRP10-1.5db,GFRP,sand-coated,10.0,40.0,False,973.0,15.0,cast,epoxy,False,45.6,50.0,21.6,False,,pull-out,24.43,1.131,Tables 1–2 (AAM),10.1016/j.engstruct.2017.05.069
+CAR17,calibration,C46-10db-GFRP10-1.5db,GFRP,sand-coated,10.0,40.0,False,973.0,15.0,cast,epoxy,False,45.6,100.0,40.4,False,,pull-out,39.6,0.98,Tables 1–2 (AAM),10.1016/j.engstruct.2017.05.069
+CAR17,calibration,C25-5db-GFRP12-1.5db-a,GFRP,sand-coated,12.0,40.0,False,973.0,18.0,cast,epoxy,False,24.8,60.0,22.8,False,,pull-out,26.15,1.147,Tables 1–2 (AAM),10.1016/j.engstruct.2017.05.069
+CAR17,calibration,C25-5db-GFRP12-1.5db-b,GFRP,sand-coated,12.0,40.0,False,973.0,18.0,cast,epoxy,False,24.8,60.0,27.1,False,,pull-out,26.15,0.965,Tables 1–2 (AAM),10.1016/j.engstruct.2017.05.069
+CAR17,calibration,C25-10db-GFRP12-1.5db,GFRP,sand-coated,12.0,40.0,False,973.0,18.0,cast,epoxy,False,24.8,120.0,36.3,False,,pull-out,43.41,1.196,Tables 1–2 (AAM),10.1016/j.engstruct.2017.05.069
+GOD12,blind,C2-1.50d-9.5S-5.0d,CFRP,sand removed,9.52,155.0,False,2800.0,15.0,drilled,epoxy,False,42.7,48.0,42.8,False,,pull-out,26.5,0.619,"Table 2, p. 531",10.1061/(ASCE)CC.1943-5614.0000280
+GOD12,blind,C2-1.50d-9.5S-7.5d,CFRP,sand removed,9.52,155.0,False,2800.0,15.0,drilled,epoxy,False,42.7,71.0,57.4,False,,pull-out,38.31,0.667,"Table 2, p. 531",10.1061/(ASCE)CC.1943-5614.0000280
+GOD12,blind,C2-1.50d-9.5S-10.0d,CFRP,sand removed,9.52,155.0,False,2800.0,15.0,drilled,epoxy,False,42.7,95.0,63.4,False,,pull-out,49.57,0.782,"Table 2, p. 531",10.1061/(ASCE)CC.1943-5614.0000280
+GOD12,blind,C2-1.50d-9.5S-12.5d,CFRP,sand removed,9.52,155.0,False,2800.0,15.0,drilled,epoxy,False,42.7,119.0,71.0,False,,pull-out,59.4,0.837,"Table 2, p. 531",10.1061/(ASCE)CC.1943-5614.0000280
+GOD12,blind,C1-1.50d-9.5B-15d,CFRP,sand-coated,9.52,120.0,False,1596.0,15.0,drilled,epoxy,False,20.7,143.0,35.7,False,,concrete splitting,47.92,1.342,"Table 2, p. 531",10.1061/(ASCE)CC.1943-5614.0000280
+GOD12,blind,C2-1.25d-9.5S-15d,CFRP,sand removed,9.52,155.0,False,2800.0,12.0,drilled,epoxy,False,42.7,143.0,80.4,False,,pull-out,67.61,0.841,"Table 2, p. 531",10.1061/(ASCE)CC.1943-5614.0000280
+GOD12,blind,C2-1.50d-9.5S-15d,CFRP,sand removed,9.52,155.0,False,2800.0,15.0,drilled,epoxy,False,42.7,143.0,91.2,False,,pull-out,67.61,0.741,"Table 2, p. 531",10.1061/(ASCE)CC.1943-5614.0000280
+GOD12,blind,C2-2.00d-9.5S-15d,CFRP,sand removed,9.52,155.0,False,2800.0,19.0,drilled,epoxy,False,42.7,143.0,78.5,False,,pull-out,67.61,0.861,"Table 2, p. 531",10.1061/(ASCE)CC.1943-5614.0000280
+GOD12,blind,C2-1.50d-9.5S-17.5d,CFRP,sand removed,9.52,155.0,False,2800.0,15.0,drilled,epoxy,False,42.7,166.0,100.7,False,,pull-out,73.84,0.733,"Table 2, p. 531",10.1061/(ASCE)CC.1943-5614.0000280
+GOD12,blind,C2-1.50d-9.5S-20.0d,CFRP,sand removed,9.52,155.0,False,2800.0,15.0,drilled,epoxy,False,42.7,190.0,102.4,False,,pull-out,78.62,0.768,"Table 2, p. 531",10.1061/(ASCE)CC.1943-5614.0000280
+GOD12,blind,C1-1.50d-12.7B-15d,CFRP,sand-coated,12.7,144.0,False,1899.0,15.0,drilled,epoxy,False,20.7,143.0,57.0,False,,concrete splitting,67.86,1.191,"Table 2, p. 531",10.1061/(ASCE)CC.1943-5614.0000280
+WAN24,blind,C30_D08_T20_1,GFRP,ribbed,8.0,46.5,True,,16.0,cast,epoxy,True,25.5,40.0,18.66,False,,pull-out,12.09,0.648,"Table 6, pp. 7–8",10.1016/j.conbuildmat.2024.138000
+WAN24,blind,C30_D08_T20_2,GFRP,ribbed,8.0,46.5,True,,16.0,cast,epoxy,True,25.5,40.0,21.44,False,,pull-out,12.09,0.564,"Table 6, pp. 7–8",10.1016/j.conbuildmat.2024.138000
+WAN24,blind,C50_D08_T20_1,GFRP,ribbed,8.0,46.5,True,,16.0,cast,epoxy,True,40.43,40.0,28.51,False,,pull-out,15.08,0.529,"Table 6, pp. 7–8",10.1016/j.conbuildmat.2024.138000
+WAN24,blind,C50_D08_T20_2,GFRP,ribbed,8.0,46.5,True,,16.0,cast,epoxy,True,40.43,40.0,31.39,False,,pull-out,15.08,0.481,"Table 6, pp. 7–8",10.1016/j.conbuildmat.2024.138000
+WAN24,blind,C30_D16_T20_1,GFRP,ribbed,16.0,46.5,True,982.1,32.0,cast,epoxy,True,25.5,80.0,46.8,False,,concrete splitting,46.68,0.997,"Table 6, pp. 7–8",10.1016/j.conbuildmat.2024.138000
+WAN24,blind,C30_D16_T20_2,GFRP,ribbed,16.0,46.5,True,982.1,32.0,cast,epoxy,True,25.5,80.0,48.22,False,,concrete splitting,46.68,0.968,"Table 6, pp. 7–8",10.1016/j.conbuildmat.2024.138000
+WAN24,blind,C40_D16_T20_1,GFRP,ribbed,16.0,46.5,True,982.1,32.0,cast,epoxy,True,32.97,80.0,44.36,False,,concrete splitting,52.56,1.185,"Table 6, pp. 7–8",10.1016/j.conbuildmat.2024.138000
+WAN24,blind,C40_D16_T20_2,GFRP,ribbed,16.0,46.5,True,982.1,32.0,cast,epoxy,True,32.97,80.0,59.66,False,,concrete splitting,52.56,0.881,"Table 6, pp. 7–8",10.1016/j.conbuildmat.2024.138000
+WAN24,blind,C50_D16_T20_1,GFRP,ribbed,16.0,46.5,True,982.1,32.0,cast,epoxy,True,40.43,80.0,52.9,False,,concrete splitting,57.7,1.091,"Table 6, pp. 7–8",10.1016/j.conbuildmat.2024.138000
+WAN24,blind,C50_D16_T20_2,GFRP,ribbed,16.0,46.5,True,982.1,32.0,cast,epoxy,True,40.43,80.0,54.69,False,,concrete splitting,57.7,1.055,"Table 6, pp. 7–8",10.1016/j.conbuildmat.2024.138000
+BUI20,blind,C1,GFRP,not stated,10.0,50.0,False,1076.0,15.0,drilled,epoxy,False,38.0,150.0,26.5,False,0.27,pull-out,45.85,1.73,"Tables 1, 2 and 4",10.1016/j.jobe.2020.101180

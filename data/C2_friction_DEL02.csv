@@ -1,0 +1,15 @@
+specimen_l04,adhesive,Pinf_over_Pmax,study,location
+SW/k1.25,epoxy,0.506,DEL02,Table 2
+SW/k1.50,epoxy,0.37,DEL02,Table 2
+SW/k2.00,epoxy,0.456,DEL02,Table 2
+SW/k2.50,epoxy,0.493,DEL02,Table 2
+CR3/k1.24,epoxy,0.522,DEL02,Table 2
+CR3/k1.59,epoxy,0.462,DEL02,Table 2
+CR3/k2.12,epoxy,0.523,DEL02,Table 2
+GR3/k2.18,epoxy,0.604,DEL02,Table 2
+SW/k1.50,cementitious,0.467,DEL02,Table 2
+SW/k2.00,cementitious,0.608,DEL02,Table 2
+CR3/k1.59,cementitious,0.631,DEL02,Table 2
+CR3/k2.12,cementitious,0.764,DEL02,Table 2
+GR3/k1.64,cementitious,0.257,DEL02,Table 2
+GR3/k2.18,cementitious,0.291,DEL02,Table 2
