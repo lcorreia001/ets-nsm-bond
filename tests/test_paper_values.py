@@ -51,6 +51,11 @@ def test_bend_assumptions():
 def test_simplified_equations():
     from design_equations import simple, refined
     assert abs(simple(10, 100, 200, 30) - 85.0) < .1 and abs(refined(10, 100, 200, 30, 25, 1.0) - 77.5) < .1
+    from common_equation import estimate, terms
+    for v, ref in ((terms(8, 50, 300, 45, 40), (3.23, 27.62, 70.64, 75.24, 73.23)), ((estimate(8, 50, 300, 45, 40, .8), estimate(10, 100, 200, 30, 16, .6)), (61.81, 73.23))):
+        assert all(abs(x - y) < .01 for x, y in zip(v, ref)), v
+    for b, ref in ((1., 71.31), (.8, 61.38), (.6, 50.35)):
+        assert abs(run(50, 300, 45, 8, 150e3, 2000, 40, nsm(40), ets(40), tangent=32., beta=b, du=.005)['capacity']/1e3 - ref) < .01, b
 
 
 if __name__ == '__main__':

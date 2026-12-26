@@ -1,5 +1,5 @@
 """Random cases for the simplified equations, with the transition of the paper. Writes data/D8_simplified_equations_check.csv:
-500 cases used to fit the exponent of the concrete strength (set = fit) and 500 not used in any fit (set = check), for each beta.
+500 cases used in the fits (set = fit) and 500 not used in any fit (set = check), for each beta.
 Usage: python simplified_equations_check.py [--read]   (--read only compares the existing file with the equations)"""
 import math, os, sys
 from multiprocessing import Pool
@@ -28,8 +28,9 @@ if __name__ == '__main__':
         with Pool() as p:
             pd.DataFrame(p.map(one, c, chunksize=8), columns='set beta d_mm Lh_mm Li_mm theta_deg fck_MPa Fmax_kN rupture_at_Fmax not_converged'.split()).round(4).to_csv(OUT, index=False)
     from design_equations import simple, refined
+    from common_equation import estimate
     x = pd.read_csv(OUT)
     for (s, b), y in x.groupby(['set', 'beta']):
-        for n, e in (('Eq. (23)', simple), ('Eq. (24)', refined)):
+        for n, e in (('Eq. (24)', estimate), ('Eq. (27)', simple), ('Eq. (28)', refined)):
             q = e(y.d_mm, y.Lh_mm, y.Li_mm, y.theta_deg, y.fck_MPa, b)/y.Fmax_kN
             print(f'{s:5s} beta {b}: {n} mean {q.mean():.3f}, CoV {q.std()/q.mean():.3f}, range {q.min():.2f} to {q.max():.2f}')
