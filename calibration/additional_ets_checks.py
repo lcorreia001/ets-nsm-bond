@@ -1,4 +1,4 @@
-"""Bond law of the ETS bars, without refitting, against tests that were not used in the derivation (Section 3.3):
+"""Bond law of the ETS bars, without refitting, against tests that were not used in the derivation (supplementary material, Section S6.3):
 data/B2_ets_additional_tests.csv: tests that became eligible after the derivation of the law;
 data/B3_square_bars_COR23.csv: pull-out tests on straight square CFRP bars bonded in holes (COR23).
 Usage: python additional_ets_checks.py"""

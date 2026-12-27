@@ -1,4 +1,4 @@
-"""Inclined bars that debond with no rupture up to 15 mm of slip, analysed up to a slip of Lh + Li (Section 4.4).
+"""Inclined bars that debond with no rupture up to 15 mm of slip, analysed up to a slip of Lh + Li (supplementary material, Section S8.2).
 Usage: python complete_pullout.py out.csv [number of cases, default all]"""
 import os, sys
 from multiprocessing import Pool

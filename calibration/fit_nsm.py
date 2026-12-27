@@ -1,4 +1,4 @@
-"""Fit of the NSM bond law (nine coefficients) to data/A_nsm_tests.csv, and its check on the blind studies.
+"""Fit of the NSM bond law (nine coefficients) to data/A_nsm_tests.csv, and its check on the held-out studies.
 Usage: python fit_nsm.py          coefficients and predictions
        python fit_nsm.py --loso   adds the leave-one-study-out validation"""
 import os, sys

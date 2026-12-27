@@ -138,25 +138,25 @@ CAR17,calibration,C46-10db-GFRP10-1.5db,GFRP,sand-coated,10.0,40.0,False,973.0,1
 CAR17,calibration,C25-5db-GFRP12-1.5db-a,GFRP,sand-coated,12.0,40.0,False,973.0,18.0,cast,epoxy,False,24.8,60.0,22.8,False,,pull-out,26.15,1.147,Tables 1–2 (AAM),10.1016/j.engstruct.2017.05.069
 CAR17,calibration,C25-5db-GFRP12-1.5db-b,GFRP,sand-coated,12.0,40.0,False,973.0,18.0,cast,epoxy,False,24.8,60.0,27.1,False,,pull-out,26.15,0.965,Tables 1–2 (AAM),10.1016/j.engstruct.2017.05.069
 CAR17,calibration,C25-10db-GFRP12-1.5db,GFRP,sand-coated,12.0,40.0,False,973.0,18.0,cast,epoxy,False,24.8,120.0,36.3,False,,pull-out,43.41,1.196,Tables 1–2 (AAM),10.1016/j.engstruct.2017.05.069
-GOD12,blind,C2-1.50d-9.5S-5.0d,CFRP,sand removed,9.52,155.0,False,2800.0,15.0,drilled,epoxy,False,42.7,48.0,42.8,False,,pull-out,26.5,0.619,"Table 2, p. 531",10.1061/(ASCE)CC.1943-5614.0000280
-GOD12,blind,C2-1.50d-9.5S-7.5d,CFRP,sand removed,9.52,155.0,False,2800.0,15.0,drilled,epoxy,False,42.7,71.0,57.4,False,,pull-out,38.31,0.667,"Table 2, p. 531",10.1061/(ASCE)CC.1943-5614.0000280
-GOD12,blind,C2-1.50d-9.5S-10.0d,CFRP,sand removed,9.52,155.0,False,2800.0,15.0,drilled,epoxy,False,42.7,95.0,63.4,False,,pull-out,49.57,0.782,"Table 2, p. 531",10.1061/(ASCE)CC.1943-5614.0000280
-GOD12,blind,C2-1.50d-9.5S-12.5d,CFRP,sand removed,9.52,155.0,False,2800.0,15.0,drilled,epoxy,False,42.7,119.0,71.0,False,,pull-out,59.4,0.837,"Table 2, p. 531",10.1061/(ASCE)CC.1943-5614.0000280
-GOD12,blind,C1-1.50d-9.5B-15d,CFRP,sand-coated,9.52,120.0,False,1596.0,15.0,drilled,epoxy,False,20.7,143.0,35.7,False,,concrete splitting,47.92,1.342,"Table 2, p. 531",10.1061/(ASCE)CC.1943-5614.0000280
-GOD12,blind,C2-1.25d-9.5S-15d,CFRP,sand removed,9.52,155.0,False,2800.0,12.0,drilled,epoxy,False,42.7,143.0,80.4,False,,pull-out,67.61,0.841,"Table 2, p. 531",10.1061/(ASCE)CC.1943-5614.0000280
-GOD12,blind,C2-1.50d-9.5S-15d,CFRP,sand removed,9.52,155.0,False,2800.0,15.0,drilled,epoxy,False,42.7,143.0,91.2,False,,pull-out,67.61,0.741,"Table 2, p. 531",10.1061/(ASCE)CC.1943-5614.0000280
-GOD12,blind,C2-2.00d-9.5S-15d,CFRP,sand removed,9.52,155.0,False,2800.0,19.0,drilled,epoxy,False,42.7,143.0,78.5,False,,pull-out,67.61,0.861,"Table 2, p. 531",10.1061/(ASCE)CC.1943-5614.0000280
-GOD12,blind,C2-1.50d-9.5S-17.5d,CFRP,sand removed,9.52,155.0,False,2800.0,15.0,drilled,epoxy,False,42.7,166.0,100.7,False,,pull-out,73.84,0.733,"Table 2, p. 531",10.1061/(ASCE)CC.1943-5614.0000280
-GOD12,blind,C2-1.50d-9.5S-20.0d,CFRP,sand removed,9.52,155.0,False,2800.0,15.0,drilled,epoxy,False,42.7,190.0,102.4,False,,pull-out,78.62,0.768,"Table 2, p. 531",10.1061/(ASCE)CC.1943-5614.0000280
-GOD12,blind,C1-1.50d-12.7B-15d,CFRP,sand-coated,12.7,144.0,False,1899.0,15.0,drilled,epoxy,False,20.7,143.0,57.0,False,,concrete splitting,67.86,1.191,"Table 2, p. 531",10.1061/(ASCE)CC.1943-5614.0000280
-WAN24,blind,C30_D08_T20_1,GFRP,ribbed,8.0,46.5,True,,16.0,cast,epoxy,True,25.5,40.0,18.66,False,,pull-out,12.09,0.648,"Table 6, pp. 7–8",10.1016/j.conbuildmat.2024.138000
-WAN24,blind,C30_D08_T20_2,GFRP,ribbed,8.0,46.5,True,,16.0,cast,epoxy,True,25.5,40.0,21.44,False,,pull-out,12.09,0.564,"Table 6, pp. 7–8",10.1016/j.conbuildmat.2024.138000
-WAN24,blind,C50_D08_T20_1,GFRP,ribbed,8.0,46.5,True,,16.0,cast,epoxy,True,40.43,40.0,28.51,False,,pull-out,15.08,0.529,"Table 6, pp. 7–8",10.1016/j.conbuildmat.2024.138000
-WAN24,blind,C50_D08_T20_2,GFRP,ribbed,8.0,46.5,True,,16.0,cast,epoxy,True,40.43,40.0,31.39,False,,pull-out,15.08,0.481,"Table 6, pp. 7–8",10.1016/j.conbuildmat.2024.138000
-WAN24,blind,C30_D16_T20_1,GFRP,ribbed,16.0,46.5,True,982.1,32.0,cast,epoxy,True,25.5,80.0,46.8,False,,concrete splitting,46.68,0.997,"Table 6, pp. 7–8",10.1016/j.conbuildmat.2024.138000
-WAN24,blind,C30_D16_T20_2,GFRP,ribbed,16.0,46.5,True,982.1,32.0,cast,epoxy,True,25.5,80.0,48.22,False,,concrete splitting,46.68,0.968,"Table 6, pp. 7–8",10.1016/j.conbuildmat.2024.138000
-WAN24,blind,C40_D16_T20_1,GFRP,ribbed,16.0,46.5,True,982.1,32.0,cast,epoxy,True,32.97,80.0,44.36,False,,concrete splitting,52.56,1.185,"Table 6, pp. 7–8",10.1016/j.conbuildmat.2024.138000
-WAN24,blind,C40_D16_T20_2,GFRP,ribbed,16.0,46.5,True,982.1,32.0,cast,epoxy,True,32.97,80.0,59.66,False,,concrete splitting,52.56,0.881,"Table 6, pp. 7–8",10.1016/j.conbuildmat.2024.138000
-WAN24,blind,C50_D16_T20_1,GFRP,ribbed,16.0,46.5,True,982.1,32.0,cast,epoxy,True,40.43,80.0,52.9,False,,concrete splitting,57.7,1.091,"Table 6, pp. 7–8",10.1016/j.conbuildmat.2024.138000
-WAN24,blind,C50_D16_T20_2,GFRP,ribbed,16.0,46.5,True,982.1,32.0,cast,epoxy,True,40.43,80.0,54.69,False,,concrete splitting,57.7,1.055,"Table 6, pp. 7–8",10.1016/j.conbuildmat.2024.138000
-BUI20,blind,C1,GFRP,not stated,10.0,50.0,False,1076.0,15.0,drilled,epoxy,False,38.0,150.0,26.5,False,0.27,pull-out,45.85,1.73,"Tables 1, 2 and 4",10.1016/j.jobe.2020.101180
+GOD12,held-out,C2-1.50d-9.5S-5.0d,CFRP,sand removed,9.52,155.0,False,2800.0,15.0,drilled,epoxy,False,42.7,48.0,42.8,False,,pull-out,26.5,0.619,"Table 2, p. 531",10.1061/(ASCE)CC.1943-5614.0000280
+GOD12,held-out,C2-1.50d-9.5S-7.5d,CFRP,sand removed,9.52,155.0,False,2800.0,15.0,drilled,epoxy,False,42.7,71.0,57.4,False,,pull-out,38.31,0.667,"Table 2, p. 531",10.1061/(ASCE)CC.1943-5614.0000280
+GOD12,held-out,C2-1.50d-9.5S-10.0d,CFRP,sand removed,9.52,155.0,False,2800.0,15.0,drilled,epoxy,False,42.7,95.0,63.4,False,,pull-out,49.57,0.782,"Table 2, p. 531",10.1061/(ASCE)CC.1943-5614.0000280
+GOD12,held-out,C2-1.50d-9.5S-12.5d,CFRP,sand removed,9.52,155.0,False,2800.0,15.0,drilled,epoxy,False,42.7,119.0,71.0,False,,pull-out,59.4,0.837,"Table 2, p. 531",10.1061/(ASCE)CC.1943-5614.0000280
+GOD12,held-out,C1-1.50d-9.5B-15d,CFRP,sand-coated,9.52,120.0,False,1596.0,15.0,drilled,epoxy,False,20.7,143.0,35.7,False,,concrete splitting,47.92,1.342,"Table 2, p. 531",10.1061/(ASCE)CC.1943-5614.0000280
+GOD12,held-out,C2-1.25d-9.5S-15d,CFRP,sand removed,9.52,155.0,False,2800.0,12.0,drilled,epoxy,False,42.7,143.0,80.4,False,,pull-out,67.61,0.841,"Table 2, p. 531",10.1061/(ASCE)CC.1943-5614.0000280
+GOD12,held-out,C2-1.50d-9.5S-15d,CFRP,sand removed,9.52,155.0,False,2800.0,15.0,drilled,epoxy,False,42.7,143.0,91.2,False,,pull-out,67.61,0.741,"Table 2, p. 531",10.1061/(ASCE)CC.1943-5614.0000280
+GOD12,held-out,C2-2.00d-9.5S-15d,CFRP,sand removed,9.52,155.0,False,2800.0,19.0,drilled,epoxy,False,42.7,143.0,78.5,False,,pull-out,67.61,0.861,"Table 2, p. 531",10.1061/(ASCE)CC.1943-5614.0000280
+GOD12,held-out,C2-1.50d-9.5S-17.5d,CFRP,sand removed,9.52,155.0,False,2800.0,15.0,drilled,epoxy,False,42.7,166.0,100.7,False,,pull-out,73.84,0.733,"Table 2, p. 531",10.1061/(ASCE)CC.1943-5614.0000280
+GOD12,held-out,C2-1.50d-9.5S-20.0d,CFRP,sand removed,9.52,155.0,False,2800.0,15.0,drilled,epoxy,False,42.7,190.0,102.4,False,,pull-out,78.62,0.768,"Table 2, p. 531",10.1061/(ASCE)CC.1943-5614.0000280
+GOD12,held-out,C1-1.50d-12.7B-15d,CFRP,sand-coated,12.7,144.0,False,1899.0,15.0,drilled,epoxy,False,20.7,143.0,57.0,False,,concrete splitting,67.86,1.191,"Table 2, p. 531",10.1061/(ASCE)CC.1943-5614.0000280
+WAN24,held-out,C30_D08_T20_1,GFRP,ribbed,8.0,46.5,True,,16.0,cast,epoxy,True,25.5,40.0,18.66,False,,pull-out,12.09,0.648,"Table 6, pp. 7–8",10.1016/j.conbuildmat.2024.138000
+WAN24,held-out,C30_D08_T20_2,GFRP,ribbed,8.0,46.5,True,,16.0,cast,epoxy,True,25.5,40.0,21.44,False,,pull-out,12.09,0.564,"Table 6, pp. 7–8",10.1016/j.conbuildmat.2024.138000
+WAN24,held-out,C50_D08_T20_1,GFRP,ribbed,8.0,46.5,True,,16.0,cast,epoxy,True,40.43,40.0,28.51,False,,pull-out,15.08,0.529,"Table 6, pp. 7–8",10.1016/j.conbuildmat.2024.138000
+WAN24,held-out,C50_D08_T20_2,GFRP,ribbed,8.0,46.5,True,,16.0,cast,epoxy,True,40.43,40.0,31.39,False,,pull-out,15.08,0.481,"Table 6, pp. 7–8",10.1016/j.conbuildmat.2024.138000
+WAN24,held-out,C30_D16_T20_1,GFRP,ribbed,16.0,46.5,True,982.1,32.0,cast,epoxy,True,25.5,80.0,46.8,False,,concrete splitting,46.68,0.997,"Table 6, pp. 7–8",10.1016/j.conbuildmat.2024.138000
+WAN24,held-out,C30_D16_T20_2,GFRP,ribbed,16.0,46.5,True,982.1,32.0,cast,epoxy,True,25.5,80.0,48.22,False,,concrete splitting,46.68,0.968,"Table 6, pp. 7–8",10.1016/j.conbuildmat.2024.138000
+WAN24,held-out,C40_D16_T20_1,GFRP,ribbed,16.0,46.5,True,982.1,32.0,cast,epoxy,True,32.97,80.0,44.36,False,,concrete splitting,52.56,1.185,"Table 6, pp. 7–8",10.1016/j.conbuildmat.2024.138000
+WAN24,held-out,C40_D16_T20_2,GFRP,ribbed,16.0,46.5,True,982.1,32.0,cast,epoxy,True,32.97,80.0,59.66,False,,concrete splitting,52.56,0.881,"Table 6, pp. 7–8",10.1016/j.conbuildmat.2024.138000
+WAN24,held-out,C50_D16_T20_1,GFRP,ribbed,16.0,46.5,True,982.1,32.0,cast,epoxy,True,40.43,80.0,52.9,False,,concrete splitting,57.7,1.091,"Table 6, pp. 7–8",10.1016/j.conbuildmat.2024.138000
+WAN24,held-out,C50_D16_T20_2,GFRP,ribbed,16.0,46.5,True,982.1,32.0,cast,epoxy,True,40.43,80.0,54.69,False,,concrete splitting,57.7,1.055,"Table 6, pp. 7–8",10.1016/j.conbuildmat.2024.138000
+BUI20,held-out,C1,GFRP,not stated,10.0,50.0,False,1076.0,15.0,drilled,epoxy,False,38.0,150.0,26.5,False,0.27,pull-out,45.85,1.73,"Tables 1, 2 and 4",10.1016/j.jobe.2020.101180

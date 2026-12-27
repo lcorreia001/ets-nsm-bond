@@ -1,12 +1,12 @@
-"""Simplified equation of the paper for the maximum pull-out force, Eqs. (23) to (25) (kN, mm, degrees, MPa).
+"""Simplified equation of the paper for the maximum pull-out force, Eqs. (17) to (19) (kN, mm, degrees, MPa).
 One expression for all the strengths of the bend, beta between 0.60 and 1. Approximation to the numerical model, not validated with tests.
 Range: d = 8 to 12 mm, Lh = 50 to 300 mm, Li = 100 to 300 mm with Li sin(theta) >= 50 mm, theta = 30 to 90 degrees, fck = 16 to 40 MPa,
 deformed CFRP bars bonded with epoxy, groove of 2d, tangent length of 4d, Ef = 150 GPa, ffu = 2000 MPa.
-Usage: python common_equation.py [--fit]   (comparison with the data files; --fit repeats the calibration of Annex G)"""
+Usage: python common_equation.py [--fit]   (comparison with the data files; --fit repeats the calibration of supplementary material, Section S11)"""
 import os, sys
 import numpy as np, pandas as pd
 
-# adopted coefficients: h, a, l, u, p, q, m, r, s, t, w (Table G1 of the paper)
+# adopted coefficients: h, a, l, u, p, q, m, r, s, t, w (Table S22 of the supplementary material)
 COEF = (.54, 60., 10., .39, 34., 30., .90, 5.6, .90, .47, .88)
 START = (.4, 60., 10., .3, 32., 31., .85, 4., 1.3, .25, .81)
 GEOM = ['d_mm', 'Lh_mm', 'Li_mm', 'theta_deg', 'fck_MPa']
@@ -14,7 +14,7 @@ DATA = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'data')
 
 
 def terms(d, Lh, Li, theta, fck, coef=COEF):
-    """P0, Ph, Pj, Pc and Pr of Eq. (25) [kN]."""
+    """P0, Ph, Pj, Pc and Pr of Eq. (18) [kN]."""
     h, a, l, u, p, q, m, r, s, t, w = coef
     D, H, I, C, K = d/10, Lh/100, Li/100, (fck + 8)/33, fck/25
     z = np.tan(np.radians(theta)/2); X = C**.145/np.sqrt(D); lam = np.maximum(0, 5 - Lh/d)
@@ -24,7 +24,7 @@ def terms(d, Lh, Li, theta, fck, coef=COEF):
 
 
 def estimate(d, Lh, Li, theta, fck=25., beta=1., coef=COEF):
-    """Maximum pull-out force [kN], Eq. (24)."""
+    """Maximum pull-out force [kN], Eq. (17)."""
     P0, Ph, Pj, Pc, Pr = terms(d, Lh, Li, theta, fck, coef)
     return P0 + np.maximum(Ph, np.minimum(np.minimum(Pj, Pc), beta*Pr))
 

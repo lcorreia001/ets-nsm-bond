@@ -31,6 +31,6 @@ if __name__ == '__main__':
     from common_equation import estimate
     x = pd.read_csv(OUT)
     for (s, b), y in x.groupby(['set', 'beta']):
-        for n, e in (('Eq. (24)', estimate), ('Eq. (27)', simple), ('Eq. (28)', refined)):
+        for n, e in (('Eq. (17)', estimate), ('Eq. (S17)', simple), ('Eq. (S18)', refined)):
             q = e(y.d_mm, y.Lh_mm, y.Li_mm, y.theta_deg, y.fck_MPa, b)/y.Fmax_kN
             print(f'{s:5s} beta {b}: {n} mean {q.mean():.3f}, CoV {q.std()/q.mean():.3f}, range {q.min():.2f} to {q.max():.2f}')

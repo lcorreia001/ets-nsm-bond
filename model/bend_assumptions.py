@@ -1,4 +1,4 @@
-"""Variant of ets_nsm.py used for the influence of the assumptions at the bend (paper, Section 5.3).
+"""Variant of ets_nsm.py used for the influence of the assumptions at the bend (paper, Section 5.2).
 
 Written before the transition was included in ets_nsm.py and kept as a second version of the program: each element has its own
 inclination and the unknowns are in global axes. Same results as ets_nsm.py for the same bend. Additional options: rupture

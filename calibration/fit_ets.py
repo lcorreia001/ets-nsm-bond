@@ -25,12 +25,12 @@ def fit(t, **num):
 
 if __name__ == '__main__':
     t = pd.read_csv(os.path.join(DATA, 'B_ets_tests.csv'))
-    cal, blind = t[t.role == 'calibration'], t[t.role == 'blind']
+    cal, held_out = t[t.role == 'calibration'], t[t.role == 'held-out']
     r, st = fit(cal)
     L, f = r.x[:len(st)], r.x[len(st):]
     print('study levels of tau_m [MPa]:', {s: round(float(np.exp(v)), 1) for s, v in zip(st, L)})
     print(f'mean level: {np.exp(L.mean()):.2f} MPa; factors:', {n: round(float(np.exp(v)), 3) for n, v in zip(COV, f)})
-    for n, g in (('calibration', cal), ('blind', blind)):
+    for n, g in (('calibration', cal), ('held-out', held_out)):
         q = predict(L.mean(), f, g)/g.Fmax_exp_kN.values
         print(f'{n} at the mean level: n = {len(q)}, mean = {q.mean():.3f}, CoV = {q.std(ddof=1)/q.mean():.3f}')
     if '--loso' in sys.argv:

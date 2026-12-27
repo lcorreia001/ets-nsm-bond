@@ -1,4 +1,4 @@
-"""Maximum pull-out force for the contour plots of Annex F. Usage: python contour_maps_supplement.py out.csv [n]
+"""Maximum pull-out force for the contour plots of Section S10 (supplementary material). Usage: python contour_maps_supplement.py out.csv [n]
 geometry: theta x Lh, for d = 8, 10, 12 mm and Li = 50 to 300 mm (Li = 200 mm is in D5_contour_maps.csv, map 1)
 fck, ffu, Ef, alpha_h, alpha_i: theta x parameter, for d = 10 mm, Li = 200 mm and Lh = 50, 100, 200 mm. n: only n random cases."""
 import os, random, sys, time
